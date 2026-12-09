@@ -26,6 +26,35 @@ def is_relevant(title: str, location: str) -> bool:
     return bool(LEGAL_TITLE.search(title)) and not EXCLUDED_TITLE.search(title) and bool(TARGET_AREA.search(location))
 
 
+POSITIVE: dict[str, int] = {
+    r"international (criminal |humanitarian |public )?law|droit international|v[öo]lkerrecht": 3,
+    r"criminal justice|extradition|mutual legal assistance|judicial cooperation|prosecut|tribunal|international court": 3,
+    r"human rights|droits de l'homme|droits humains|rule of law|sanctions|asylum|refugee": 2,
+    r"european union|eu law|droit (de l'union )?europ[ée]en|europarecht|european commission|council of europe": 2,
+    r"intergovernmental|international organi[sz]ation|united nations|\bun\b|ngo|treaty|diploma": 2,
+    r"data protection|gdpr|rgpd|protection des données|ai act|ai governance|privacy|regulatory|public law|droit public": 1,
+    r"legal engineer|legal ai|legal tech|legaltech|\bllm|artificial intelligence|intelligence artificielle": 2,
+    r"legal research|legal analys|legal officer|legal affairs|policy": 1,
+    r"junior|associate|entry|early.career|d[ée]butant|graduate": 1,
+}
+NEGATIVE: dict[str, int] = {
+    r"m&a|mergers|private equity|real estate|immobilier|tax\b|fiscal|banking|insurance|assurance|leasing": 2,
+    r"commercial contracts|contrats commerciaux|droit des (affaires|sociétés)|corporate law|company secretar": 2,
+    r"litigation|contentieux|notar|patent|brevets|employment law|droit social|arbeitsrecht": 1,
+    r"volljurist|rechtsanwalt|avocat|barrister|solicitor|qualified lawyer|admitted to the bar": 1,
+    r"\b([5-9]|1[0-9])\+? (years|ans|jahre)": 2,
+}
+PREFERRED_CITY = re.compile(r"lyon|paris|strasbourg|gen[eè]v[ea]|lausanne|brussels|bruxelles|hague|luxembourg|vienna|wien", re.I)
+
+
+def fit_score(title: str, description: str, location: str) -> int:
+    """Keyword score of how well a posting matches the target profile; the title counts double."""
+    text = f"{title} {title} {description}"
+    score = sum(weight for pattern, weight in POSITIVE.items() if re.search(pattern, text, re.I))
+    score -= sum(weight for pattern, weight in NEGATIVE.items() if re.search(pattern, text, re.I))
+    return score + (1 if PREFERRED_CITY.search(location) else 0)
+
+
 def job_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
@@ -64,13 +93,37 @@ def load_legaltech() -> list[dict]:
     return jobs
 
 
+def load_linkedin(minimum_score: int = 2) -> list[dict]:
+    rows = [row for path in sorted((ROOT / "tmp").glob("linkedin_raw*.json")) for row in json.loads(path.read_text())]
+    jobs: dict[str, dict] = {}
+    for row in rows:
+        if not row.get("job_title") or not is_relevant(row["job_title"], row["job_location"] or ""):
+            continue
+        if row["job_seniority_level"] in ("Director", "Executive", "Internship"):
+            continue
+        score = fit_score(row["job_title"], row["job_summary"] or "", row["job_location"])
+        if score < minimum_score:
+            continue
+        url = row["url"].split("?")[0]
+        # The same role is often posted several times: keep one per title and company.
+        jobs[f"{row['job_title'].lower()}|{row['company_name']}"] = {
+            "id": job_id(url), "title": row["job_title"], "organization": row["company_name"], "city": row["job_location"],
+            "country": None, "contract": " · ".join(filter(None, [row["job_employment_type"], row["job_seniority_level"]])),
+            "salary": row.get("job_base_pay_range"), "salary_is_estimate": False, "deadline": None,
+            "posted": row["job_posted_date"][:10] if row["job_posted_date"] else None, "url": url,
+            "summary": excerpt(row["job_summary"] or ""), "requirements": None,
+            "fit": min(5, 1 + score // 2), "fit_reason": None, "source": "LinkedIn",
+        }
+    return list(jobs.values())
+
+
 def load_institutional() -> list[dict]:
     jobs = json.loads((ROOT / "tmp/institutional.json").read_text())
     return [{**job, "id": job_id(job["url"]), "posted": None} for job in jobs if job["fit"] >= 3]
 
 
 def main() -> None:
-    jobs = load_institutional() + load_legaltech()
+    jobs = load_institutional() + load_linkedin() + load_legaltech()
     unique = list({job["id"]: job for job in jobs}.values())
     unique.sort(key=lambda job: -job["fit"])
     (ROOT / "jobs.json").write_text(json.dumps(unique, ensure_ascii=False, indent=1))

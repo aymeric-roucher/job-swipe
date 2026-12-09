@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
-from build_jobs import is_relevant  # noqa: E402
+from build_jobs import fit_score, is_relevant  # noqa: E402
 
 
 @pytest.mark.parametrize(
@@ -30,3 +30,18 @@ from build_jobs import is_relevant  # noqa: E402
 )
 def test_is_relevant(title: str, location: str, expected: bool) -> None:
     assert is_relevant(title, location) is expected
+
+
+@pytest.mark.parametrize(
+    ("better", "worse"),
+    [
+        (("Associate Legal Officer", "Support international criminal law and extradition requests, human rights.", "The Hague, Netherlands"),
+         ("Legal Counsel", "Negotiate commercial contracts and M&A transactions.", "Ghent, Belgium")),
+        (("Legal Engineer", "Legal AI platform for lawyers.", "Paris, France"),
+         ("Legal Counsel Real Estate", "Real estate leases and tax.", "Paris, France")),
+        (("Juriste droit européen", "Droit de l'Union européenne, protection des données.", "Strasbourg, France"),
+         ("Juriste droit des affaires", "Droit des sociétés, contrats commerciaux.", "Nantes, France")),
+    ],
+)
+def test_fit_score_ranks_target_roles_higher(better: tuple[str, str, str], worse: tuple[str, str, str]) -> None:
+    assert fit_score(*better) > fit_score(*worse)

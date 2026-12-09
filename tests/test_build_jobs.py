@@ -74,6 +74,12 @@ def test_short_salary(raw: str | None, expected: tuple[str | None, str | None]) 
         ("Ville de Lyon", "LinkedIn", "Public sector"),
         ("CMS in Germany", "LinkedIn", "Law firms"),
         ("Amazon", "LinkedIn", "Companies"),
+        ("Hays", "LinkedIn", "Recruiters"),
+        ("Vialegis - Legal Staffing Solutions", "LinkedIn", "Recruiters"),
+        ("UBS", "LinkedIn", "Finance"),
+        ("EY", "LinkedIn", "Law firms"),
+        ("SIG", "LinkedIn", "Public sector"),
+        ("beLab", "LinkedIn", "Legal Tech"),
     ],
 )
 def test_org_category(organization: str, source: str, expected: str) -> None:

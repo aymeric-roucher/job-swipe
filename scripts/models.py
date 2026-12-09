@@ -4,7 +4,7 @@ from typing import Literal
 from pydantic import BaseModel
 
 
-Category = Literal["Institutions", "Legal Tech", "Public sector", "Law firms", "Companies"]
+Category = Literal["Institutions", "Legal Tech", "Public sector", "Law firms", "Finance", "Recruiters", "Companies"]
 
 
 class Job(BaseModel):

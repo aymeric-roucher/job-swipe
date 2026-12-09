@@ -103,6 +103,7 @@ ORG_CATEGORIES: dict[str, tuple[str, ...]] = {
     "Legal Tech": (
         "doctrine", "harvey", "legora", "jus mundi", "tomorro", "mistral", "openai", "google deepmind", "hybridity", "rulemapping",
         "secjur", "septeo", "solve intelligence", "instaclause", "grubel", "helpcheck", "axelera ai", "nebius",
+        "belab", "silvernova", "silima", "struck",
     ),
     "Institutions": (
         "esm - european stability", "european investment bank", "international committee of the red cross",
@@ -113,22 +114,35 @@ ORG_CATEGORIES: dict[str, tuple[str, ...]] = {
         "deutsche rentenversicherung", "eth zürich", "etat de vaud", "federal office", "fødevarestyrelsen", "grand paris aménagement",
         "hochschule", "kanton ", "luxembourg institute of science", "ministerie ", "provincie ", "syndicat des eaux", "university of",
         "universidad", "ville de", "cdg69", "publicjobs", "de lijn", "la gazette des communes", "alsace habitat", "forum réfugiés",
-        "groupe sos", "udaf", "germans trias",
+        "groupe sos", "udaf", "germans trias", "fednot", "cm - christelijke mutualiteit", "i-mens", "ao foundation", "sig ",
     ),
     "Law firms": (
         "a&o shearman", "arendt", "cms ", "cabinet klar", "deloitte legal", "dirkzwager", "fyr legal", "freshfields", "gide",
         "gleiss lutz", "greenberg traurig", "ictrecht", "liedekerke", "linklaters", "littler", "morgan, lewis", "osborne clarke",
-        "pirola pennuto", "schoenherr", "schroeder & associés", "andersen in",
+        "pirola pennuto", "schoenherr", "schroeder & associés", "andersen in", "deloitte ", "ey ", "pkf attest", "vgd ",
+    ),
+    "Recruiters": (
+        "abl recruitment", "aeneas", "anderson wise", "angove partners", "atorus executive", "austin bright", "axl spa",
+        "b-recruited", "chess recruitment", "flex suisse", "gruppo proper", "hays", "jobster", "kingfisher recruitment",
+        "lexton stanley", "lhh", "michael page", "morgan philips", "randstad", "select hr", "taylor root", "vialegis",
+        "vivid resourcing", "winmatch", "youconnect", "eiffel", "empiric", "brandmr",
+    ),
+    "Finance": (
+        "airwallex", "apex group", "arag ", "argenta", "avega", "axa ", "banca ifis", "bcge", "belasko", "bny ", "bybit",
+        "capital fund management", "coinbase", "coni+partner", "corpay", "de vereende", "ebury", "generali", "hsbc",
+        "julius baer", "keytrade", "lloyds bank", "munich re", "oddo bhf", "p&v group", "peaks", "pictet", "pluxee", "ramp ",
+        "riverty", "rothschild", "satispay", "swissquote", "tokio marine", "ubp ", "ubs ", "unipol", "xb luxembourg",
+        "ārya banque",
     ),
 }
 
 
 def org_category(organization: str, source: str, title: str = "") -> str:
-    """Type of organization: Institutions, Legal Tech, Public sector, Law firms or Companies.
+    """Type of organization: Institutions, Legal Tech, Public sector, Law firms, Finance, Recruiters or Companies.
 
     An organization that is not in the lists counts as Legal Tech when the job title itself is a Legal Tech role.
     """
-    name = organization.lower()
+    name = organization.lower() + " "  # so that a short name such as "ey " only matches the whole word
     for category, prefixes in ORG_CATEGORIES.items():
         if name.startswith(prefixes):
             return category

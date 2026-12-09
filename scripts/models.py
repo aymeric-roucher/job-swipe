@@ -19,6 +19,7 @@ class Job(BaseModel):
     category: Category
     city: str | None
     country: str
+    place: str  # the city when it is a main city, else "Other": the entry of the location filter
     contract: str | None
     contract_type: ContractType
     salary: str | None  # in euros, for example "~€35k/year"

@@ -165,8 +165,8 @@ CITIES: dict[str, tuple[str, str]] = {
         "Austria": ("Vienna",), "Germany": ("Munich", "Berlin", "Frankfurt", "Hamburg", "Cologne", "Bonn"),
         "Sweden": ("Stockholm",), "Denmark": ("Copenhagen",), "Spain": ("Madrid", "Valencia", "Barcelona"), "Italy": ("Milan", "Rome"),
         "United Kingdom": ("London", "Edinburgh", "Manchester"), "Ireland": ("Dublin",), "Estonia": ("Tallinn",),
-        "Poland": ("Warsaw",), "Czechia": ("Prague",), "Finland": ("Helsinki",),
-        "United States": ("San Francisco", "Palo Alto", "San Mateo", "Mountain View", "New York"),
+        "Poland": ("Warsaw",), "Czechia": ("Prague",), "Finland": ("Helsinki",), "Slovakia": ("Bratislava", "Kosice"),
+        "United States": ("San Francisco", "Palo Alto", "San Mateo", "Mountain View", "Oakland", "San Jose", "New York"),
     }.items()
     for name in names
 }
@@ -178,6 +178,8 @@ def locate(city: str | None, country: str | None = None) -> tuple[str | None, st
     parts = [part.strip() for part in text.split(",")]
     if re.fullmatch(r"[A-Z]{2}|California", parts[-1]) and len(parts) > 1:  # "Vienna, VA": a state of the United States
         return parts[0], "United States"
+    if len(parts) >= 3 and parts[1] == "Île-de-France":  # the Paris suburbs (La Défense, Courbevoie...) count as Paris
+        return "Paris", "France"
     if len(parts) >= 3 and parts[-1] in COUNTRIES:  # LinkedIn's "City, Region, Country"; a district when the region is a city
         return CITIES[parts[1].lower()][0] if parts[1].lower() in CITIES and parts[0] != parts[1] else parts[0], parts[-1]
     known = [CITIES[name] for name in sorted(CITIES, key=lambda name: text.lower().find(name)) if name in text.lower()]
@@ -202,6 +204,16 @@ def contract_type(title: str, contract: str | None) -> str:
     """Kind of contract read from the title and the contract text. "Full-time" means full-time with no stated duration."""
     text = f"{title} {contract or ''}"
     return next((kind for kind, pattern in CONTRACT_TYPES.items() if re.search(pattern, text, re.I)), "Not stated")
+
+
+BAY_AREA: set[str] = {"San Francisco", "Palo Alto", "San Mateo", "Mountain View", "Oakland", "San Jose"}
+
+
+def place_of(city: str | None, country: str) -> str:
+    """Entry of the location filter: a main city, "Bay Area", or "Other" (minor towns are grouped per country)."""
+    if country == "United States" and city in BAY_AREA:
+        return "Bay Area"
+    return city if city and CITIES.get(city.lower()) == (city, country) else "Other"
 
 
 def job_id(url: str) -> str:
@@ -238,7 +250,7 @@ def board_job(company: str, posting: LeverPosting | AshbyPosting | GreenhousePos
     in_euros, original = short_salary(salary)
     return Job(
         id=job_id(url), title=title.strip(), organization=company, category=org_category(company, source),
-        city=locate(location)[0], country=locate(location)[1],
+        city=locate(location)[0], country=locate(location)[1], place=place_of(*locate(location)),
         contract=contract, contract_type=contract_type(title, contract), salary=in_euros, salary_original=original, posted=posted, url=url, summary=excerpt(description),
         fit=3, fit_reason="Legal Tech company", source=source,
     )
@@ -272,6 +284,7 @@ def load_linkedin(minimum_score: int = 2) -> list[Job]:
             id=job_id(url), title=posting.job_title, organization=posting.company_name,
             category=org_category(posting.company_name, "LinkedIn", posting.job_title),
             city=locate(posting.job_location)[0], country=locate(posting.job_location)[1],
+            place=place_of(*locate(posting.job_location)),
             contract=" · ".join(level for level in levels if level and level != "Not Applicable"),
             contract_type=contract_type(posting.job_title, posting.job_employment_type),
             salary=in_euros, salary_original=original, posted=posting.job_posted_date[:10] if posting.job_posted_date else None,
@@ -290,7 +303,7 @@ def load_institutional() -> list[Job]:
         city, country = locate(vacancy.city, vacancy.country)
         jobs.append(Job(
             **vacancy.model_dump(exclude={"salary", "salary_original", "category", "city", "country"}), id=job_id(vacancy.url),
-            category=vacancy.category or org_category(vacancy.organization, vacancy.source), city=city, country=country,
+            category=vacancy.category or org_category(vacancy.organization, vacancy.source), city=city, country=country, place=place_of(city, country),
             contract_type=contract_type(vacancy.title, vacancy.contract),
             salary=midpoint(vacancy.salary), salary_original=midpoint(vacancy.salary_original),
         ))

@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
-from build_jobs import contract_type, fit_score, is_relevant, locate, midpoint, org_category, short_salary  # noqa: E402
+from build_jobs import contract_type, fit_score, is_relevant, locate, place_of, midpoint, org_category, short_salary  # noqa: E402
 
 
 @pytest.mark.parametrize(
@@ -105,6 +105,7 @@ def test_midpoint(text: str | None, expected: str | None) -> None:
         ("Geneva, Geneva, Switzerland", None, ("Geneva", "Switzerland")),
         ("Betzdorf, Grevenmacher, Luxembourg", None, ("Betzdorf", "Luxembourg")),
         ("Innere Stadt, Vienna, Austria", None, ("Vienna", "Austria")),
+        ("Courbevoie, Île-de-France, France", None, ("Paris", "France")),
         ("Brussels Metropolitan Area", None, ("Brussels", "Belgium")),
         ("San Francisco, CA | New York City, NY", None, ("San Francisco", "United States")),
         ("Vienna, VA", None, ("Vienna", "United States")),
@@ -134,3 +135,12 @@ def test_locate(city: str, country: str | None, expected: tuple[str | None, str]
 )
 def test_contract_type(title: str, contract: str | None, expected: str) -> None:
     assert contract_type(title, contract) == expected
+
+
+@pytest.mark.parametrize(
+    ("city", "country", "expected"),
+    [("Paris", "France", "Paris"), ("Ghent", "Belgium", "Other"), (None, "Germany", "Other"), ("Palo Alto", "United States", "Bay Area"),
+     ("Vienna", "United States", "Other"), ("Bratislava", "Slovakia", "Bratislava")],
+)
+def test_place_of(city: str | None, country: str, expected: str) -> None:
+    assert place_of(city, country) == expected

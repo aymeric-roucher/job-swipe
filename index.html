@@ -188,9 +188,9 @@ const filters = { status: "all", salary: false, label: false, search: "", sort: 
 // Locations ticked by default: the candidate's stated preferences, plus the San Francisco Bay Area and London.
 const PREFERRED_COUNTRIES = ["Luxembourg", "Germany"];
 const PREFERRED_CITIES = ["Lyon", "Paris", "Strasbourg", "Geneva", "Lausanne", "Brussels", "The Hague", "Vienna", "London",
-  "San Francisco", "Palo Alto", "San Mateo", "Mountain View", "Oakland", "San Jose"];
-const isPreferredPlace = (job) => PREFERRED_COUNTRIES.includes(job.country) || PREFERRED_CITIES.includes(job.city);
-const placeOf = (job) => `${job.country} › ${job.city || "(city not stated)"}`;
+  "Bay Area"];
+const isPreferredPlace = (job) => PREFERRED_COUNTRIES.includes(job.country) || PREFERRED_CITIES.includes(job.place);
+const placeOf = (job) => `${job.country} › ${job.place}`;
 // Monthly figure of a salary text such as "~€3.8k/month", in thousands of euros, to sort on.
 const salaryOf = (job) => job.salary ? Number(job.salary.match(/([\d.]+)k/)[1]) : -1;
 const SORTERS = {
@@ -423,7 +423,8 @@ function createPicker(id, name, keyOf, groupOf, labelOf, onChange) {
     const words = search.value.toLowerCase();
     list.replaceChildren();
     for (const group of [...groups.keys()].sort((a, b) => a.localeCompare(b))) {
-      const keys = [...groups.get(group).keys()].sort((a, b) => a.localeCompare(b));
+      // Alphabetical, with the "Other" entry (minor towns grouped together) last.
+      const keys = [...groups.get(group).keys()].sort((a, b) => (labelOf(a) === "Other") - (labelOf(b) === "Other") || a.localeCompare(b));
       const shown = keys.filter((key) => `${group} ${labelOf(key)}`.toLowerCase().includes(words));
       if (shown.length === 0) continue;
       const ticked = keys.filter((key) => picker.selected.has(key)).length;

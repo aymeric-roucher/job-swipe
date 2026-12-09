@@ -10,6 +10,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).parent.parent
 JOBS: list[dict] = [
     {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": ["Lyon", "Paris", "Antwerp"][i], "country": ["France", "France", "Belgium"][i],
+     "place": ["Lyon", "Paris", "Other"][i],
      "category": ["Institutions", "Legal Tech", "Companies"][i],
      "fit_reason": ["Slovak required: you are native", None, None][i],
      "contract_type": ["Permanent", "Fixed-term", "Permanent"][i],

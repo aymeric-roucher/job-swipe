@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Job Swipe</title>
+<style>
+  :root {
+    --bg: #f4f1ec; --card: #fff; --ink: #1d1b19; --muted: #6f6a63; --line: #e6e1d9;
+    --like: #1f9d6b; --pass: #d9534f; --accent: #2f4b8f;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--ink);
+    display: flex; flex-direction: column; overscroll-behavior: none;
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 16px; max-width: 560px; width: 100%; margin: 0 auto;
+  }
+  header h1 { font-size: 18px; margin: 0; }
+  nav button {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    padding: 7px 12px; border-radius: 999px; font-size: 14px; cursor: pointer;
+  }
+  nav button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  main { flex: 1; min-height: 0; max-width: 560px; width: 100%; margin: 0 auto; padding: 0 16px; display: flex; flex-direction: column; }
+  #progress { font-size: 13px; color: var(--muted); text-align: center; padding-bottom: 8px; }
+  #stack { position: relative; flex: 1; min-height: 0; }
+  .card {
+    position: absolute; inset: 0; background: var(--card); border-radius: 18px;
+    box-shadow: 0 6px 24px rgba(0,0,0,.10); padding: 20px; overflow-y: auto;
+    touch-action: pan-y; user-select: none; will-change: transform;
+  }
+  .card.behind { transform: scale(.96) translateY(10px); opacity: .7; pointer-events: none; }
+  .card.leaving { transition: transform .3s ease-out, opacity .3s ease-out; }
+  .card.returning { transition: transform .2s ease-out; }
+  .org { font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
+  .card h2 { font-size: 22px; line-height: 1.2; margin: 6px 0 12px; }
+  .facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0 0 14px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 500; }
+  .card h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 4px; }
+  .card p { margin: 0; }
+  .fit { display: inline-block; font-size: 13px; padding: 3px 10px; border-radius: 999px; background: #eef2fb; color: var(--accent); margin-bottom: 8px; }
+  .card a.posting { display: inline-block; margin-top: 16px; color: var(--accent); font-weight: 600; }
+  .stamp {
+    position: absolute; top: 22px; font-size: 26px; font-weight: 800; padding: 4px 12px;
+    border: 4px solid; border-radius: 10px; opacity: 0; pointer-events: none; background: rgba(255,255,255,.85);
+  }
+  .stamp.like { left: 18px; color: var(--like); transform: rotate(-12deg); }
+  .stamp.pass { right: 18px; color: var(--pass); transform: rotate(12deg); }
+  #actions { display: flex; justify-content: center; gap: 22px; padding: 14px 0 calc(14px + env(safe-area-inset-bottom)); }
+  #actions button {
+    width: 62px; height: 62px; border-radius: 50%; border: none; background: var(--card);
+    box-shadow: 0 3px 12px rgba(0,0,0,.12); font-size: 26px; cursor: pointer;
+  }
+  #actions .pass { color: var(--pass); }
+  #actions .like { color: var(--like); }
+  #actions .undo { width: 46px; height: 46px; font-size: 18px; align-self: center; color: var(--muted); }
+  #actions button:disabled { opacity: .35; cursor: default; }
+  #empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+  #list { flex: 1; overflow-y: auto; padding-bottom: 24px; }
+  #list .row { background: var(--card); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; display: flex; gap: 10px; align-items: flex-start; }
+  #list .row div { flex: 1; }
+  #list .row a { color: var(--ink); font-weight: 600; text-decoration: none; }
+  #list .row small { display: block; color: var(--muted); }
+  #list .row button { border: none; background: none; color: var(--muted); font-size: 18px; cursor: pointer; }
+  #share { width: 100%; padding: 14px; border: none; border-radius: 12px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; margin-bottom: 14px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Job Swipe</h1>
+  <nav>
+    <button id="tab-swipe" class="active">Swipe</button>
+    <button id="tab-liked">Liked (<span id="liked-count">0</span>)</button>
+  </nav>
+</header>
+<main>
+  <section id="swipe-view" style="display:flex;flex-direction:column;flex:1;min-height:0">
+    <div id="progress"></div>
+    <div id="stack"></div>
+    <div id="actions">
+      <button class="pass" id="btn-pass" title="Pass (left arrow)">✕</button>
+      <button class="undo" id="btn-undo" title="Undo (backspace)">↩</button>
+      <button class="like" id="btn-like" title="Like (right arrow)">♥</button>
+    </div>
+  </section>
+  <section id="liked-view" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
+    <button id="share">Send my picks</button>
+    <div id="list"></div>
+  </section>
+</main>
+<script>
+const STORAGE_KEY = "job-swipe-decisions-v1";
+const SWIPE_THRESHOLD = 90;
+let jobs = [];
+// history is an ordered list of {id, choice}; the order allows undo.
+let history = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+
+const $ = (id) => document.getElementById(id);
+const save = () => localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
+const decided = () => new Set(history.map((h) => h.id));
+const remaining = () => { const d = decided(); return jobs.filter((j) => !d.has(j.id)); };
+const liked = () => history.filter((h) => h.choice === "like").map((h) => jobs.find((j) => j.id === h.id)).filter(Boolean);
+
+function element(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function formatDate(iso) {
+  return new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+}
+
+function buildCard(job) {
+  const card = element("article", "card");
+  card.append(element("div", "stamp like", "LIKE"), element("div", "stamp pass", "PASS"));
+  card.append(element("div", "org", job.organization), element("h2", "", job.title));
+  if (job.fit_reason) card.append(element("div", "fit", job.fit_reason));
+  const facts = element("dl", "facts");
+  const addFact = (label, value) => { if (value) facts.append(element("dt", "", label), element("dd", "", value)); };
+  addFact("Location", [job.city, job.country].filter(Boolean).join(", "));
+  addFact("Salary", job.salary ? job.salary + (job.salary_is_estimate ? " (estimate)" : "") : "Not stated");
+  addFact("Contract", job.contract);
+  addFact("Deadline", job.deadline ? formatDate(job.deadline) : null);
+  addFact("Posted", job.posted ? formatDate(job.posted) : null);
+  card.append(facts);
+  if (job.summary) card.append(element("h3", "", "The job"), element("p", "", job.summary));
+  if (job.requirements) card.append(element("h3", "", "Requirements"), element("p", "", job.requirements));
+  const link = element("a", "posting", "Open the full posting ↗");
+  link.href = job.url; link.target = "_blank"; link.rel = "noopener";
+  card.append(link);
+  return card;
+}
+
+function render() {
+  const queue = remaining();
+  const stack = $("stack");
+  stack.replaceChildren();
+  $("progress").textContent = jobs.length ? `${jobs.length - queue.length} of ${jobs.length} reviewed` : "";
+  $("liked-count").textContent = liked().length;
+  $("btn-undo").disabled = history.length === 0;
+  $("btn-like").disabled = $("btn-pass").disabled = queue.length === 0;
+  if (queue.length === 0) {
+    stack.append(element("div", "", jobs.length ? "All done! Check your liked jobs and send your picks." : "Loading…"));
+    stack.firstChild.id = "empty";
+    return;
+  }
+  if (queue[1]) { const behind = buildCard(queue[1]); behind.classList.add("behind"); stack.append(behind); }
+  const top = buildCard(queue[0]);
+  stack.append(top);
+  attachDrag(top, queue[0]);
+}
+
+function decide(job, choice, card) {
+  history.push({ id: job.id, choice });
+  save();
+  card.classList.add("leaving");
+  const direction = choice === "like" ? 1 : -1;
+  card.style.transform = `translateX(${direction * window.innerWidth}px) rotate(${direction * 20}deg)`;
+  card.style.opacity = "0";
+  setTimeout(render, 250);
+}
+
+function attachDrag(card, job) {
+  let startX = null, startY = null, deltaX = 0, dragging = false;
+  const likeStamp = card.querySelector(".stamp.like"), passStamp = card.querySelector(".stamp.pass");
+  card.addEventListener("pointerdown", (event) => {
+    if (event.target.closest("a")) return;
+    startX = event.clientX; startY = event.clientY; deltaX = 0; dragging = false;
+    card.classList.remove("returning");
+  });
+  card.addEventListener("pointermove", (event) => {
+    if (startX === null) return;
+    deltaX = event.clientX - startX;
+    const deltaY = event.clientY - startY;
+    // Only start a horizontal drag when the gesture is clearly horizontal, so vertical scrolling of the card still works.
+    if (!dragging && Math.abs(deltaX) > 12 && Math.abs(deltaX) > Math.abs(deltaY)) { dragging = true; card.setPointerCapture(event.pointerId); }
+    if (!dragging) return;
+    card.style.transform = `translateX(${deltaX}px) rotate(${deltaX / 18}deg)`;
+    likeStamp.style.opacity = Math.max(0, Math.min(1, deltaX / SWIPE_THRESHOLD));
+    passStamp.style.opacity = Math.max(0, Math.min(1, -deltaX / SWIPE_THRESHOLD));
+  });
+  const release = () => {
+    if (startX === null) return;
+    startX = null;
+    if (!dragging) return;
+    if (Math.abs(deltaX) > SWIPE_THRESHOLD) return decide(job, deltaX > 0 ? "like" : "pass", card);
+    card.classList.add("returning");
+    card.style.transform = "";
+    likeStamp.style.opacity = passStamp.style.opacity = 0;
+  };
+  card.addEventListener("pointerup", release);
+  card.addEventListener("pointercancel", release);
+}
+
+function decideTop(choice) {
+  const queue = remaining();
+  const card = $("stack").querySelector(".card:not(.behind)");
+  if (queue.length && card && !card.classList.contains("leaving")) decide(queue[0], choice, card);
+}
+
+function undo() { if (history.pop()) { save(); render(); } }
+
+function renderLiked() {
+  const list = $("list");
+  list.replaceChildren();
+  const likedJobs = liked();
+  $("share").hidden = likedJobs.length === 0;
+  if (likedJobs.length === 0) list.append(element("div", "", "No liked jobs yet. Swipe right on the ones you like."));
+  for (const job of likedJobs) {
+    const row = element("div", "row"), body = element("div");
+    const link = element("a", "", job.title);
+    link.href = job.url; link.target = "_blank"; link.rel = "noopener";
+    const details = [job.organization, job.city, job.deadline ? "deadline " + formatDate(job.deadline) : null].filter(Boolean).join(" · ");
+    body.append(link, element("small", "", details));
+    const remove = element("button", "", "✕");
+    remove.title = "Remove from liked";
+    remove.onclick = () => { history = history.filter((h) => h.id !== job.id); save(); render(); renderLiked(); };
+    row.append(body, remove);
+    list.append(row);
+  }
+}
+
+async function share() {
+  const passedCount = history.filter((h) => h.choice === "pass").length;
+  const lines = liked().map((job) => `♥ ${job.title} (${job.organization}, ${job.city || job.country})\n${job.url}`);
+  const text = `My job picks: ${lines.length} liked, ${passedCount} passed, ${remaining().length} not reviewed yet.\n\n${lines.join("\n\n")}`;
+  if (navigator.share) return navigator.share({ title: "My job picks", text });
+  await navigator.clipboard.writeText(text);
+  $("share").textContent = "Copied! Paste it in a message";
+  setTimeout(() => { $("share").textContent = "Send my picks"; }, 2500);
+}
+
+function showTab(name) {
+  $("swipe-view").hidden = name !== "swipe";
+  $("liked-view").hidden = name !== "liked";
+  $("tab-swipe").classList.toggle("active", name === "swipe");
+  $("tab-liked").classList.toggle("active", name === "liked");
+  if (name === "liked") renderLiked();
+}
+
+$("btn-like").onclick = () => decideTop("like");
+$("btn-pass").onclick = () => decideTop("pass");
+$("btn-undo").onclick = undo;
+$("share").onclick = share;
+$("tab-swipe").onclick = () => showTab("swipe");
+$("tab-liked").onclick = () => showTab("liked");
+document.addEventListener("keydown", (event) => {
+  if ($("swipe-view").hidden) return;
+  if (event.key === "ArrowRight") decideTop("like");
+  if (event.key === "ArrowLeft") decideTop("pass");
+  if (event.key === "Backspace") undo();
+});
+
+render();
+fetch("jobs.json", { cache: "no-store" })
+  .then((response) => { if (!response.ok) throw new Error(`jobs.json: HTTP ${response.status}`); return response.json(); })
+  .then((data) => { jobs = data; render(); });
+</script>
+</body>
+</html>

@@ -2,3 +2,5 @@ tmp/
 .env
 __pycache__/
 .venv/
+JOB.md
+PROMPT.md

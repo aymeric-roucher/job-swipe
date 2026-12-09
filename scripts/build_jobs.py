@@ -119,7 +119,7 @@ def load_linkedin(minimum_score: int = 2) -> list[dict]:
 
 def load_institutional() -> list[dict]:
     jobs = json.loads((ROOT / "tmp/institutional.json").read_text())
-    return [{**job, "id": job_id(job["url"]), "posted": None} for job in jobs if job["fit"] >= 3]
+    return [{**job, "id": job_id(job["url"]), "posted": None} for job in jobs if job["fit"] >= 2]
 
 
 def main() -> None:

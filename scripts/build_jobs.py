@@ -216,6 +216,29 @@ def place_of(city: str | None, country: str) -> str:
     return city if city and CITIES.get(city.lower()) == (city, country) else "Other"
 
 
+# Jobs posted by a recruiter, filed under the type of the real employer as described in the posting (by job id).
+# A recruiter posting that is not listed here stays under "Recruiters".
+RECRUITER_DESTINATIONS: dict[str, list[str]] = {
+    "Institutions": ["f7ba0480f0c9"],
+    "Legal Tech": ["fd9dabf672f8"],
+    "Law firms": ["6725c66a232e", "c0756bf80cde", "b3cd3bf83c01", "0d74548c8a33", "72e57f47acc4"],
+    "Public sector": [
+        "67d81128de35", "3ff9188b34f9", "b6b6c68f221b", "a438366703b0", "74040a832a54", "0dccb2095058", "4f04f81dc2da",
+        "93bbc4c94d4c", "c97d1d26dec9", "a4ccafad3d35", "5aabe9b08b8c", "e2c51aa50ffc", "f93c31692c86", "a3867be0b91f",
+        "6d33d60df593",
+    ],
+    "Finance": [
+        "6e46de01379c", "2c268ff62fa2", "e548cceb85d8", "d384743a5413", "ba41ca2e3ef1", "eb2a62b1d43a", "f75ea5627829",
+        "b44bb8c51141", "b28f34932050", "a0a105f614d4", "900ea514f4b1",
+    ],
+    "Companies": [
+        "82047e726466", "d50a78be460c", "d11bce2a383d", "cf0549f04efe", "eae304f1ba28", "370766dd2add", "1a4adddb1b5b",
+        "c55d83f6be46", "1b7298adf5ed", "16d8a3f1694a", "f569c1be4b38", "915a0029c32b",
+    ],
+}
+DESTINATION_OF: dict[str, str] = {job: category for category, jobs in RECRUITER_DESTINATIONS.items() for job in jobs}
+
+
 def job_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
@@ -327,6 +350,8 @@ def main() -> None:
         texts |= {job_id_: CardText.model_validate(text) for job_id_, text in json.loads(path.read_text()).items()}
     for job in unique:
         job.fit_reason = labels.get(job.id)
+        if job.category == "Recruiters" and job.id in DESTINATION_OF:
+            job.category = DESTINATION_OF[job.id]
         if job.id in texts:
             job.summary, job.requirements = texts[job.id].summary, texts[job.id].requirements
     (ROOT / "jobs.json").write_text(json.dumps([job.model_dump() for job in unique], ensure_ascii=False, indent=1))

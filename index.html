@@ -474,6 +474,7 @@ function createPicker(id, name, keyOf, groupOf, labelOf, onChange) {
 function syncCategoryButtons() {
   for (const button of $("filter-category").children) {
     const category = button.dataset.value;
+    button.hidden = category !== "all" && !jobs.some((job) => job.category === category); // no button for an empty type
     const wanted = category === "all" ? [] : [...new Set(jobs.filter((job) => job.category === category).map((job) => job.organization))];
     button.classList.toggle("active", wanted.length === orgPicker.selected.size && wanted.every((name) => orgPicker.selected.has(name)));
   }
@@ -556,6 +557,7 @@ render();
 fetch("jobs.json", { cache: "no-store" })
   .then((response) => { if (!response.ok) throw new Error(`jobs.json: HTTP ${response.status}`); return response.json(); })
   .then((data) => { jobs = data;
+    syncCategoryButtons();
     for (const job of jobs) if (isPreferredPlace(job)) placePicker.selected.add(placeOf(job));
     render(); orgPicker.render(); placePicker.render(); contractPicker.render(); });
 </script>

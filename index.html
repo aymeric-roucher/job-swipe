@@ -315,7 +315,8 @@ function renderOrgs() {
   const search = $("orgs-search").value.toLowerCase();
   const list = $("orgs-list");
   list.replaceChildren();
-  for (const organization of [...counts.keys()].sort((a, b) => a.localeCompare(b))) {
+  // Ticked organizations first, then alphabetical.
+  for (const organization of [...counts.keys()].sort((a, b) => selectedOrgs.has(b) - selectedOrgs.has(a) || a.localeCompare(b))) {
     if (!organization.toLowerCase().includes(search)) continue;
     const label = element("label"), box = element("input");
     box.type = "checkbox";

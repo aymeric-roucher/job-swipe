@@ -68,7 +68,18 @@
   #list .row div { flex: 1; }
   #list .row a { color: var(--ink); font-weight: 600; text-decoration: none; }
   #list .row small { display: block; color: var(--muted); }
-  #list .row button { border: none; background: none; color: var(--muted); font-size: 18px; cursor: pointer; }
+  #list .row button { border: 1px solid var(--line); background: none; color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 5px 11px; }
+  #list .row button.like.on { background: var(--like); border-color: var(--like); color: #fff; }
+  #list .row button.pass.on { background: var(--pass); border-color: var(--pass); color: #fff; }
+  .pill { font-size: 12px; opacity: .7; }
+  #filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-bottom: 10px; }
+  #search { flex: 1 1 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 16px; background: var(--card); }
+  .picker { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--card); }
+  .picker button { border: none; background: none; padding: 6px 11px; font-size: 13px; cursor: pointer; color: var(--ink); }
+  .picker button.active { background: var(--ink); color: #fff; }
+  .check { font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+  #total { font-size: 13px; color: var(--muted); margin-left: auto; }
+  body.wide header, body.wide main { max-width: 860px; }
   #share { width: 100%; padding: 14px; border: none; border-radius: 12px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; margin-bottom: 14px; }
   [hidden] { display: none !important; }
 </style>
@@ -77,8 +88,8 @@
 <header>
   <h1>Job Swipe</h1>
   <nav>
-    <button id="tab-swipe" class="active">Swipe</button>
-    <button id="tab-liked">Liked (<span id="liked-count">0</span>)</button>
+    <button id="tab-swipe" class="active">Swipe <span class="pill" id="swipe-count"></span></button>
+    <button id="tab-all">All jobs <span class="pill" id="all-count"></span></button>
   </nav>
 </header>
 <main>
@@ -91,8 +102,19 @@
       <button class="like" id="btn-like" title="Like (right arrow)">♥</button>
     </div>
   </section>
-  <section id="liked-view" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
-    <button id="share">Send my picks</button>
+  <section id="all-view" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
+    <div id="filters">
+      <input id="search" type="search" placeholder="Search title, organization, city">
+      <div class="picker" id="filter-status">
+        <button data-value="all" class="active">All</button><button data-value="like">Yes</button><button data-value="pass">No</button><button data-value="todo">Not swiped</button>
+      </div>
+      <div class="picker" id="filter-source">
+        <button data-value="all" class="active">All sources</button><button data-value="Institution">Institutions</button><button data-value="Legal Tech">Legal Tech</button><button data-value="LinkedIn">LinkedIn</button>
+      </div>
+      <label class="check"><input type="checkbox" id="filter-salary"> Salary stated</label>
+      <span id="total"></span>
+    </div>
+    <button id="share" hidden>Send my picks</button>
     <div id="list"></div>
   </section>
 </main>
@@ -108,6 +130,9 @@ const save = () => localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
 const decided = () => new Set(history.map((h) => h.id));
 const remaining = () => { const d = decided(); return jobs.filter((j) => !d.has(j.id)); };
 const liked = () => history.filter((h) => h.choice === "like").map((h) => jobs.find((j) => j.id === h.id)).filter(Boolean);
+const choiceOf = (id) => history.find((h) => h.id === id)?.choice;
+const sourceOf = (job) => job.source === "LinkedIn" ? "LinkedIn" : job.source === "company hiring board" ? "Legal Tech" : "Institution";
+const filters = { status: "all", source: "all", salary: false, search: "" };
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -146,11 +171,12 @@ function render() {
   const stack = $("stack");
   stack.replaceChildren();
   $("progress").textContent = jobs.length ? `${jobs.length - queue.length} of ${jobs.length} reviewed` : "";
-  $("liked-count").textContent = liked().length;
+  $("swipe-count").textContent = queue.length;
+  $("all-count").textContent = jobs.length;
   $("btn-undo").disabled = history.length === 0;
   $("btn-like").disabled = $("btn-pass").disabled = queue.length === 0;
   if (queue.length === 0) {
-    stack.append(element("div", "", jobs.length ? "All done! Check your liked jobs and send your picks." : "Loading…"));
+    stack.append(element("div", "", jobs.length ? "All done! Open All jobs, filter on Yes, and send your picks." : "Loading…"));
     stack.firstChild.id = "empty";
     return;
   }
@@ -210,23 +236,50 @@ function decideTop(choice) {
 
 function undo() { if (history.pop()) { save(); render(); } }
 
-function renderLiked() {
+function setChoice(job, choice) {
+  const previous = choiceOf(job.id);
+  history = history.filter((h) => h.id !== job.id);
+  if (choice !== previous) history.push({ id: job.id, choice });
+  save(); render(); renderAll();
+}
+
+function renderAll() {
   const list = $("list");
   list.replaceChildren();
-  const likedJobs = liked();
-  $("share").hidden = likedJobs.length === 0;
-  if (likedJobs.length === 0) list.append(element("div", "", "No liked jobs yet. Swipe right on the ones you like."));
-  for (const job of likedJobs) {
+  const words = filters.search.toLowerCase().split(/\s+/).filter(Boolean);
+  const shown = jobs.filter((job) => {
+    const choice = choiceOf(job.id) || "todo";
+    const text = [job.title, job.organization, job.city, job.country].filter(Boolean).join(" ").toLowerCase();
+    return (filters.status === "all" || filters.status === choice)
+      && (filters.source === "all" || filters.source === sourceOf(job))
+      && (!filters.salary || job.salary)
+      && words.every((word) => text.includes(word));
+  });
+  $("total").textContent = `${shown.length} of ${jobs.length}`;
+  $("share").hidden = filters.status !== "like" || shown.length === 0;
+  for (const job of shown) {
     const row = element("div", "row"), body = element("div");
     const link = element("a", "", job.title);
     link.href = job.url; link.target = "_blank"; link.rel = "noopener";
-    const details = [job.organization, job.city, job.deadline ? "deadline " + formatDate(job.deadline) : null].filter(Boolean).join(" · ");
+    const details = [job.organization, job.city, job.salary, job.deadline ? "deadline " + formatDate(job.deadline) : null].filter(Boolean).join(" · ");
     body.append(link, element("small", "", details));
-    const remove = element("button", "", "✕");
-    remove.title = "Remove from liked";
-    remove.onclick = () => { history = history.filter((h) => h.id !== job.id); save(); render(); renderLiked(); };
-    row.append(body, remove);
+    const choice = choiceOf(job.id);
+    const yes = element("button", "like" + (choice === "like" ? " on" : ""), "Yes");
+    const no = element("button", "pass" + (choice === "pass" ? " on" : ""), "No");
+    yes.onclick = () => setChoice(job, "like");
+    no.onclick = () => setChoice(job, "pass");
+    row.append(body, yes, no);
     list.append(row);
+  }
+}
+
+function bindPicker(id, key) {
+  for (const button of $(id).children) {
+    button.onclick = () => {
+      filters[key] = button.dataset.value;
+      for (const other of $(id).children) other.classList.toggle("active", other === button);
+      renderAll();
+    };
   }
 }
 
@@ -242,10 +295,11 @@ async function share() {
 
 function showTab(name) {
   $("swipe-view").hidden = name !== "swipe";
-  $("liked-view").hidden = name !== "liked";
+  $("all-view").hidden = name !== "all";
   $("tab-swipe").classList.toggle("active", name === "swipe");
-  $("tab-liked").classList.toggle("active", name === "liked");
-  if (name === "liked") renderLiked();
+  $("tab-all").classList.toggle("active", name === "all");
+  document.body.classList.toggle("wide", name === "all");
+  if (name === "all") renderAll();
 }
 
 $("btn-like").onclick = () => decideTop("like");
@@ -253,9 +307,14 @@ $("btn-pass").onclick = () => decideTop("pass");
 $("btn-undo").onclick = undo;
 $("share").onclick = share;
 $("tab-swipe").onclick = () => showTab("swipe");
-$("tab-liked").onclick = () => showTab("liked");
+$("tab-all").onclick = () => showTab("all");
+bindPicker("filter-status", "status");
+bindPicker("filter-source", "source");
+$("filter-salary").onchange = (event) => { filters.salary = event.target.checked; renderAll(); };
+$("search").oninput = (event) => { filters.search = event.target.value; renderAll(); };
 document.addEventListener("keydown", (event) => {
   if ($("swipe-view").hidden) return;
+  if (event.target.tagName === "INPUT") return;
   if (event.key === "ArrowRight") decideTop("like");
   if (event.key === "ArrowLeft") decideTop("pass");
   if (event.key === "Backspace") undo();

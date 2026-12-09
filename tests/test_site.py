@@ -43,10 +43,20 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         page.mouse.move(380, 305, steps=5)
         page.mouse.up()
         assert history()[-1] == {"id": "job1", "choice": "like"}
-        assert page.inner_text("#liked-count") == "2"
         assert page.inner_text("#progress") == "2 of 3 reviewed"
-        page.click("#tab-liked")
-        assert page.locator("#list .row").count() == 2
+        # All jobs tab: every job listed, with filters by status and by text, and a choice editable from the list.
+        page.click("#tab-all")
         assert page.locator("#swipe-view").is_hidden()
+        assert page.locator("#list .row").count() == 3
+        page.click("#filter-status button[data-value=like]")
+        assert page.locator("#list .row").count() == 2
+        assert page.locator("#share").is_visible()
+        page.click("#filter-status button[data-value=all]")
+        page.fill("#search", "officer 2")
+        assert page.locator("#list .row").count() == 1
+        page.click("#list .row button.pass")
+        assert history()[-1] == {"id": "job2", "choice": "pass"}
+        page.click("#filter-status button[data-value=todo]")
+        assert page.locator("#list .row").count() == 0
         browser.close()
     server.shutdown()

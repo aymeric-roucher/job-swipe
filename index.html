@@ -88,13 +88,15 @@
   .picker button { border: none; background: none; padding: 6px 11px; font-size: 13px; cursor: pointer; color: var(--ink); }
   .picker button.active { background: var(--ink); color: #fff; }
   .picker { flex-wrap: wrap; border-radius: 16px; }
-  #orgs { position: relative; }
-  #orgs-button, #sort { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 11px; font-size: 13px; cursor: pointer; }
-  #orgs-panel { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; width: min(340px, 86vw); background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.15); padding: 10px; }
-  #orgs-search { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 16px; }
-  #orgs-list { max-height: 300px; overflow-y: auto; margin-top: 8px; }
-  #orgs-list label { display: flex; gap: 8px; align-items: baseline; padding: 5px 2px; font-size: 14px; cursor: pointer; }
-  #orgs-list label small { color: var(--muted); margin-left: auto; }
+  .multi { position: relative; }
+  .multi-button, #sort { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 11px; font-size: 13px; cursor: pointer; }
+  .multi-panel { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; width: min(340px, 86vw); background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.15); padding: 10px; }
+  .multi-search { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 16px; }
+  .multi-list { max-height: 300px; overflow-y: auto; margin-top: 8px; }
+  .multi-list label { display: flex; gap: 8px; align-items: baseline; padding: 5px 2px; font-size: 14px; cursor: pointer; }
+  .multi-list label.group { font-weight: 600; margin-top: 4px; }
+  .multi-list label.item { padding-left: 22px; }
+  .multi-list label small { color: var(--muted); margin-left: auto; font-weight: 400; }
   .check { font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
   #total { font-size: 13px; color: var(--muted); margin-left: auto; }
   body.wide header, body.wide main { max-width: 860px; }
@@ -131,13 +133,8 @@
       <div class="picker" id="filter-category">
         <button data-value="all" class="active">All orgs</button><button data-value="Institutions">Institutions</button><button data-value="Legal Tech">Legal Tech</button><button data-value="Public sector">Public sector</button><button data-value="Law firms">Law firms</button><button data-value="Companies">Companies</button>
       </div>
-      <div id="orgs">
-        <button id="orgs-button"></button>
-        <div id="orgs-panel" hidden>
-          <input id="orgs-search" type="search" placeholder="Search organizations">
-          <div id="orgs-list"></div>
-        </div>
-      </div>
+      <div class="multi" id="orgs"></div>
+      <div class="multi" id="places"></div>
       <select id="sort">
         <option value="fit">Sort: best match</option>
         <option value="salary">Sort: salary (high to low)</option>
@@ -176,10 +173,9 @@ const remaining = () => { const d = decided(); return jobs.filter((j) => !d.has(
 const liked = () => history.filter((h) => h.choice === "like").map((h) => jobs.find((j) => j.id === h.id)).filter(Boolean);
 const choiceOf = (id) => history.find((h) => h.id === id)?.choice;
 const filters = { status: "all", salary: false, search: "", sort: "fit" };
-// Organizations ticked in the picker; empty means all of them.
-let selectedOrgs = new Set();
-// Highest figure of a salary text such as "€3.8k-6k/month", per year, to sort on.
-const salaryOf = (job) => job.salary ? Math.max(...[...job.salary.matchAll(/([\d.]+)k/g)].map((match) => Number(match[1]))) * (job.salary.includes("/month") ? 12 : 1) : -1;
+const placeOf = (job) => `${job.country} › ${job.city || "(city not stated)"}`;
+// Monthly figure of a salary text such as "~€3.8k/month", in thousands of euros, to sort on.
+const salaryOf = (job) => job.salary ? Number(job.salary.match(/([\d.]+)k/)[1]) : -1;
 const SORTERS = {
   salary: (a, b) => salaryOf(b) - salaryOf(a),
   deadline: (a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"),
@@ -352,7 +348,8 @@ function renderAll() {
     const choice = choiceOf(job.id) || "todo";
     const text = [job.title, job.organization, job.city, job.country].filter(Boolean).join(" ").toLowerCase();
     return (filters.status === "all" || filters.status === choice)
-      && (selectedOrgs.size === 0 || selectedOrgs.has(job.organization))
+      && (orgPicker.selected.size === 0 || orgPicker.selected.has(job.organization))
+      && (placePicker.selected.size === 0 || placePicker.selected.has(placeOf(job)))
       && (!filters.salary || job.salary)
       && words.every((word) => text.includes(word));
   });
@@ -374,35 +371,76 @@ function renderAll() {
   });
 }
 
-function renderOrgs() {
-  const counts = new Map();
-  for (const job of jobs) counts.set(job.organization, (counts.get(job.organization) || 0) + 1);
-  $("orgs-button").textContent = selectedOrgs.size ? `Organizations (${selectedOrgs.size}) ▾` : "Organizations (all) ▾";
-  const search = $("orgs-search").value.toLowerCase();
-  const list = $("orgs-list");
-  list.replaceChildren();
-  // Ticked organizations first, then alphabetical.
-  for (const organization of [...counts.keys()].sort((a, b) => selectedOrgs.has(b) - selectedOrgs.has(a) || a.localeCompare(b))) {
-    if (!organization.toLowerCase().includes(search)) continue;
-    const label = element("label"), box = element("input");
-    box.type = "checkbox";
-    box.checked = selectedOrgs.has(organization);
-    box.onchange = () => {
-      if (box.checked) selectedOrgs.add(organization); else selectedOrgs.delete(organization);
-      // A hand-picked set no longer matches a category button, unless it is empty (all organizations).
-      for (const button of $("filter-category").children) button.classList.toggle("active", selectedOrgs.size === 0 && button.dataset.value === "all");
-      renderOrgs(); renderAll();
-    };
-    label.append(box, element("span", "", organization), element("small", "", counts.get(organization)));
-    list.append(label);
+// A dropdown with a search bar and nested checkboxes: groups (ticking one ticks all its items) and items.
+// `selected` holds the ticked item keys; empty means no filter. `keyOf` and `groupOf` read a job; `labelOf` shows a key.
+function createPicker(id, name, keyOf, groupOf, labelOf, onChange) {
+  const root = $(id), button = element("button", "multi-button"), panel = element("div", "multi-panel");
+  const search = element("input", "multi-search"), list = element("div", "multi-list");
+  search.type = "search"; search.placeholder = `Search ${name}`;
+  panel.hidden = true;
+  panel.append(search, list);
+  root.append(button, panel);
+  const picker = { selected: new Set(), render };
+
+  function row(className, label, count, checked, indeterminate, toggle) {
+    const line = element("label", className), box = element("input");
+    box.type = "checkbox"; box.checked = checked; box.indeterminate = indeterminate;
+    box.onchange = () => { toggle(box.checked); render(); onChange(); };
+    line.append(box, element("span", "", label), element("small", "", count));
+    return line;
+  }
+
+  function render() {
+    const groups = new Map(); // group -> Map(item key -> number of jobs)
+    for (const job of jobs) {
+      if (!groups.has(groupOf(job))) groups.set(groupOf(job), new Map());
+      const items = groups.get(groupOf(job));
+      items.set(keyOf(job), (items.get(keyOf(job)) || 0) + 1);
+    }
+    button.textContent = `${name[0].toUpperCase()}${name.slice(1)} (${picker.selected.size || "all"}) ▾`;
+    const words = search.value.toLowerCase();
+    list.replaceChildren();
+    for (const group of [...groups.keys()].sort((a, b) => a.localeCompare(b))) {
+      const keys = [...groups.get(group).keys()].sort((a, b) => a.localeCompare(b));
+      const shown = keys.filter((key) => `${group} ${labelOf(key)}`.toLowerCase().includes(words));
+      if (shown.length === 0) continue;
+      const ticked = keys.filter((key) => picker.selected.has(key)).length;
+      const total = keys.reduce((sum, key) => sum + groups.get(group).get(key), 0);
+      list.append(row("group", group, total, ticked === keys.length, ticked > 0 && ticked < keys.length, (checked) => {
+        for (const key of keys) if (checked) picker.selected.add(key); else picker.selected.delete(key);
+      }));
+      for (const key of shown) {
+        list.append(row("item", labelOf(key), groups.get(group).get(key), picker.selected.has(key), false, (checked) => {
+          if (checked) picker.selected.add(key); else picker.selected.delete(key);
+        }));
+      }
+    }
+  }
+
+  button.onclick = () => { panel.hidden = !panel.hidden; };
+  search.oninput = render;
+  document.addEventListener("click", (event) => { if (!event.target.closest("#" + id)) panel.hidden = true; });
+  return picker;
+}
+
+// The type buttons mirror the organization picker: active when exactly that type's organizations are ticked.
+function syncCategoryButtons() {
+  for (const button of $("filter-category").children) {
+    const category = button.dataset.value;
+    const wanted = category === "all" ? [] : [...new Set(jobs.filter((job) => job.category === category).map((job) => job.organization))];
+    button.classList.toggle("active", wanted.length === orgPicker.selected.size && wanted.every((name) => orgPicker.selected.has(name)));
   }
 }
 
+const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => job.category, (key) => key, () => { syncCategoryButtons(); renderAll(); });
+const placePicker = createPicker("places", "locations", placeOf, (job) => job.country, (key) => key.split(" › ")[1], () => renderAll());
+
 function pickCategory(button) {
   const category = button.dataset.value;
-  selectedOrgs = new Set(category === "all" ? [] : jobs.filter((job) => job.category === category).map((job) => job.organization));
-  for (const other of $("filter-category").children) other.classList.toggle("active", other === button);
-  renderOrgs(); renderAll();
+  orgPicker.selected.clear();
+  if (category !== "all") for (const job of jobs) if (job.category === category) orgPicker.selected.add(job.organization);
+  syncCategoryButtons();
+  orgPicker.render(); renderAll();
 }
 
 function bindPicker(id, key) {
@@ -431,7 +469,7 @@ function showTab(name) {
   $("tab-swipe").classList.toggle("active", name === "swipe");
   $("tab-all").classList.toggle("active", name === "all");
   document.body.classList.toggle("wide", name === "all");
-  if (name === "all") { renderOrgs(); renderAll(); }
+  if (name === "all") { orgPicker.render(); placePicker.render(); renderAll(); }
 }
 
 $("btn-like").onclick = () => decideTop("like");
@@ -442,9 +480,6 @@ $("tab-swipe").onclick = () => showTab("swipe");
 $("tab-all").onclick = () => showTab("all");
 bindPicker("filter-status", "status");
 for (const button of $("filter-category").children) button.onclick = () => pickCategory(button);
-$("orgs-button").onclick = () => { $("orgs-panel").hidden = !$("orgs-panel").hidden; };
-$("orgs-search").oninput = renderOrgs;
-document.addEventListener("click", (event) => { if (!event.target.closest("#orgs")) $("orgs-panel").hidden = true; });
 $("sort").onchange = (event) => { filters.sort = event.target.value; renderAll(); };
 $("filter-salary").onchange = (event) => { filters.salary = event.target.checked; renderAll(); };
 $("search").oninput = (event) => { filters.search = event.target.value; renderAll(); };
@@ -469,7 +504,7 @@ document.addEventListener("keydown", (event) => {
 render();
 fetch("jobs.json", { cache: "no-store" })
   .then((response) => { if (!response.ok) throw new Error(`jobs.json: HTTP ${response.status}`); return response.json(); })
-  .then((data) => { jobs = data; render(); renderOrgs(); });
+  .then((data) => { jobs = data; render(); orgPicker.render(); placePicker.render(); });
 </script>
 </body>
 </html>

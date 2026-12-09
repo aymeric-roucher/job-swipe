@@ -64,13 +64,13 @@ PER_EURO: dict[str, float] = {"€": 1, "$": 1.088, "£": 0.8339, "A$": 1.6507, 
 def short_amount(value: float) -> str:
     if value >= 1e6:
         return f"{value / 1e6:.1f}M"
-    return f"{value / 1e3:.1f}k" if value < 1e4 else f"{value / 1e3:.0f}k"
+    return f"{value / 1e3:.1f}k" if value < 1e5 else f"{value / 1e3:.0f}k"
 
 
 def short_salary(raw: str | None) -> tuple[str | None, str | None]:
-    """Salary in euros, and in its original currency when it was converted. A range is shown as "~" plus its midpoint.
+    """Monthly salary in euros, and in its original currency when it was converted. A range becomes "~" plus its midpoint.
 
-    For example "$99.2K - $181.3K" becomes ("~€129k/year", "~$140k/year").
+    For example "$99.2K - $181.3K" (per year) becomes ("~€10.7k/month", "~$11.7k/month").
     """
     if raw is None:
         return None, None
@@ -78,14 +78,15 @@ def short_salary(raw: str | None) -> tuple[str | None, str | None]:
     currency = amounts[0][0]
     values = [float(number.replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[unit] for _, number, unit in amounts]
     value = sum(values) / len(values)
-    euros = value / PER_EURO[currency]
-    # LinkedIn sometimes labels a monthly range as yearly: no full-time salary is under 10k euros a year.
-    period = "month" if "/mo" in raw or euros < 1e4 else "year"
+    # A figure is yearly unless marked monthly. LinkedIn sometimes labels a monthly range as yearly:
+    # no full-time salary is under 10k euros a year.
+    if "/mo" not in raw and value / PER_EURO[currency] >= 1e4:
+        value /= 12
     approximate = "~" if len(values) > 1 else ""
-    in_euros = f"{approximate}€{short_amount(euros)}/{period}"
+    in_euros = f"{approximate}€{short_amount(value / PER_EURO[currency])}/month"
     if currency == "€":
         return in_euros, None
-    return in_euros, f"{approximate}{currency}{' ' if currency.isalpha() else ''}{short_amount(value)}/{period}"
+    return in_euros, f"{approximate}{currency}{' ' if currency.isalpha() else ''}{short_amount(value)}/month"
 
 
 def midpoint(text: str | None) -> str | None:
@@ -133,6 +134,41 @@ def org_category(organization: str, source: str) -> str:
     return "Companies" if source == "LinkedIn" else "Institutions"
 
 
+COUNTRIES: set[str] = {
+    "France", "Luxembourg", "Netherlands", "Belgium", "Switzerland", "Germany", "Italy", "Austria", "Spain", "Sweden", "Ireland",
+    "Denmark", "United Kingdom", "United States", "Estonia", "Poland", "Czechia", "Slovakia", "Finland", "Norway", "Portugal",
+}
+CITIES: dict[str, tuple[str, str]] = {
+    name.lower(): (name, country)
+    for country, names in {
+        "France": ("Paris", "Lyon", "Strasbourg"), "Switzerland": ("Geneva", "Lausanne", "Zurich", "Basel", "Bern"),
+        "Belgium": ("Brussels",), "Netherlands": ("The Hague", "Amsterdam", "Rotterdam"), "Luxembourg": ("Luxembourg",),
+        "Austria": ("Vienna",), "Germany": ("Munich", "Berlin", "Frankfurt", "Hamburg", "Cologne", "Bonn"),
+        "Sweden": ("Stockholm",), "Denmark": ("Copenhagen",), "Spain": ("Madrid", "Valencia", "Barcelona"), "Italy": ("Milan", "Rome"),
+        "United Kingdom": ("London", "Edinburgh", "Manchester"), "Ireland": ("Dublin",), "Estonia": ("Tallinn",),
+        "Poland": ("Warsaw",), "Czechia": ("Prague",), "Finland": ("Helsinki",),
+        "United States": ("San Francisco", "Palo Alto", "San Mateo", "Mountain View", "New York"),
+    }.items()
+    for name in names
+}
+
+
+def locate(city: str | None, country: str | None = None) -> tuple[str | None, str]:
+    """Normalized (city, country) of a free-text location such as "Geneva, Geneva, Switzerland" or "Stockholm HQ"."""
+    text = re.split(r"[|;]", city or "")[0].strip()  # several locations: keep the first
+    parts = [part.strip() for part in text.split(",")]
+    if re.fullmatch(r"[A-Z]{2}|California", parts[-1]) and len(parts) > 1:  # "Vienna, VA": a state of the United States
+        return parts[0], "United States"
+    if len(parts) >= 3 and parts[-1] in COUNTRIES:  # LinkedIn's "City, Region, Country"
+        return parts[0], parts[-1]
+    known = [CITIES[name] for name in sorted(CITIES, key=lambda name: text.lower().find(name)) if name in text.lower()]
+    if known:
+        return known[0]
+    if parts[-1] in COUNTRIES:  # "Flemish Region, Belgium" or "Germany": no city
+        return None, parts[-1]
+    return text or None, country or "Other"
+
+
 def job_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
@@ -166,7 +202,8 @@ def board_job(company: str, posting: LeverPosting | AshbyPosting | GreenhousePos
     source = "company hiring board"
     in_euros, original = short_salary(salary)
     return Job(
-        id=job_id(url), title=title.strip(), organization=company, category=org_category(company, source), city=location,
+        id=job_id(url), title=title.strip(), organization=company, category=org_category(company, source),
+        city=locate(location)[0], country=locate(location)[1],
         contract=contract, salary=in_euros, salary_original=original, posted=posted, url=url, summary=excerpt(description),
         fit=3, fit_reason="Legal Tech company", source=source,
     )
@@ -198,7 +235,8 @@ def load_linkedin(minimum_score: int = 2) -> list[Job]:
         # The same role is often posted several times: keep one per title and company.
         jobs[f"{posting.job_title.lower()}|{posting.company_name}"] = Job(
             id=job_id(url), title=posting.job_title, organization=posting.company_name,
-            category=org_category(posting.company_name, "LinkedIn"), city=posting.job_location,
+            category=org_category(posting.company_name, "LinkedIn"),
+            city=locate(posting.job_location)[0], country=locate(posting.job_location)[1],
             contract=" · ".join(level for level in levels if level and level != "Not Applicable"),
             salary=in_euros, salary_original=original, posted=posting.job_posted_date[:10] if posting.job_posted_date else None,
             url=url, summary=excerpt(posting.job_summary or ""), fit=min(5, 1 + score // 2), source="LinkedIn",
@@ -207,15 +245,19 @@ def load_linkedin(minimum_score: int = 2) -> list[Job]:
 
 
 def load_institutional() -> list[Job]:
-    vacancies = [InstitutionalVacancy.model_validate(row) for row in json.loads((ROOT / "tmp/institutional.json").read_text())]
-    return [
-        Job(
-            **vacancy.model_dump(exclude={"salary", "salary_original"}), id=job_id(vacancy.url),
-            category=org_category(vacancy.organization, vacancy.source),
+    """Vacancies collected by hand or by agents on the organizations' own career pages (tmp/institutional*.json)."""
+    rows = [row for path in sorted((ROOT / "tmp").glob("institutional*.json")) for row in json.loads(path.read_text())]
+    jobs: list[Job] = []
+    for vacancy in map(InstitutionalVacancy.model_validate, rows):
+        if vacancy.fit < 2:
+            continue
+        city, country = locate(vacancy.city, vacancy.country)
+        jobs.append(Job(
+            **vacancy.model_dump(exclude={"salary", "salary_original", "category", "city", "country"}), id=job_id(vacancy.url),
+            category=vacancy.category or org_category(vacancy.organization, vacancy.source), city=city, country=country,
             salary=midpoint(vacancy.salary), salary_original=midpoint(vacancy.salary_original),
-        )
-        for vacancy in vacancies if vacancy.fit >= 2
-    ]
+        ))
+    return jobs
 
 
 def main() -> None:

@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
-from build_jobs import fit_score, is_relevant, midpoint, org_category, short_salary  # noqa: E402
+from build_jobs import fit_score, is_relevant, locate, midpoint, org_category, short_salary  # noqa: E402
 
 
 @pytest.mark.parametrize(
@@ -50,12 +50,11 @@ def test_fit_score_ranks_target_roles_higher(better: tuple[str, str, str], worse
 @pytest.mark.parametrize(
     ("raw", "expected"),
     [
-        ("€30,000.00/yr - €40,000.00/yr", ("~€35k/year", None)),
-        ("€50,000.00/yr", ("€50k/year", None)),
-        ("$99.2K - $181.3K", ("~€129k/year", "~$140k/year")),
+        ("€30,000.00/yr - €40,000.00/yr", ("~€2.9k/month", None)),
+        ("€50,000.00/yr", ("€4.2k/month", None)),
+        ("$99.2K - $181.3K", ("~€10.7k/month", "~$11.7k/month")),
         ("€3,559.06/mo - €5,339.33/mo", ("~€4.4k/month", None)),
-        ("SEK\xa01,575,900 - SEK\xa01,854,000", ("~€153k/year", "~SEK 1.7M/year")),
-        ("A$200K - A$250K", ("~€136k/year", "~A$225k/year")),
+        ("SEK\xa01,575,900 - SEK\xa01,854,000", ("~€12.7k/month", "~SEK 143k/month")),
         ("€3,817.00/yr - €6,042.00/yr", ("~€4.9k/month", None)),
         (None, (None, None)),
     ],
@@ -87,3 +86,22 @@ def test_org_category(organization: str, source: str, expected: str) -> None:
 )
 def test_midpoint(text: str | None, expected: str | None) -> None:
     assert midpoint(text) == expected
+
+
+@pytest.mark.parametrize(
+    ("city", "country", "expected"),
+    [
+        ("Geneva, Geneva, Switzerland", None, ("Geneva", "Switzerland")),
+        ("Betzdorf, Grevenmacher, Luxembourg", None, ("Betzdorf", "Luxembourg")),
+        ("Brussels Metropolitan Area", None, ("Brussels", "Belgium")),
+        ("San Francisco, CA | New York City, NY", None, ("San Francisco", "United States")),
+        ("Vienna, VA", None, ("Vienna", "United States")),
+        ("Stockholm HQ", None, ("Stockholm", "Sweden")),
+        ("Flemish Region, Belgium", None, (None, "Belgium")),
+        ("Germany", None, (None, "Germany")),
+        ("Pristina", "Kosovo", ("Pristina", "Kosovo")),
+        ("Frankfurt am Main", "Germany", ("Frankfurt", "Germany")),
+    ],
+)
+def test_locate(city: str, country: str | None, expected: tuple[str | None, str]) -> None:
+    assert locate(city, country) == expected

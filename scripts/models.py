@@ -4,15 +4,18 @@ from typing import Literal
 from pydantic import BaseModel
 
 
+Category = Literal["Institutions", "Legal Tech", "Public sector", "Law firms", "Companies"]
+
+
 class Job(BaseModel):
     """One card of the swipe page, as written to jobs.json."""
 
     id: str
     title: str
     organization: str
-    category: Literal["Institutions", "Legal Tech", "Public sector", "Law firms", "Companies"]
+    category: Category
     city: str | None
-    country: str | None = None
+    country: str
     contract: str | None
     salary: str | None  # in euros, for example "~€35k/year"
     salary_original: str | None  # same amount in the posting's currency, when it was converted
@@ -32,11 +35,12 @@ class InstitutionalVacancy(BaseModel):
 
     title: str
     organization: str
+    category: Category | None = None  # when absent, deduced from the organization name
     city: str | None
     country: str | None
     contract: str | None
     salary: str | None
-    salary_original: str | None
+    salary_original: str | None = None
     salary_is_estimate: bool
     deadline: str | None
     url: str

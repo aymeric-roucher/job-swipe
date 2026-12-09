@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).parent.parent
 JOBS: list[dict] = [
-    {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": "Lyon", "country": "France",
+    {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": ["Lyon", "Paris", "Geneva"][i], "country": ["France", "France", "Switzerland"][i],
      "category": ["Institutions", "Legal Tech", "Companies"][i],
      "contract": "P-2", "salary": f"€{i + 3}k/month", "salary_is_estimate": True, "deadline": "2027-01-15", "posted": None,
      "url": "https://example.org/", "summary": "Summary", "requirements": "Law degree", "fit_reason": "Good", "source": "test"}
@@ -55,18 +55,27 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         page.select_option("#sort", "fit")
         page.click("#filter-category button[data-value='Legal Tech']")
         assert page.locator("#list .row").count() == 1
-        assert "1" in page.inner_text("#orgs-button")
+        assert "1" in page.inner_text("#orgs .multi-button")
         page.click("#filter-category button[data-value=all]")
         assert page.locator("#list .row").count() == 3
-        page.click("#orgs-button")
-        page.fill("#orgs-search", "org2")
-        assert page.locator("#orgs-list label").count() == 1
-        page.click("#orgs-list label")
+        page.click("#orgs .multi-button")
+        page.fill("#orgs .multi-search", "org2")
+        assert page.locator("#orgs label.item").count() == 1
+        page.click("#orgs label.item")
         assert page.locator("#list .row").count() == 1
-        page.click("#orgs-list label")
+        page.click("#orgs label.item")
         assert page.locator("#list .row").count() == 3
-        page.click("#orgs-button")
-        assert page.locator("#orgs-panel").is_hidden()
+        page.click("#orgs .multi-button")
+        assert page.locator("#orgs .multi-panel").is_hidden()
+        # Locations are nested: ticking a country ticks all its cities, which can then be unticked one by one.
+        page.click("#places .multi-button")
+        page.click("#places label.group:has-text('France')")
+        assert page.locator("#list .row").count() == 2
+        page.click("#places label.item:has-text('Paris')")
+        assert page.locator("#list .row").count() == 1
+        page.click("#places label.item:has-text('Lyon')")
+        assert page.locator("#list .row").count() == 3
+        page.click("#places .multi-button")
         page.click("#filter-status button[data-value=like]")
         assert page.locator("#list .row").count() == 2
         assert page.locator("#share").is_visible()

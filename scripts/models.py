@@ -7,6 +7,9 @@ from pydantic import BaseModel
 Category = Literal["Institutions", "Legal Tech", "Public sector", "Law firms", "Finance", "Recruiters", "Companies"]
 
 
+ContractType = Literal["Permanent", "Full-time", "Fixed-term", "Part-time", "Traineeship", "Not stated"]
+
+
 class Job(BaseModel):
     """One card of the swipe page, as written to jobs.json."""
 
@@ -17,6 +20,7 @@ class Job(BaseModel):
     city: str | None
     country: str
     contract: str | None
+    contract_type: ContractType
     salary: str | None  # in euros, for example "~€35k/year"
     salary_original: str | None  # same amount in the posting's currency, when it was converted
     salary_is_estimate: bool = False

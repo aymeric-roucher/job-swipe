@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
-from build_jobs import fit_score, is_relevant, locate, midpoint, org_category, short_salary  # noqa: E402
+from build_jobs import contract_type, fit_score, is_relevant, locate, midpoint, org_category, short_salary  # noqa: E402
 
 
 @pytest.mark.parametrize(
@@ -117,3 +117,20 @@ def test_midpoint(text: str | None, expected: str | None) -> None:
 )
 def test_locate(city: str, country: str | None, expected: tuple[str | None, str]) -> None:
     assert locate(city, country) == expected
+
+
+@pytest.mark.parametrize(
+    ("title", "contract", "expected"),
+    [
+        ("Legal Counsel", "Full-time · Mid-Senior level", "Full-time"),
+        ("Legal Engineer", "Permanent", "Permanent"),
+        ("Compliance Officer – CDD 3 à 6 mois", "Full-time", "Fixed-term"),
+        ("Associate Legal Officer, P2", "P-2, fixed-term", "Fixed-term"),
+        ("Legal Counsel (Maternity Leave Cover)", "Contract · Associate", "Fixed-term"),
+        ("Traineeships in Banking Supervision", "Paid traineeship, 6 to 12 months", "Traineeship"),
+        ("Juriste droit foncier à 80%", "Part-time", "Part-time"),
+        ("Legal Counsel", None, "Not stated"),
+    ],
+)
+def test_contract_type(title: str, contract: str | None, expected: str) -> None:
+    assert contract_type(title, contract) == expected

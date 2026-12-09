@@ -12,6 +12,7 @@ JOBS: list[dict] = [
     {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": ["Lyon", "Paris", "Geneva"][i], "country": ["France", "France", "Switzerland"][i],
      "category": ["Institutions", "Legal Tech", "Companies"][i],
      "fit_reason": ["Slovak required: you are native", None, None][i],
+     "contract_type": ["Permanent", "Fixed-term", "Permanent"][i],
      "contract": "P-2", "salary": f"€{i + 3}k/month", "salary_is_estimate": True, "deadline": "2027-01-15", "posted": None,
      "url": "https://example.org/", "summary": "Summary", "requirements": "Law degree", "source": "test"}
     for i in range(3)
@@ -56,6 +57,12 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         assert page.locator("#list .row").count() == 1
         assert page.inner_text("#list .row .why") == "Slovak required: you are native"
         page.uncheck("#filter-label")
+        page.click("#contracts .multi-button")
+        page.click("#contracts label.item:has-text('Fixed-term')")
+        assert page.locator("#list .row").count() == 1
+        page.click("#contracts .multi-clear")
+        assert page.locator("#list .row").count() == 3
+        page.click("#contracts .multi-button")
         # Sorting, and picking organizations by category or one by one.
         page.select_option("#sort", "salary")
         assert page.locator("#list .row .title").first.inner_text() == "Legal Officer 2"

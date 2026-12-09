@@ -188,6 +188,22 @@ def locate(city: str | None, country: str | None = None) -> tuple[str | None, st
     return text or None, country or "Other"
 
 
+CONTRACT_TYPES: dict[str, str] = {
+    "Traineeship": r"trainee|intern\b|internship|\bstage\b|stagiaire|praktik|referendar",
+    "Fixed-term": r"fixed|temporary|\bcontract\b|\bcdd\b|maternity|parental|until|\d+ (to \d+ )?(years?|months?|monate|mois)|"
+                  r"secondment|befristet|defined duration|interim|roster|contract agent|temporary agent",
+    "Permanent": r"permanent|open-ended|\bcdi\b|unbefristet",
+    "Part-time": r"part-time|teilzeit|\b[5-8]0 ?%",
+    "Full-time": r"full-time",
+}
+
+
+def contract_type(title: str, contract: str | None) -> str:
+    """Kind of contract read from the title and the contract text. "Full-time" means full-time with no stated duration."""
+    text = f"{title} {contract or ''}"
+    return next((kind for kind, pattern in CONTRACT_TYPES.items() if re.search(pattern, text, re.I)), "Not stated")
+
+
 def job_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
@@ -223,7 +239,7 @@ def board_job(company: str, posting: LeverPosting | AshbyPosting | GreenhousePos
     return Job(
         id=job_id(url), title=title.strip(), organization=company, category=org_category(company, source),
         city=locate(location)[0], country=locate(location)[1],
-        contract=contract, salary=in_euros, salary_original=original, posted=posted, url=url, summary=excerpt(description),
+        contract=contract, contract_type=contract_type(title, contract), salary=in_euros, salary_original=original, posted=posted, url=url, summary=excerpt(description),
         fit=3, fit_reason="Legal Tech company", source=source,
     )
 
@@ -257,6 +273,7 @@ def load_linkedin(minimum_score: int = 2) -> list[Job]:
             category=org_category(posting.company_name, "LinkedIn", posting.job_title),
             city=locate(posting.job_location)[0], country=locate(posting.job_location)[1],
             contract=" · ".join(level for level in levels if level and level != "Not Applicable"),
+            contract_type=contract_type(posting.job_title, posting.job_employment_type),
             salary=in_euros, salary_original=original, posted=posting.job_posted_date[:10] if posting.job_posted_date else None,
             url=url, summary=excerpt(posting.job_summary or ""), fit=min(5, 1 + score // 2), source="LinkedIn",
         )
@@ -274,6 +291,7 @@ def load_institutional() -> list[Job]:
         jobs.append(Job(
             **vacancy.model_dump(exclude={"salary", "salary_original", "category", "city", "country"}), id=job_id(vacancy.url),
             category=vacancy.category or org_category(vacancy.organization, vacancy.source), city=city, country=country,
+            contract_type=contract_type(vacancy.title, vacancy.contract),
             salary=midpoint(vacancy.salary), salary_original=midpoint(vacancy.salary_original),
         ))
     return jobs

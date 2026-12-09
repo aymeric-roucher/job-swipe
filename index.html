@@ -91,7 +91,12 @@
   .picker { max-width: 100%; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
   .picker button { flex: none; }
   .multi { position: relative; }
-  .multi-button, #sort { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 11px; font-size: 13px; cursor: pointer; }
+  .multi-button, #sort {
+    border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 28px 6px 11px; font: inherit; font-size: 13px;
+    cursor: pointer; appearance: none; -webkit-appearance: none; outline: none;
+    background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M0 0h10L5 6z' fill='%231d1b19'/%3E%3C/svg%3E") no-repeat right 11px center / 8px;
+  }
+  .multi-button:focus-visible, #sort:focus-visible { border-color: var(--ink); }
   .multi-panel { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; width: min(340px, calc(100vw - 24px)); background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.15); padding: 10px; }
   .multi-head { display: flex; gap: 8px; align-items: center; }
   .multi-clear { border: none; background: none; color: var(--accent); font-size: 13px; font-weight: 600; cursor: pointer; padding: 6px 2px; }
@@ -140,6 +145,7 @@
       </div>
       <div class="multi" id="orgs"></div>
       <div class="multi" id="places"></div>
+      <div class="multi" id="contracts"></div>
       <select id="sort">
         <option value="fit">Sort: best match</option>
         <option value="salary">Sort: salary (high to low)</option>
@@ -356,6 +362,7 @@ function renderAll() {
     return (filters.status === "all" || filters.status === choice)
       && (orgPicker.selected.size === 0 || orgPicker.selected.has(job.organization))
       && (placePicker.selected.size === 0 || placePicker.selected.has(placeOf(job)))
+      && (contractPicker.selected.size === 0 || contractPicker.selected.has(job.contract_type))
       && (!filters.salary || job.salary)
       && (!filters.label || job.fit_reason)
       && words.every((word) => text.includes(word));
@@ -407,7 +414,7 @@ function createPicker(id, name, keyOf, groupOf, labelOf, onChange) {
       const items = groups.get(groupOf(job));
       items.set(keyOf(job), (items.get(keyOf(job)) || 0) + 1);
     }
-    button.textContent = `${name[0].toUpperCase()}${name.slice(1)} (${picker.selected.size || "all"}) ▾`;
+    button.textContent = `${name[0].toUpperCase()}${name.slice(1)} (${picker.selected.size || "all"})`;
     const words = search.value.toLowerCase();
     list.replaceChildren();
     for (const group of [...groups.keys()].sort((a, b) => a.localeCompare(b))) {
@@ -450,6 +457,7 @@ function syncCategoryButtons() {
 }
 
 const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => job.category, (key) => key, () => { syncCategoryButtons(); renderAll(); });
+const contractPicker = createPicker("contracts", "contract types", (job) => job.contract_type, () => "All contract types", (key) => key, () => renderAll());
 const placePicker = createPicker("places", "locations", placeOf, (job) => job.country, (key) => key.split(" › ")[1], () => renderAll());
 
 function pickCategory(button) {
@@ -486,7 +494,7 @@ function showTab(name) {
   $("tab-swipe").classList.toggle("active", name === "swipe");
   $("tab-all").classList.toggle("active", name === "all");
   document.body.classList.toggle("wide", name === "all");
-  if (name === "all") { orgPicker.render(); placePicker.render(); renderAll(); }
+  if (name === "all") { orgPicker.render(); placePicker.render(); contractPicker.render(); renderAll(); }
 }
 
 $("btn-like").onclick = () => decideTop("like");
@@ -522,7 +530,7 @@ document.addEventListener("keydown", (event) => {
 render();
 fetch("jobs.json", { cache: "no-store" })
   .then((response) => { if (!response.ok) throw new Error(`jobs.json: HTTP ${response.status}`); return response.json(); })
-  .then((data) => { jobs = data; render(); orgPicker.render(); placePicker.render(); });
+  .then((data) => { jobs = data; render(); orgPicker.render(); placePicker.render(); contractPicker.render(); });
 </script>
 </body>
 </html>

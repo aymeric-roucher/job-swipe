@@ -90,6 +90,8 @@
   .check { font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
   #total { font-size: 13px; color: var(--muted); margin-left: auto; }
   body.wide header, body.wide main { max-width: 860px; }
+  body.wide { height: auto; min-height: 100%; }
+  body.wide #list { overflow: visible; }
   #share { width: 100%; padding: 14px; border: none; border-radius: 12px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; margin-bottom: 14px; }
   [hidden] { display: none !important; }
 </style>
@@ -186,7 +188,7 @@ function buildCard(job) {
   const facts = element("dl", "facts");
   const addFact = (label, value) => { if (value) facts.append(element("dt", "", label), element("dd", "", value)); };
   addFact("Location", [job.city, job.country].filter(Boolean).join(", "));
-  addFact("Salary", job.salary ? (job.salary_is_estimate ? "~" : "") + job.salary : "Not stated");
+  addFact("Salary", job.salary ? (job.salary_is_estimate && !job.salary.startsWith("~") ? "~" : "") + job.salary : "Not stated");
   if (job.salary_original) facts.lastChild.append(element("span", "dim", ` (${job.salary_original})`));
   addFact("Contract", job.contract);
   addFact("Deadline", job.deadline ? formatDate(job.deadline) : null);

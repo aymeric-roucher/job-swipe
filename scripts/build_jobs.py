@@ -61,27 +61,38 @@ PER_EURO: dict[str, float] = {"€": 1, "$": 1.088, "£": 0.8339, "A$": 1.6507, 
 
 def short_amount(value: float) -> str:
     if value >= 1e6:
-        return f"{round(value / 1e6, 1):g}M"
-    return f"{round(value / 1e3, 1 if value < 1e4 else None):g}k"
+        return f"{value / 1e6:.1f}M"
+    return f"{value / 1e3:.1f}k" if value < 1e4 else f"{value / 1e3:.0f}k"
 
 
 def short_salary(raw: str | None) -> tuple[str | None, str | None]:
-    """Salary range in euros, and in its original currency when it was converted.
+    """Salary in euros, and in its original currency when it was converted. A range is shown as "~" plus its midpoint.
 
-    For example "$99.2K - $181.3K" becomes ("€91k-167k/year", "$99k-181k/year").
+    For example "$99.2K - $181.3K" becomes ("~€129k/year", "~$140k/year").
     """
     if raw is None:
         return None, None
     amounts = re.findall(r"([^\d\s,.\-–/]+)\s*([\d,.]+)\s*([KM]?)", raw)
     currency = amounts[0][0]
     values = [float(number.replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[unit] for _, number, unit in amounts]
-    euros = [value / PER_EURO[currency] for value in values]
+    value = sum(values) / len(values)
+    euros = value / PER_EURO[currency]
     # LinkedIn sometimes labels a monthly range as yearly: no full-time salary is under 10k euros a year.
-    period = "month" if "/mo" in raw or euros[-1] < 1e4 else "year"
-    in_euros = f"€{'-'.join(map(short_amount, euros))}/{period}"
+    period = "month" if "/mo" in raw or euros < 1e4 else "year"
+    approximate = "~" if len(values) > 1 else ""
+    in_euros = f"{approximate}€{short_amount(euros)}/{period}"
     if currency == "€":
         return in_euros, None
-    return in_euros, f"{currency}{' ' if currency.isalpha() else ''}{'-'.join(map(short_amount, values))}/{period}"
+    return in_euros, f"{approximate}{currency}{' ' if currency.isalpha() else ''}{short_amount(value)}/{period}"
+
+
+def midpoint(text: str | None) -> str | None:
+    """Replace a hand-written range such as "€4.4k-5k/month pre-tax" by "~" plus its midpoint."""
+    match = re.search(r"([\d.]+)k-([\d.]+)k", text or "")
+    if not match:
+        return text
+    middle = (float(match[1]) + float(match[2])) / 2 * 1e3
+    return "~" + text.replace(match[0], short_amount(middle))
 
 
 # Organization types, matched on the start of the lowercased organization name. Anything else is "Companies".
@@ -185,7 +196,10 @@ def load_linkedin(minimum_score: int = 2) -> list[dict]:
 
 def load_institutional() -> list[dict]:
     jobs = json.loads((ROOT / "tmp/institutional.json").read_text())
-    return [{**job, "id": job_id(job["url"]), "posted": None} for job in jobs if job["fit"] >= 2]
+    return [
+        {**job, "id": job_id(job["url"]), "posted": None, "salary": midpoint(job["salary"]), "salary_original": midpoint(job["salary_original"])}
+        for job in jobs if job["fit"] >= 2
+    ]
 
 
 def main() -> None:

@@ -159,8 +159,8 @@ def locate(city: str | None, country: str | None = None) -> tuple[str | None, st
     parts = [part.strip() for part in text.split(",")]
     if re.fullmatch(r"[A-Z]{2}|California", parts[-1]) and len(parts) > 1:  # "Vienna, VA": a state of the United States
         return parts[0], "United States"
-    if len(parts) >= 3 and parts[-1] in COUNTRIES:  # LinkedIn's "City, Region, Country"
-        return parts[0], parts[-1]
+    if len(parts) >= 3 and parts[-1] in COUNTRIES:  # LinkedIn's "City, Region, Country"; a district when the region is a city
+        return CITIES[parts[1].lower()][0] if parts[1].lower() in CITIES and parts[0] != parts[1] else parts[0], parts[-1]
     known = [CITIES[name] for name in sorted(CITIES, key=lambda name: text.lower().find(name)) if name in text.lower()]
     if known:
         return known[0]

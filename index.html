@@ -87,15 +87,19 @@
   .picker { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; background: var(--card); }
   .picker button { border: none; background: none; padding: 6px 11px; font-size: 13px; cursor: pointer; color: var(--ink); }
   .picker button.active { background: var(--ink); color: #fff; }
-  .picker { flex-wrap: wrap; border-radius: 16px; }
-  #filters { position: relative; }
+  .picker { max-width: 100%; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+  .picker button { flex: none; }
+  .multi { position: relative; }
   .multi-button, #sort { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 11px; font-size: 13px; cursor: pointer; }
-  .multi-panel { position: absolute; z-index: 5; top: 100%; left: 0; width: min(340px, 86vw); background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.15); padding: 10px; }
-  .multi-search { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 16px; }
+  .multi-panel { position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; width: min(340px, calc(100vw - 24px)); background: var(--card); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.15); padding: 10px; }
+  .multi-head { display: flex; gap: 8px; align-items: center; }
+  .multi-clear { border: none; background: none; color: var(--accent); font-size: 13px; font-weight: 600; cursor: pointer; padding: 6px 2px; }
+  .multi-search { flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 16px; }
   .multi-list { max-height: 300px; overflow-y: auto; margin-top: 8px; }
   .multi-list label { display: flex; gap: 8px; align-items: baseline; padding: 5px 2px; font-size: 14px; cursor: pointer; }
-  .multi-list label.group { font-weight: 600; margin-top: 4px; }
-  .multi-list label.item { padding-left: 22px; }
+  .multi-list label.group { font-weight: 600; margin-top: 6px; padding: 6px 8px; background: var(--bg); border-radius: 8px; }
+  .multi-list label.group:first-child { margin-top: 0; }
+  .multi-list label.item { padding: 5px 8px 5px 30px; }
   .multi-list label small { color: var(--muted); margin-left: auto; font-weight: 400; }
   .check { font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
   #total { font-size: 13px; color: var(--muted); margin-left: auto; }
@@ -375,10 +379,12 @@ function renderAll() {
 // `selected` holds the ticked item keys; empty means no filter. `keyOf` and `groupOf` read a job; `labelOf` shows a key.
 function createPicker(id, name, keyOf, groupOf, labelOf, onChange) {
   const root = $(id), button = element("button", "multi-button"), panel = element("div", "multi-panel");
-  const search = element("input", "multi-search"), list = element("div", "multi-list");
+  const head = element("div", "multi-head"), search = element("input", "multi-search"), list = element("div", "multi-list");
+  const clear = element("button", "multi-clear", "Clear");
   search.type = "search"; search.placeholder = `Search ${name}`;
   panel.hidden = true;
-  panel.append(search, list);
+  head.append(search, clear);
+  panel.append(head, list);
   root.append(button, panel);
   const picker = { selected: new Set(), render };
 
@@ -417,7 +423,14 @@ function createPicker(id, name, keyOf, groupOf, labelOf, onChange) {
     }
   }
 
-  button.onclick = () => { panel.hidden = !panel.hidden; };
+  button.onclick = () => {
+    panel.hidden = !panel.hidden;
+    // Opens under its button, shifted left when it would overflow the right edge of the screen.
+    panel.style.left = "0";
+    const overflow = panel.getBoundingClientRect().right - (document.documentElement.clientWidth - 12);
+    if (overflow > 0) panel.style.left = `${-overflow}px`;
+  };
+  clear.onclick = () => { picker.selected.clear(); search.value = ""; render(); onChange(); };
   search.oninput = render;
   document.addEventListener("click", (event) => { if (!event.target.closest("#" + id)) panel.hidden = true; });
   return picker;

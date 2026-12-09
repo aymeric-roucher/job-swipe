@@ -138,7 +138,7 @@
       <button data-value="all" class="active">All</button><button data-value="like">Yes</button><button data-value="pass">No</button><button data-value="todo">Not swiped</button>
     </div>
     <div class="picker" id="filter-category">
-      <button data-value="all" class="active">All orgs</button><button data-value="Institutions">Institutions</button><button data-value="Legal Tech">Legal Tech</button><button data-value="Public sector">Public sector</button><button data-value="Law firms">Law firms</button><button data-value="Finance">Finance</button><button data-value="Companies">Other companies</button><button data-value="Recruiters">Recruiters</button>
+      <button data-value="all" class="active">All orgs</button><button data-value="Institutions">International institutions</button><button data-value="Legal Tech">Legal Tech</button><button data-value="Public sector">National public sector</button><button data-value="Law firms">Law firms</button><button data-value="Finance">Finance</button><button data-value="Companies">Other companies</button><button data-value="Recruiters">Recruiters</button>
     </div>
     <div class="multi" id="orgs"></div>
     <div class="multi" id="places"></div>
@@ -201,6 +201,8 @@ const PREFERRED_COUNTRIES = ["Luxembourg", "Germany"];
 const PREFERRED_CITIES = ["Lyon", "Paris", "Strasbourg", "Geneva", "Lausanne", "Brussels", "The Hague", "Vienna", "London",
   "Bay Area"];
 const isPreferredPlace = (job) => PREFERRED_COUNTRIES.includes(job.country) || PREFERRED_CITIES.includes(job.place);
+// Display names of the organization types whose short name is ambiguous.
+const CATEGORY_NAMES = { "Institutions": "International institutions", "Public sector": "National public sector", "Companies": "Other companies" };
 const placeOf = (job) => `${job.country} › ${job.place}`;
 // Monthly figure of a salary text such as "~€3.8k/month", in thousands of euros, to sort on.
 const salaryOf = (job) => job.salary ? Number(job.salary.match(/([\d.]+)k/)[1]) : -1;
@@ -480,7 +482,7 @@ function syncCategoryButtons() {
   }
 }
 
-const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => job.category, (key) => key, () => { syncCategoryButtons(); refresh(); });
+const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => CATEGORY_NAMES[job.category] || job.category, (key) => key, () => { syncCategoryButtons(); refresh(); });
 const contractPicker = createPicker("contracts", "contract types", (job) => job.contract_type, () => "All contract types", (key) => key, refresh);
 const placePicker = createPicker("places", "locations", placeOf, (job) => job.country, (key) => key.split(" › ")[1], refresh);
 

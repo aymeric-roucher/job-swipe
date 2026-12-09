@@ -55,20 +55,28 @@
   }
   .stamp.like { left: 18px; color: var(--like); transform: rotate(-12deg); }
   .stamp.pass { right: 18px; color: var(--pass); transform: rotate(12deg); }
-  #actions { display: flex; justify-content: center; gap: 22px; padding: 14px 0 calc(14px + env(safe-area-inset-bottom)); }
-  #actions button {
+  #actions, #zoom-actions { display: flex; justify-content: center; gap: 22px; padding: 14px 0 calc(14px + env(safe-area-inset-bottom)); }
+  #actions button, #zoom-actions button {
     width: 62px; height: 62px; border-radius: 50%; border: none; background: var(--card);
     box-shadow: 0 3px 12px rgba(0,0,0,.12); font-size: 26px; cursor: pointer;
   }
-  #actions .pass { color: var(--pass); }
-  #actions .like { color: var(--like); }
+  #actions .pass, #zoom-actions .pass { color: var(--pass); }
+  #actions .like, #zoom-actions .like { color: var(--like); }
   #actions .undo { width: 46px; height: 46px; font-size: 18px; align-self: center; color: var(--muted); }
   #actions button:disabled { opacity: .35; cursor: default; }
   #empty { text-align: center; padding: 60px 20px; color: var(--muted); }
   #list { flex: 1; overflow-y: auto; padding-bottom: 24px; }
   #list .row { background: var(--card); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; display: flex; gap: 10px; align-items: flex-start; }
   #list .row div { flex: 1; }
-  #list .row a { color: var(--ink); font-weight: 600; text-decoration: none; }
+  #list .row { cursor: pointer; }
+  #list .row .title { font-weight: 600; }
+  #zoom { position: fixed; inset: 0; z-index: 10; background: rgba(29,27,25,.55); display: flex; justify-content: center; }
+  #zoom-box { width: 100%; max-width: 560px; padding: 10px 16px 0; display: flex; flex-direction: column; }
+  #zoom-top { display: flex; justify-content: space-between; align-items: center; color: #fff; font-size: 13px; padding-bottom: 8px; }
+  #zoom-close { border: none; background: none; color: #fff; font-size: 15px; cursor: pointer; padding: 6px 0; }
+  #zoom-stack { position: relative; flex: 1; min-height: 0; }
+  #zoom-actions button.on.like { background: var(--like); color: #fff; }
+  #zoom-actions button.on.pass { background: var(--pass); color: #fff; }
   #list .row small { display: block; color: var(--muted); }
   #list .row button { border: 1px solid var(--line); background: none; color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 5px 11px; }
   #list .row button.like.on { background: var(--like); border-color: var(--like); color: #fff; }
@@ -144,6 +152,16 @@
     <div id="list"></div>
   </section>
 </main>
+<div id="zoom" hidden>
+  <div id="zoom-box">
+    <div id="zoom-top"><span id="zoom-position"></span><button id="zoom-close">Close ✕</button></div>
+    <div id="zoom-stack"></div>
+    <div id="zoom-actions">
+      <button class="pass" id="zoom-pass" title="No (left arrow)">✕</button>
+      <button class="like" id="zoom-like" title="Yes (right arrow)">♥</button>
+    </div>
+  </div>
+</div>
 <script>
 const STORAGE_KEY = "job-swipe-decisions-v1";
 const SWIPE_THRESHOLD = 90;
@@ -219,20 +237,67 @@ function render() {
   if (queue[1]) { const behind = buildCard(queue[1]); behind.classList.add("behind"); stack.append(behind); }
   const top = buildCard(queue[0]);
   stack.append(top);
-  attachDrag(top, queue[0]);
+  attachDrag(top, (choice) => decide(queue[0], choice, top));
+}
+
+function flyOut(card, choice) {
+  card.classList.add("leaving");
+  const direction = choice === "like" ? 1 : -1;
+  card.style.transform = `translateX(${direction * window.innerWidth}px) rotate(${direction * 20}deg)`;
+  card.style.opacity = "0";
 }
 
 function decide(job, choice, card) {
   history.push({ id: job.id, choice });
   save();
-  card.classList.add("leaving");
-  const direction = choice === "like" ? 1 : -1;
-  card.style.transform = `translateX(${direction * window.innerWidth}px) rotate(${direction * 20}deg)`;
-  card.style.opacity = "0";
+  flyOut(card, choice);
   setTimeout(render, 250);
 }
 
-function attachDrag(card, job) {
+// Zoom on one job of the All jobs list: {list, index}, the list being the rows shown when it was opened.
+let zoom = null;
+
+function openZoom(list, index) {
+  zoom = { list, index };
+  $("zoom").hidden = false;
+  document.body.style.overflow = "hidden";
+  renderZoom();
+}
+
+function closeZoom() {
+  zoom = null;
+  $("zoom").hidden = true;
+  document.body.style.overflow = "";
+  renderAll();
+}
+
+function renderZoom() {
+  const job = zoom.list[zoom.index];
+  const card = buildCard(job);
+  $("zoom-stack").replaceChildren(card);
+  attachDrag(card, decideZoom);
+  $("zoom-position").textContent = `${zoom.index + 1} of ${zoom.list.length}`;
+  $("zoom-like").classList.toggle("on", choiceOf(job.id) === "like");
+  $("zoom-pass").classList.toggle("on", choiceOf(job.id) === "pass");
+}
+
+// A swipe in the zoom sets Yes or No on the job, then shows the next job of the list.
+function decideZoom(choice) {
+  const job = zoom.list[zoom.index], card = $("zoom-stack").firstChild;
+  if (card.classList.contains("leaving")) return;
+  history = history.filter((h) => h.id !== job.id);
+  history.push({ id: job.id, choice });
+  save(); render();
+  flyOut(card, choice);
+  setTimeout(() => {
+    if (!zoom) return;
+    if (zoom.index + 1 === zoom.list.length) return closeZoom();
+    zoom.index += 1;
+    renderZoom();
+  }, 250);
+}
+
+function attachDrag(card, onDecide) {
   let startX = null, startY = null, deltaX = 0, dragging = false;
   const likeStamp = card.querySelector(".stamp.like"), passStamp = card.querySelector(".stamp.pass");
   card.addEventListener("pointerdown", (event) => {
@@ -255,7 +320,7 @@ function attachDrag(card, job) {
     if (startX === null) return;
     startX = null;
     if (!dragging) return;
-    if (Math.abs(deltaX) > SWIPE_THRESHOLD) return decide(job, deltaX > 0 ? "like" : "pass", card);
+    if (Math.abs(deltaX) > SWIPE_THRESHOLD) return onDecide(deltaX > 0 ? "like" : "pass");
     card.classList.add("returning");
     card.style.transform = "";
     likeStamp.style.opacity = passStamp.style.opacity = 0;
@@ -294,20 +359,19 @@ function renderAll() {
   if (SORTERS[filters.sort]) shown.sort(SORTERS[filters.sort]);
   $("total").textContent = `${shown.length} of ${jobs.length}`;
   $("share").hidden = filters.status !== "like" || shown.length === 0;
-  for (const job of shown) {
+  shown.forEach((job, index) => {
     const row = element("div", "row"), body = element("div");
-    const link = element("a", "", job.title);
-    link.href = job.url; link.target = "_blank"; link.rel = "noopener";
+    row.onclick = () => openZoom(shown, index);
     const details = [job.organization, job.city, job.salary, job.deadline ? "deadline " + formatDate(job.deadline) : null].filter(Boolean).join(" · ");
-    body.append(link, element("small", "", details));
+    body.append(element("div", "title", job.title), element("small", "", details));
     const choice = choiceOf(job.id);
     const yes = element("button", "like" + (choice === "like" ? " on" : ""), "Yes");
     const no = element("button", "pass" + (choice === "pass" ? " on" : ""), "No");
-    yes.onclick = () => setChoice(job, "like");
-    no.onclick = () => setChoice(job, "pass");
+    yes.onclick = (event) => { event.stopPropagation(); setChoice(job, "like"); };
+    no.onclick = (event) => { event.stopPropagation(); setChoice(job, "pass"); };
     row.append(body, yes, no);
     list.append(row);
-  }
+  });
 }
 
 function renderOrgs() {
@@ -384,7 +448,17 @@ document.addEventListener("click", (event) => { if (!event.target.closest("#orgs
 $("sort").onchange = (event) => { filters.sort = event.target.value; renderAll(); };
 $("filter-salary").onchange = (event) => { filters.salary = event.target.checked; renderAll(); };
 $("search").oninput = (event) => { filters.search = event.target.value; renderAll(); };
+$("zoom-like").onclick = () => decideZoom("like");
+$("zoom-pass").onclick = () => decideZoom("pass");
+$("zoom-close").onclick = closeZoom;
+$("zoom").onclick = (event) => { if (event.target.id === "zoom") closeZoom(); };
 document.addEventListener("keydown", (event) => {
+  if (zoom) {
+    if (event.key === "Escape") closeZoom();
+    if (event.key === "ArrowRight") decideZoom("like");
+    if (event.key === "ArrowLeft") decideZoom("pass");
+    return;
+  }
   if ($("swipe-view").hidden) return;
   if (event.target.tagName === "INPUT") return;
   if (event.key === "ArrowRight") decideTop("like");

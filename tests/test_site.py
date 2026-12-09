@@ -51,7 +51,7 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         assert page.locator("#list .row").count() == 3
         # Sorting, and picking organizations by category or one by one.
         page.select_option("#sort", "salary")
-        assert page.locator("#list .row a").first.inner_text() == "Legal Officer 2"
+        assert page.locator("#list .row .title").first.inner_text() == "Legal Officer 2"
         page.select_option("#sort", "fit")
         page.click("#filter-category button[data-value='Legal Tech']")
         assert page.locator("#list .row").count() == 1
@@ -77,5 +77,24 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         assert history()[-1] == {"id": "job2", "choice": "pass"}
         page.click("#filter-status button[data-value=todo]")
         assert page.locator("#list .row").count() == 0
+        # Clicking a row zooms on the full card, which can be swiped, and moves on to the next job of the list.
+        page.click("#filter-status button[data-value=all]")
+        page.fill("#search", "")
+        page.locator("#list .row .title").nth(1).click()
+        assert page.locator("#zoom").is_visible()
+        assert page.inner_text("#zoom .card h2") == "Legal Officer 1"
+        page.keyboard.press("ArrowLeft")
+        assert history()[-1] == {"id": "job1", "choice": "pass"}
+        assert page.inner_text("#zoom .card h2") == "Legal Officer 2"
+        page.mouse.move(195, 300)
+        page.mouse.down()
+        page.mouse.move(250, 302, steps=5)
+        page.mouse.move(380, 305, steps=5)
+        page.mouse.up()
+        assert history()[-1] == {"id": "job2", "choice": "like"}
+        assert page.locator("#zoom").is_hidden()  # it was the last job of the list
+        page.locator("#list .row .title").first.click()
+        page.keyboard.press("Escape")
+        assert page.locator("#zoom").is_hidden()
         browser.close()
     server.shutdown()

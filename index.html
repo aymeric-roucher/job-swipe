@@ -153,7 +153,7 @@ function buildCard(job) {
   const facts = element("dl", "facts");
   const addFact = (label, value) => { if (value) facts.append(element("dt", "", label), element("dd", "", value)); };
   addFact("Location", [job.city, job.country].filter(Boolean).join(", "));
-  addFact("Salary", job.salary ? job.salary + (job.salary_is_estimate ? " (estimate)" : "") : "Not stated");
+  addFact("Salary", job.salary ? (job.salary_is_estimate ? "~" : "") + job.salary : "Not stated");
   addFact("Contract", job.contract);
   addFact("Deadline", job.deadline ? formatDate(job.deadline) : null);
   addFact("Posted", job.posted ? formatDate(job.posted) : null);

@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
-from build_jobs import fit_score, is_relevant  # noqa: E402
+from build_jobs import fit_score, is_relevant, short_salary  # noqa: E402
 
 
 @pytest.mark.parametrize(
@@ -45,3 +45,19 @@ def test_is_relevant(title: str, location: str, expected: bool) -> None:
 )
 def test_fit_score_ranks_target_roles_higher(better: tuple[str, str, str], worse: tuple[str, str, str]) -> None:
     assert fit_score(*better) > fit_score(*worse)
+
+
+@pytest.mark.parametrize(
+    ("raw", "expected"),
+    [
+        ("€30,000.00/yr - €40,000.00/yr", "€30k-40k/year"),
+        ("$99.2K - $181.3K", "€91k-167k/year"),
+        ("€3,559.06/mo - €5,339.33/mo", "€3.6k-5.3k/month"),
+        ("SEK\xa01,575,900 - SEK\xa01,854,000", "€140k-165k/year"),
+        ("A$200K - A$250K", "€121k-151k/year"),
+        ("€3,817.00/yr - €6,042.00/yr", "€3.8k-6k/month"),
+        (None, None),
+    ],
+)
+def test_short_salary(raw: str | None, expected: str | None) -> None:
+    assert short_salary(raw) == expected

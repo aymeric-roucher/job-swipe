@@ -55,6 +55,23 @@ def fit_score(title: str, description: str, location: str) -> int:
     return score + (1 if PREFERRED_CITY.search(location) else 0)
 
 
+# Units of each currency per euro: European Central Bank reference rates of 2026-12-09 (api.frankfurter.dev).
+PER_EURO: dict[str, float] = {"€": 1, "$": 1.088, "£": 0.8339, "A$": 1.6507, "CA$": 1.5491, "CHF": 0.9303, "SEK": 11.243, "DKK": 7.4742, "SGD": 1.4064}
+
+
+def short_salary(raw: str | None) -> str | None:
+    """Salary range in thousands of euros, for example "$99.2K - $181.3K" becomes "€91k-167k/year"."""
+    if raw is None:
+        return None
+    values: list[str] = []
+    for currency, number, unit in re.findall(r"([^\d\s,.\-–/]+)\s*([\d,.]+)\s*([KM]?)", raw):
+        thousands = float(number.replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[unit] / PER_EURO[currency] / 1e3
+        values.append(f"{round(thousands, 1 if thousands < 10 else None):g}k")
+    # LinkedIn sometimes labels a monthly range as yearly: no full-time salary is under 10k euros a year.
+    monthly = "/mo" in raw or thousands < 10
+    return f"€{'-'.join(values)}/{'month' if monthly else 'year'}"
+
+
 def job_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
@@ -79,6 +96,7 @@ def load_legaltech() -> list[dict]:
             title, location, url = posting["title"], posting["location"], posting["jobUrl"]
             description, posted, contract = posting["descriptionPlain"], posting["publishedAt"][:10], posting["employmentType"]
             salary = (posting.get("compensation") or {}).get("scrapeableCompensationSalarySummary")
+            contract = {"FullTime": "Full-time", "PartTime": "Part-time"}.get(contract, contract)
         else:
             title, location, url = posting["title"], posting["location"]["name"], posting["absolute_url"]
             description, salary, posted, contract = posting["content"], None, posting["updated_at"][:10], None
@@ -86,7 +104,7 @@ def load_legaltech() -> list[dict]:
             continue
         jobs.append({
             "id": job_id(url), "title": title.strip(), "organization": company, "city": location, "country": None,
-            "contract": contract, "salary": salary, "salary_is_estimate": False, "deadline": None, "posted": posted, "url": url,
+            "contract": contract, "salary": short_salary(salary), "salary_is_estimate": False, "deadline": None, "posted": posted, "url": url,
             "summary": excerpt(description), "requirements": None, "fit": 3,
             "fit_reason": "Legal Tech company", "source": "company hiring board",
         })
@@ -108,8 +126,8 @@ def load_linkedin(minimum_score: int = 2) -> list[dict]:
         # The same role is often posted several times: keep one per title and company.
         jobs[f"{row['job_title'].lower()}|{row['company_name']}"] = {
             "id": job_id(url), "title": row["job_title"], "organization": row["company_name"], "city": row["job_location"],
-            "country": None, "contract": " · ".join(filter(None, [row["job_employment_type"], row["job_seniority_level"]])),
-            "salary": row.get("job_base_pay_range"), "salary_is_estimate": False, "deadline": None,
+            "country": None, "contract": " · ".join(part for part in (row["job_employment_type"], row["job_seniority_level"]) if part and part != "Not Applicable"),
+            "salary": short_salary(row.get("job_base_pay_range")), "salary_is_estimate": False, "deadline": None,
             "posted": row["job_posted_date"][:10] if row["job_posted_date"] else None, "url": url,
             "summary": excerpt(row["job_summary"] or ""), "requirements": None,
             "fit": min(5, 1 + score // 2), "fit_reason": None, "source": "LinkedIn",

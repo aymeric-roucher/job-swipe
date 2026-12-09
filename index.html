@@ -43,6 +43,7 @@
   .facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0 0 14px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 15px; }
   .facts dt { color: var(--muted); }
   .facts dd { margin: 0; font-weight: 500; }
+  .dim { color: var(--muted); font-weight: 400; opacity: .75; }
   .card h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 14px 0 4px; }
   .card p { margin: 0; }
   .fit { display: inline-block; font-size: 13px; padding: 3px 10px; border-radius: 999px; background: #eef2fb; color: var(--accent); margin-bottom: 8px; }
@@ -154,6 +155,7 @@ function buildCard(job) {
   const addFact = (label, value) => { if (value) facts.append(element("dt", "", label), element("dd", "", value)); };
   addFact("Location", [job.city, job.country].filter(Boolean).join(", "));
   addFact("Salary", job.salary ? (job.salary_is_estimate ? "~" : "") + job.salary : "Not stated");
+  if (job.salary_original) facts.lastChild.append(element("span", "dim", ` (${job.salary_original})`));
   addFact("Contract", job.contract);
   addFact("Deadline", job.deadline ? formatDate(job.deadline) : null);
   addFact("Posted", job.posted ? formatDate(job.posted) : null);

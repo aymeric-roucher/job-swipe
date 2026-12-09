@@ -59,17 +59,29 @@ def fit_score(title: str, description: str, location: str) -> int:
 PER_EURO: dict[str, float] = {"€": 1, "$": 1.088, "£": 0.8339, "A$": 1.6507, "CA$": 1.5491, "CHF": 0.9303, "SEK": 11.243, "DKK": 7.4742, "SGD": 1.4064}
 
 
-def short_salary(raw: str | None) -> str | None:
-    """Salary range in thousands of euros, for example "$99.2K - $181.3K" becomes "€91k-167k/year"."""
+def short_amount(value: float) -> str:
+    if value >= 1e6:
+        return f"{round(value / 1e6, 1):g}M"
+    return f"{round(value / 1e3, 1 if value < 1e4 else None):g}k"
+
+
+def short_salary(raw: str | None) -> tuple[str | None, str | None]:
+    """Salary range in euros, and in its original currency when it was converted.
+
+    For example "$99.2K - $181.3K" becomes ("€91k-167k/year", "$99k-181k/year").
+    """
     if raw is None:
-        return None
-    values: list[str] = []
-    for currency, number, unit in re.findall(r"([^\d\s,.\-–/]+)\s*([\d,.]+)\s*([KM]?)", raw):
-        thousands = float(number.replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[unit] / PER_EURO[currency] / 1e3
-        values.append(f"{round(thousands, 1 if thousands < 10 else None):g}k")
+        return None, None
+    amounts = re.findall(r"([^\d\s,.\-–/]+)\s*([\d,.]+)\s*([KM]?)", raw)
+    currency = amounts[0][0]
+    values = [float(number.replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6}[unit] for _, number, unit in amounts]
+    euros = [value / PER_EURO[currency] for value in values]
     # LinkedIn sometimes labels a monthly range as yearly: no full-time salary is under 10k euros a year.
-    monthly = "/mo" in raw or thousands < 10
-    return f"€{'-'.join(values)}/{'month' if monthly else 'year'}"
+    period = "month" if "/mo" in raw or euros[-1] < 1e4 else "year"
+    in_euros = f"€{'-'.join(map(short_amount, euros))}/{period}"
+    if currency == "€":
+        return in_euros, None
+    return in_euros, f"{currency}{' ' if currency.isalpha() else ''}{'-'.join(map(short_amount, values))}/{period}"
 
 
 def job_id(url: str) -> str:
@@ -104,7 +116,7 @@ def load_legaltech() -> list[dict]:
             continue
         jobs.append({
             "id": job_id(url), "title": title.strip(), "organization": company, "city": location, "country": None,
-            "contract": contract, "salary": short_salary(salary), "salary_is_estimate": False, "deadline": None, "posted": posted, "url": url,
+            "contract": contract, "salary": short_salary(salary)[0], "salary_original": short_salary(salary)[1], "salary_is_estimate": False, "deadline": None, "posted": posted, "url": url,
             "summary": excerpt(description), "requirements": None, "fit": 3,
             "fit_reason": "Legal Tech company", "source": "company hiring board",
         })
@@ -127,7 +139,7 @@ def load_linkedin(minimum_score: int = 2) -> list[dict]:
         jobs[f"{row['job_title'].lower()}|{row['company_name']}"] = {
             "id": job_id(url), "title": row["job_title"], "organization": row["company_name"], "city": row["job_location"],
             "country": None, "contract": " · ".join(part for part in (row["job_employment_type"], row["job_seniority_level"]) if part and part != "Not Applicable"),
-            "salary": short_salary(row.get("job_base_pay_range")), "salary_is_estimate": False, "deadline": None,
+            "salary": short_salary(row.get("job_base_pay_range"))[0], "salary_original": short_salary(row.get("job_base_pay_range"))[1], "salary_is_estimate": False, "deadline": None,
             "posted": row["job_posted_date"][:10] if row["job_posted_date"] else None, "url": url,
             "summary": excerpt(row["job_summary"] or ""), "requirements": None,
             "fit": min(5, 1 + score // 2), "fit_reason": None, "source": "LinkedIn",

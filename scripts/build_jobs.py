@@ -5,6 +5,8 @@ import json
 import re
 from pathlib import Path
 
+from models import BOARD_POSTINGS, AshbyPosting, BoardRow, GreenhousePosting, InstitutionalVacancy, Job, LeverPosting, LinkedInPosting
+
 ROOT = Path(__file__).parent.parent
 LEGAL_TITLE = re.compile(r"\b(legal|lawyer|jurist\w*|juriste|counsel|law|droit|rechts\w*|compliance|data protection|human rights)\b", re.I)
 EXCLUDED_TITLE = re.compile(
@@ -144,71 +146,82 @@ def excerpt(text: str, length: int = 420) -> str:
     return cut[: cut.rfind(". ") + 1] if ". " in cut else cut.rsplit(" ", 1)[0] + "…"
 
 
-def load_legaltech() -> list[dict]:
-    jobs: list[dict] = []
-    for row in json.loads((ROOT / "tmp/legaltech_raw.json").read_text()):
-        posting, company = row["posting"], row["company"]
-        if row["board"] == "lever":
-            title, location, url = posting["text"], posting["categories"]["location"], posting["hostedUrl"]
-            description, salary, posted, contract = posting["descriptionPlain"], None, None, posting["categories"].get("commitment")
-        elif row["board"] == "ashby":
-            title, location, url = posting["title"], posting["location"], posting["jobUrl"]
-            description, posted, contract = posting["descriptionPlain"], posting["publishedAt"][:10], posting["employmentType"]
-            salary = (posting.get("compensation") or {}).get("scrapeableCompensationSalarySummary")
-            contract = {"FullTime": "Full-time", "PartTime": "Part-time"}.get(contract, contract)
-        else:
-            title, location, url = posting["title"], posting["location"]["name"], posting["absolute_url"]
-            description, salary, posted, contract = posting["content"], None, posting["updated_at"][:10], None
-        if not is_relevant(title, location):
-            continue
-        jobs.append({
-            "id": job_id(url), "title": title.strip(), "organization": company, "city": location, "country": None,
-            "contract": contract, "salary": short_salary(salary)[0], "salary_original": short_salary(salary)[1], "salary_is_estimate": False, "deadline": None, "posted": posted, "url": url,
-            "summary": excerpt(description), "requirements": None, "fit": 3,
-            "fit_reason": "Legal Tech company", "source": "company hiring board",
-        })
-    return jobs
+def board_job(company: str, posting: LeverPosting | AshbyPosting | GreenhousePosting) -> Job | None:
+    """Card of a company hiring board posting, or None when the posting is not relevant."""
+    salary, posted = None, None
+    match posting:
+        case LeverPosting():
+            title, location, url = posting.text, posting.categories.location, posting.hostedUrl
+            description, contract = posting.descriptionPlain, posting.categories.commitment
+        case AshbyPosting():
+            title, location, url = posting.title, posting.location, posting.jobUrl
+            description, posted = posting.descriptionPlain, posting.publishedAt[:10]
+            salary = posting.compensation.scrapeableCompensationSalarySummary
+            contract = {"FullTime": "Full-time", "PartTime": "Part-time"}.get(posting.employmentType, posting.employmentType)
+        case GreenhousePosting():
+            title, location, url = posting.title, posting.location.name, posting.absolute_url
+            description, posted, contract = posting.content, posting.updated_at[:10], None
+    if not is_relevant(title, location):
+        return None
+    source = "company hiring board"
+    in_euros, original = short_salary(salary)
+    return Job(
+        id=job_id(url), title=title.strip(), organization=company, category=org_category(company, source), city=location,
+        contract=contract, salary=in_euros, salary_original=original, posted=posted, url=url, summary=excerpt(description),
+        fit=3, fit_reason="Legal Tech company", source=source,
+    )
 
 
-def load_linkedin(minimum_score: int = 2) -> list[dict]:
+def load_legaltech() -> list[Job]:
+    rows = [BoardRow.model_validate(row) for row in json.loads((ROOT / "tmp/legaltech_raw.json").read_text())]
+    jobs = [board_job(row.company, BOARD_POSTINGS[row.board].model_validate(row.posting)) for row in rows]
+    return [job for job in jobs if job]
+
+
+def load_linkedin(minimum_score: int = 2) -> list[Job]:
     rows = [row for path in sorted((ROOT / "tmp").glob("linkedin_raw*.json")) for row in json.loads(path.read_text())]
-    jobs: dict[str, dict] = {}
+    jobs: dict[str, Job] = {}
     for row in rows:
-        if not row.get("job_title") or not is_relevant(row["job_title"], row["job_location"] or ""):
+        if not row.get("job_title"):  # Bright Data returns an error row for a search without result
             continue
-        if row["job_seniority_level"] in ("Director", "Executive", "Internship"):
+        posting = LinkedInPosting.model_validate(row)
+        if not is_relevant(posting.job_title, posting.job_location or ""):
             continue
-        score = fit_score(row["job_title"], row["job_summary"] or "", row["job_location"])
+        if posting.job_seniority_level in ("Director", "Executive", "Internship"):
+            continue
+        score = fit_score(posting.job_title, posting.job_summary or "", posting.job_location)
         if score < minimum_score:
             continue
-        url = row["url"].split("?")[0]
+        url = posting.url.split("?")[0]
+        in_euros, original = short_salary(posting.job_base_pay_range)
+        levels = (posting.job_employment_type, posting.job_seniority_level)
         # The same role is often posted several times: keep one per title and company.
-        jobs[f"{row['job_title'].lower()}|{row['company_name']}"] = {
-            "id": job_id(url), "title": row["job_title"], "organization": row["company_name"], "city": row["job_location"],
-            "country": None, "contract": " · ".join(part for part in (row["job_employment_type"], row["job_seniority_level"]) if part and part != "Not Applicable"),
-            "salary": short_salary(row.get("job_base_pay_range"))[0], "salary_original": short_salary(row.get("job_base_pay_range"))[1], "salary_is_estimate": False, "deadline": None,
-            "posted": row["job_posted_date"][:10] if row["job_posted_date"] else None, "url": url,
-            "summary": excerpt(row["job_summary"] or ""), "requirements": None,
-            "fit": min(5, 1 + score // 2), "fit_reason": None, "source": "LinkedIn",
-        }
+        jobs[f"{posting.job_title.lower()}|{posting.company_name}"] = Job(
+            id=job_id(url), title=posting.job_title, organization=posting.company_name,
+            category=org_category(posting.company_name, "LinkedIn"), city=posting.job_location,
+            contract=" · ".join(level for level in levels if level and level != "Not Applicable"),
+            salary=in_euros, salary_original=original, posted=posting.job_posted_date[:10] if posting.job_posted_date else None,
+            url=url, summary=excerpt(posting.job_summary or ""), fit=min(5, 1 + score // 2), source="LinkedIn",
+        )
     return list(jobs.values())
 
 
-def load_institutional() -> list[dict]:
-    jobs = json.loads((ROOT / "tmp/institutional.json").read_text())
+def load_institutional() -> list[Job]:
+    vacancies = [InstitutionalVacancy.model_validate(row) for row in json.loads((ROOT / "tmp/institutional.json").read_text())]
     return [
-        {**job, "id": job_id(job["url"]), "posted": None, "salary": midpoint(job["salary"]), "salary_original": midpoint(job["salary_original"])}
-        for job in jobs if job["fit"] >= 2
+        Job(
+            **vacancy.model_dump(exclude={"salary", "salary_original"}), id=job_id(vacancy.url),
+            category=org_category(vacancy.organization, vacancy.source),
+            salary=midpoint(vacancy.salary), salary_original=midpoint(vacancy.salary_original),
+        )
+        for vacancy in vacancies if vacancy.fit >= 2
     ]
 
 
 def main() -> None:
     jobs = load_institutional() + load_linkedin() + load_legaltech()
-    unique = list({job["id"]: job for job in jobs}.values())
-    for job in unique:
-        job["category"] = org_category(job["organization"], job["source"])
-    unique.sort(key=lambda job: -job["fit"])
-    (ROOT / "jobs.json").write_text(json.dumps(unique, ensure_ascii=False, indent=1))
+    unique = sorted({job.id: job for job in jobs}.values(), key=lambda job: -job.fit)
+    (ROOT / "jobs.json").write_text(json.dumps([job.model_dump() for job in unique], ensure_ascii=False, indent=1))
     print(f"{len(unique)} jobs written")
 
 

@@ -6,6 +6,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+from models import Board, BoardRow
+
 # Legal Tech companies that raised the most in 2025 and 2026 (Tech.eu, Artificial Lawyer and Crunchbase funding trackers),
 # plus a few Artificial Intelligence companies with legal or policy teams.
 NAMES: list[str] = [
@@ -29,7 +31,7 @@ def slugs(name: str) -> set[str]:
     return base | {slug + suffix for slug in base for suffix in ("ai", "-ai", "legal", "hq")} if len(words) == 1 else base
 
 
-BOARDS: dict[str, str] = {
+BOARDS: dict[Board, str] = {
     "lever": "https://api.lever.co/v0/postings/{slug}?mode=json",
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true",
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true",
@@ -51,18 +53,18 @@ def fetch(url: str, attempts: int = 4) -> list[dict] | None:
     return payload if isinstance(payload, list) else payload["jobs"]
 
 
-def fetch_company(name: str) -> list[dict]:
-    rows: list[dict] = []
+def fetch_company(name: str) -> list[BoardRow]:
+    rows: list[BoardRow] = []
     for slug in sorted(slugs(name)):
         for board, template in BOARDS.items():
             postings = fetch(template.format(slug=slug))
             if postings:
                 print(f"{name} ({board}/{slug}): {len(postings)}", flush=True)
-                rows += [{"company": name, "board": board, "posting": posting} for posting in postings]
+                rows += [BoardRow(company=name, board=board, posting=posting) for posting in postings]
     return rows
 
 
 with ThreadPoolExecutor(max_workers=8) as pool:
     results = [row for rows in pool.map(fetch_company, NAMES) for row in rows]
-Path("tmp/legaltech_raw.json").write_text(json.dumps(results))
+Path("tmp/legaltech_raw.json").write_text(json.dumps([row.model_dump() for row in results]))
 print(f"{len(results)} postings saved")

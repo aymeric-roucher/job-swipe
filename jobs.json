@@ -1,28 +1,29 @@
 [
  {
+  "id": "d9b44a1a2973",
   "title": "Lawyers for the Research and Documentation Directorate (AD 5)",
   "organization": "Court of Justice of the European Union",
+  "category": "Institutions",
   "city": "Luxembourg",
   "country": "Luxembourg",
   "contract": "Temporary agent AD 5, 1 year renewable",
   "salary": "€6.2k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": true,
   "deadline": null,
+  "posted": null,
   "url": "https://curia.europa.eu/site/jcms/p1_1000065061/en/lawyers-for-the-research-and-documentation-directorate",
   "summary": "Lawyers in the Court's Research and Documentation Directorate carry out research, studies and documentation work on EU law and on the national laws of the Member States for the Court's chambers. The Court recruits periodically from this standing call.",
   "requirements": "Full university law degree in the national law of an EU Member State (for example Slovak law) and very good knowledge of EU law; thorough knowledge of that state's language plus good French with drafting ability. No minimum years stated; legal research experience highly desirable.",
   "fit": 5,
   "fit_reason": "AD 5 EU law research post with no experience threshold, where Slovak law and a doctorate-level EU law degree are direct assets (drafting in French is needed).",
-  "source": "Court of Justice of the EU (curia.europa.eu)",
-  "salary_original": null,
-  "id": "d9b44a1a2973",
-  "posted": null,
-  "category": "Institutions"
+  "source": "Court of Justice of the EU (curia.europa.eu)"
  },
  {
   "id": "d9be1496402c",
   "title": "Associate Legal Counsel",
   "organization": "SES Satellites",
+  "category": "Companies",
   "city": "Betzdorf, Grevenmacher, Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -36,13 +37,13 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f7ba0480f0c9",
   "title": "International Trade & Transport Law Specialist - Maternity Cover (50 to 100%)",
   "organization": "LHH",
+  "category": "Companies",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -56,13 +57,13 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "83906cd41471",
   "title": "Legal Counsel - GL D - Defined Duration until June 2029",
   "organization": "The Global Fund",
+  "category": "Institutions",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -76,13 +77,13 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "77ff3b94b4cf",
   "title": "Experienced Legal Counsel - International Civil Service Law",
   "organization": "ESM - European Stability Mechanism",
+  "category": "Institutions",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -96,13 +97,13 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "2290be567d97",
   "title": "Legal Associate",
   "organization": "International Committee of the Red Cross - ICRC",
+  "category": "Institutions",
   "city": "Luxembourg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Volunteer · Mid-Senior level",
@@ -116,13 +117,13 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "6725c66a232e",
   "title": "Baker McKenzie - AML and Compliance Specialist",
   "organization": "Vialegis - Legal Staffing Solutions",
+  "category": "Companies",
   "city": "Brussels Metropolitan Area",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -136,13 +137,13 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3c265279cd33",
   "title": "Professur \"Law and Society\" W2",
   "organization": "Hochschule Fulda",
+  "category": "Public sector",
   "city": "Fulda, Hesse, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -156,13 +157,13 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "045ac960f5eb",
   "title": "Compliance Officer",
   "organization": "Ebury",
+  "category": "Companies",
   "city": "Zurich, Zurich, Switzerland",
   "country": null,
   "contract": "Full-time",
@@ -176,113 +177,113 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
+  "id": "09e605f35793",
   "title": "AML Expert (Contract Agent FG IV), AMLA/CA/2026/38",
   "organization": "EU Authority for Anti-Money Laundering and Countering the Financing of Terrorism (AMLA)",
+  "category": "Institutions",
   "city": "Frankfurt am Main",
   "country": "Germany",
   "contract": "Contract agent FG IV, 3 years",
   "salary": "~€4.7k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2026-12-22",
+  "posted": null,
   "url": "https://amla.gestmax.eu/915/1/aml-expert",
   "summary": "Contributes to implementing the EU anti-money laundering and counter terrorist financing framework: risk assessments, drafting of reports, policy papers and guidance, and coordination with national supervisors and Financial Intelligence Units. Generalist profile recruited through a large reserve list for the new authority.",
   "requirements": "University degree of at least 3 years and at least 1 year of paid experience either in AML/CFT or in an international organisation or EU body (any field); EU citizenship; English plus a second EU language.",
   "fit": 4,
   "fit_reason": "Low experience threshold that the international organisation stint satisfies, financial crime theme, Germany, and many posts to fill.",
-  "source": "EU Careers (eu-careers.europa.eu) and AMLA recruitment portal",
-  "salary_original": null,
-  "id": "09e605f35793",
-  "posted": null,
-  "category": "Institutions"
+  "source": "EU Careers (eu-careers.europa.eu) and AMLA recruitment portal"
  },
  {
+  "id": "35ee200f4666",
   "title": "Legal Advisor (Staff Association, 2 posts)",
   "organization": "OECD (Organisation for Economic Co-operation and Development), Staff Association",
+  "category": "Institutions",
   "city": "Paris",
   "country": "France",
   "contract": "Open-ended",
   "salary": "€6k/month, tax-exempt",
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2027-01-03",
+  "posted": null,
   "url": "https://jobs.smartrecruiters.com/OECD/744000165284769",
   "summary": "The OECD Staff Association recruits two Legal Advisors to give legal advice to staff members on international civil service law, analyse disputes with the administration and defend staff before the Joint Advisory Board. The role also covers legal research, comparative studies, fact sheets and monitoring of statutory texts and case law of international organisations.",
   "requirements": "Advanced law degree with specialisation or experience in international civil service law; minimum 2 years in international civil service, administrative or employment law; fluent in English or French with knowledge of the other; nationals of OECD member countries (Slovakia is a member).",
   "fit": 4,
   "fit_reason": "Junior institutional law post in Paris needing only 2 years, though focused on staff and employment law rather than criminal justice.",
-  "source": "OECD careers (SmartRecruiters)",
-  "salary_original": null,
-  "id": "35ee200f4666",
-  "posted": null,
-  "category": "Institutions"
+  "source": "OECD careers (SmartRecruiters)"
  },
  {
+  "id": "bf9ce52ca585",
   "title": "Data Protection Assistant (Contract Agent FG III), eu-LISA/26/CA/FGIII/20.1",
   "organization": "eu-LISA (EU Agency for the Operational Management of Large-Scale IT Systems in the Area of Freedom, Security and Justice)",
+  "category": "Institutions",
   "city": "Tallinn or Strasbourg",
   "country": "Estonia or France",
   "contract": "Contract agent FG III, 5 years renewable",
   "salary": "~€4.0k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2027-01-07",
+  "posted": null,
   "url": "https://erecruitment.eulisa.europa.eu/en/our-jobs/data-protection-assistant-fgiii-239",
   "summary": "Supports the agency's Data Protection Officer in monitoring compliance with the EU data protection regulation for institutions across the large-scale justice and home affairs systems (Schengen, visa, asylum databases). Tracks processing records, supports data breach and data subject request handling, impact assessments and exchanges with the European Data Protection Supervisor.",
   "requirements": "University degree of at least 3 years (law is one of the listed fields) or secondary education plus 3 years of experience; C1 in one EU language and B2 in another; EU national.",
   "fit": 4,
   "fit_reason": "Data processing compliance for police and border databases mirrors the legal agent experience, and Strasbourg is a possible duty station, though the grade is FG III.",
-  "source": "EU Careers (eu-careers.europa.eu) and eu-LISA recruitment portal",
-  "salary_original": null,
-  "id": "bf9ce52ca585",
-  "posted": null,
-  "category": "Institutions"
+  "source": "EU Careers (eu-careers.europa.eu) and eu-LISA recruitment portal"
  },
  {
+  "id": "cec6d72dfe24",
   "title": "Administrators (AD 5 to AD 7), standing call for the candidate pool, legal administrator profile",
   "organization": "Court of Justice of the European Union",
+  "category": "Institutions",
   "city": "Luxembourg",
   "country": "Luxembourg",
   "contract": "Temporary or contract agent, AD 5-7",
   "salary": "~€7.1k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": true,
   "deadline": null,
+  "posted": null,
   "url": "https://curia.europa.eu/site/jcms/p1_1000070820/en/administrators",
   "summary": "Permanent call to join the Court's pool of administrators, from which it fills temporary posts and replacements as needs arise. Profiles include legal administrators in the registries or in library, research and documentation, as well as lawyer-linguists.",
   "requirements": "University degree; thorough knowledge of one EU official language and satisfactory knowledge of another, good French generally required. No minimum experience stated.",
   "fit": 4,
   "fit_reason": "Entry-grade legal administrator pool at the Court in a preferred city, but it is a pool with no guaranteed vacancy.",
-  "source": "Court of Justice of the EU (curia.europa.eu)",
-  "salary_original": null,
-  "id": "cec6d72dfe24",
-  "posted": null,
-  "category": "Institutions"
+  "source": "Court of Justice of the EU (curia.europa.eu)"
  },
  {
+  "id": "b2d7164d364e",
   "title": "Contract staff CAST Permanent, Law profile, Function Group IV (EPSO/CAST/P)",
   "organization": "European Personnel Selection Office (EPSO), for all EU institutions and agencies",
+  "category": "Institutions",
   "city": "Brussels, Luxembourg and other EU sites",
   "country": "Belgium, Luxembourg and other EU countries",
   "contract": "Contract agent FG IV pool",
   "salary": "~€4.7k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": true,
   "deadline": null,
+  "posted": null,
   "url": "https://selection.eu-careers.europa.eu/en/contract-staff-selection-procedures-always-open-registration",
   "summary": "Standing registration in the EU contract staff database for the Law profile, which institutions search when they need contract lawyers. Registration is also the eligibility condition for most contract agent FG IV vacancies, including the EEAS and Commission posts in this list.",
   "requirements": "Completed university studies of at least 3 years; C1 in one EU official language and B2 in a second; EU citizenship (general contract staff condition). Candidates are tested only if an institution preselects them.",
   "fit": 4,
   "fit_reason": "Not a vacancy in itself but the gateway to EU contract lawyer posts, and a prerequisite for several items here.",
-  "source": "EU Careers (selection.eu-careers.europa.eu)",
-  "salary_original": null,
-  "id": "b2d7164d364e",
-  "posted": null,
-  "category": "Institutions"
+  "source": "EU Careers (selection.eu-careers.europa.eu)"
  },
  {
   "id": "82047e726466",
   "title": "Junior Legal Officer",
   "organization": "WinMatch - Recruitment Expert",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -296,13 +297,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "46f12deb884a",
   "title": "Entry Level Legal Associates",
   "organization": "Arendt & Medernach",
+  "category": "Law firms",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -316,13 +317,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "04d78937877e",
   "title": "Legal Counsellor - 26346-FT",
   "organization": "World Intellectual Property Organization – WIPO",
+  "category": "Institutions",
   "city": "Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -336,13 +337,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "91e11641cfda",
   "title": "Legal Officer (Finance and Impact Investments) *Re-advertisement - [Rome, Italy, P-3]",
   "organization": "International Fund for Agricultural Development (IFAD)",
+  "category": "Institutions",
   "city": "Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -356,13 +357,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "a95702281e54",
   "title": "Associate Lawyer - Contracts and Mandates - based in Luxembourg",
   "organization": "European Investment Bank (EIB)",
+  "category": "Institutions",
   "city": "Vienna, Vienna, Austria",
   "country": null,
   "contract": "Contract",
@@ -376,13 +377,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "dbc23aeff4c5",
   "title": "Junior Tax Advisor or Lawyer",
   "organization": "Arendt & Medernach",
+  "category": "Law firms",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -396,13 +397,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "db950478b431",
   "title": "Legal Counsel - Compliance",
   "organization": "Nexans",
+  "category": "Companies",
   "city": "Courbevoie, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -416,13 +417,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e08420750484",
   "title": "Legal Counsel | Global Freight",
   "organization": "Bunge",
+  "category": "Companies",
   "city": "Rotterdam, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -436,13 +437,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "257184193d41",
   "title": "Legal Counsel Fund Life Cycle",
   "organization": "coni+partner AG",
+  "category": "Companies",
   "city": "Zurich, Zurich, Switzerland",
   "country": null,
   "contract": "Full-time · Associate",
@@ -456,13 +457,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "4a420b973aa5",
   "title": "Junior Legal & Compliance Specialist (f/m/x)",
   "organization": "BREITLING",
+  "category": "Companies",
   "city": "Grenchen, Solothurn, Switzerland",
   "country": null,
   "contract": "Full-time · Associate",
@@ -476,13 +477,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "8c478ac592bb",
   "title": "Juriste transverse Direction Conformité et Ethique F/H",
   "organization": "Orano",
+  "category": "Companies",
   "city": "Châtillon, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -496,13 +497,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3eb2f84876fc",
   "title": "(German speaker) Legal Counsel AM - Investment Funds Lawyer",
   "organization": "UBS",
+  "category": "Companies",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time",
@@ -516,13 +517,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "bc7b80be875b",
   "title": "Associate Legal Counsel",
   "organization": "Smith",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -536,13 +537,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "bf202a08fae6",
   "title": "Compliance Officer",
   "organization": "XB Luxembourg",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Associate",
@@ -556,13 +557,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "7e38c8d5d42f",
   "title": "Legal Engineer",
   "organization": "Hybridity",
+  "category": "Legal Tech",
   "city": "Stockholm, Stockholm County, Sweden",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -576,13 +577,13 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "9fe589e10d10",
   "title": "Legal & Compliance Counsel & AI Champion (m/f/d)",
   "organization": "Sandoz in Deutschland",
+  "category": "Companies",
   "city": "Holzkirchen, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -596,233 +597,233 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
+  "id": "fcad06d174c8",
   "title": "Policy and Legal Officer (parental leave cover), P-2",
   "organization": "International Organization for Migration (IOM)",
+  "category": "Institutions",
   "city": "Geneva or Valencia",
   "country": "Switzerland / Spain",
   "contract": "P-2, 6 to 9 months",
   "salary": "~€6.0k/month net",
+  "salary_original": "~$6.5k/month",
   "salary_is_estimate": true,
   "deadline": "2026-12-13",
+  "posted": null,
   "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24165",
   "summary": "Supports the Human Resources Policy and Staff Relations Division on internal justice matters: analysing requests for review and appeals to the Joint Administrative Review Board, drafting reports in coordination with the Department of Legal Affairs, and proposing changes to policies. Also advises regional and country offices on complex staff cases.",
   "requirements": "Master's degree in law with 2 years of relevant experience (or university degree with 4 years); experience in human resources policy and administration of justice; fluent English, another IOM language an advantage.",
   "fit": 3,
   "fit_reason": "P-2 legal post matching the experience level, but short-term and centred on internal staff law; closes 13 December.",
-  "source": "IOM careers (also on Impactpool)",
-  "salary_original": "~$6.5k/month",
-  "id": "fcad06d174c8",
-  "posted": null,
-  "category": "Institutions"
+  "source": "IOM careers (also on Impactpool)"
  },
  {
+  "id": "311d6bc60c3d",
   "title": "Senior Project Associate (Legal Counselling), G-6 (VN 2026-11)",
   "organization": "International Organization for Migration (IOM), Migration Information Centre",
+  "category": "Institutions",
   "city": "Kosice",
   "country": "Slovakia",
   "contract": "G-6, 1 year renewable",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2026-12-16",
+  "posted": null,
   "url": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24387",
   "summary": "Provides legal and protection services to migrants at IOM's Migration Information Centre in Kosice, supporting the inclusion of migrants in Slovakia. Involves legal counselling on Slovak social, labour and migration law, preparing legal documents and articles, and project administration.",
   "requirements": "Bachelor's degree in law with 4 years of relevant experience (or high school with 6 years); experience in migration law; fluent Slovak and English required.",
   "fit": 3,
   "fit_reason": "Slovak native with law degrees fits the language need, but it is national migration counselling at support-staff grade and the 4-year experience bar is borderline.",
-  "source": "IOM careers",
-  "salary_original": null,
-  "id": "311d6bc60c3d",
-  "posted": null,
-  "category": "Institutions"
+  "source": "IOM careers"
  },
  {
+  "id": "7c4e84d06828",
   "title": "Legal Assistant (AST 3), Administrative Law and EU Civil Service Law Division (SG.LD.2), Job 427262",
   "organization": "European External Action Service (EEAS), Legal Department",
+  "category": "Institutions",
   "city": "Brussels",
   "country": "Belgium",
   "contract": "Temporary agent AST 3",
   "salary": "€4.8k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": true,
   "deadline": "2026-12-18",
+  "posted": null,
   "url": "https://eu-careers.europa.eu/jobs/legal-assistant-2_en",
   "summary": "Legal, administrative and organisational support to the legal advisers of the EEAS division dealing with staff law, the Financial Regulation, privileges and immunities, access to documents and data protection. Tasks include tracking procedural deadlines, handling court documents through e-Curia, legal database research and proofreading in English and French.",
   "requirements": "Post-secondary diploma plus 3 years of relevant experience (2 years in the legal field); ability to draft in English and French; EU national. Law degree and knowledge of EU law are strong assets.",
   "fit": 3,
   "fit_reason": "Legal department of an EU institution with litigation and data protection exposure, though partly administrative and at assistant grade.",
-  "source": "EU Careers (eu-careers.europa.eu)",
-  "salary_original": null,
-  "id": "7c4e84d06828",
-  "posted": null,
-  "category": "Institutions"
+  "source": "EU Careers (eu-careers.europa.eu)"
  },
  {
+  "id": "7a30de2a8270",
   "title": "Policy Officer, Public Procurement (Contract Agent FG IV), EC-2026-GROW-407730",
   "organization": "European Commission, DG Internal Market, Industry, Entrepreneurship and SMEs (Unit D.2)",
+  "category": "Institutions",
   "city": "Brussels",
   "country": "Belgium",
   "contract": "Contract agent FG IV, 1 year",
   "salary": "~€4.7k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": true,
   "deadline": "2026-12-18",
+  "posted": null,
   "url": "https://eu-careers.europa.eu/jobs/policy-officer-25_en",
   "summary": "Joins the team developing EU public procurement policy and law. Contributes to the negotiation of the Public Procurement Act proposal in Parliament and Council and to better implementation of existing rules in Member States.",
   "requirements": "At least 2 years of professional experience in EU policy or law (procurement law desirable); flawless English; general EU contract agent eligibility (EU national, degree, CAST FG IV registration per the eligibility annex).",
   "fit": 3,
   "fit_reason": "EU law and legislative negotiation at the right seniority, with ministerial cabinet experience relevant, but the field is procurement.",
-  "source": "EU Careers (eu-careers.europa.eu)",
-  "salary_original": null,
-  "id": "7a30de2a8270",
-  "posted": null,
-  "category": "Institutions"
+  "source": "EU Careers (eu-careers.europa.eu)"
  },
  {
+  "id": "00102d6d942e",
   "title": "Legal Associate (traineeship), Delegation for Cyberspace and Global Cyber Hub",
   "organization": "International Committee of the Red Cross (ICRC)",
+  "category": "Institutions",
   "city": "Luxembourg",
   "country": "Luxembourg",
   "contract": "Traineeship, 6 months",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2026-12-20",
+  "posted": null,
   "url": "https://careers.icrc.org/job/Luxembourg-%28LUM%29-Legal-Associate-34409/1463114633/",
   "summary": "Legal research and analysis for the ICRC legal counsel in Luxembourg on the regulatory implications of technology in humanitarian action: artificial intelligence and cybersecurity regulation, open-source licensing, privileges and immunities, and international law in the cyber context. Includes drafting guidance, briefings and compliance follow-up. Pay is not stated in the notice (ICRC traineeships are normally paid, to be confirmed).",
   "requirements": "Master's degree in law (public international law, technology law or similar); no prior professional experience required; fluent English, French a strong asset; authorization to work in Luxembourg (fine for an EU citizen).",
   "fit": 3,
   "fit_reason": "Strong thematic match (EU tech regulation, international organisation law) but it is a 6-month traineeship below the candidate's level and pay is not confirmed in the notice.",
-  "source": "ICRC careers",
-  "salary_original": null,
-  "id": "00102d6d942e",
-  "posted": null,
-  "category": "Institutions"
+  "source": "ICRC careers"
  },
  {
+  "id": "80d1c7baaf83",
   "title": "Legal Officer, Procurement, Contracts and Finance matters (Contract Agent FG IV), Job no 338809",
   "organization": "European External Action Service (EEAS)",
+  "category": "Institutions",
   "city": "Brussels",
   "country": "Belgium",
   "contract": "Contract agent FG IV, 1 year renewable",
   "salary": "~€4.7k/month pre-tax",
+  "salary_original": null,
   "salary_is_estimate": true,
   "deadline": "2026-12-22",
+  "posted": null,
   "url": "https://eu-careers.europa.eu/jobs/legal-officer-15_en",
   "summary": "Legal analysis and advice on EEAS contracts and public procurement for headquarters and EU Delegations, including verification of amendments to high-value contracts against the Financial Regulation. Also covers horizontal issues such as data protection, intellectual property and interinstitutional agreements.",
   "requirements": "Law degree (3 years minimum) and 2 years of experience in legal advice on contract management or procurement; English C1 and French B1; EU national; must be registered in or have passed the EPSO CAST for FG IV.",
   "fit": 3,
   "fit_reason": "Right level (2 years) and EU institutional setting, but the subject is procurement and contracts rather than criminal justice or human rights.",
-  "source": "EU Careers (eu-careers.europa.eu)",
-  "salary_original": null,
-  "id": "80d1c7baaf83",
-  "posted": null,
-  "category": "Institutions"
+  "source": "EU Careers (eu-careers.europa.eu)"
  },
  {
+  "id": "2db789a4b669",
   "title": "Communities Policy Officer (S1)",
   "organization": "OSCE Mission in Kosovo",
+  "category": "Institutions",
   "city": "Pristina",
   "country": "Kosovo",
   "contract": "Secondment, grade S1",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2026-12-30",
+  "posted": null,
   "url": "https://vacancies.osce.org/jobs/communities-policy-officer-s1-5183",
   "summary": "Identifies and analyses community rights issues in Kosovo and advises the Mission on actions to take. Contributes to proactive monitoring of institutions, follows up on recommendations in Mission reports and monitors implementation of international standards such as the Framework Convention for the Protection of National Minorities.",
   "requirements": "First-level university degree in law, human rights, community rights, political science or related field and at least 2 years of experience in human rights or community issues; proficient English, local language an asset. Secondment only: the candidate must be nominated by an OSCE participating State (Slovakia can second; remuneration depends on the nominating authority) and may not be a national or resident of Kosovo.",
   "fit": 3,
   "fit_reason": "Junior human rights monitoring post matching the experience level, but secondment-only, in Pristina and more policy than legal.",
-  "source": "OSCE vacancies (vacancies.osce.org)",
-  "salary_original": null,
-  "id": "2db789a4b669",
-  "posted": null,
-  "category": "Institutions"
+  "source": "OSCE vacancies (vacancies.osce.org)"
  },
  {
+  "id": "221f769e44ff",
   "title": "Associate Lawyer, Contracts and Mandates (Job ID 111985)",
   "organization": "European Investment Bank, Legal Directorate",
+  "category": "Institutions",
   "city": "Luxembourg",
   "country": "Luxembourg",
   "contract": "Temporary, full-time",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2027-01-04",
+  "posted": null,
   "url": "https://erecruitment.eib.org/psc/hr/EIBJOBS/CAREERS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=111985&PostingSeq=1",
   "summary": "Legal support for the Bank's technical assistance activities and mandates: legal advice, drafting and negotiation of contractual documentation with EU and external partners. Sits in the Decentralised Mandates and Technical Assistance Division of the Legal Directorate.",
   "requirements": "Law degree and a professional legal qualification in a common law or civil law jurisdiction; at least 3 years of relevant experience, preferably in contract law; excellent English, French an advantage.",
   "fit": 3,
   "fit_reason": "Associate level in an EU body in Luxembourg and the business law master's helps, but it is contract drafting work and asks for a professional legal qualification and 3 years.",
-  "source": "EIB careers portal (found through Impactpool)",
-  "salary_original": null,
-  "id": "221f769e44ff",
-  "posted": null,
-  "category": "Institutions"
+  "source": "EIB careers portal (found through Impactpool)"
  },
  {
+  "id": "8725a4795edf",
   "title": "Traineeships in Banking Supervision, Legal profile",
   "organization": "European Central Bank",
+  "category": "Institutions",
   "city": "Frankfurt am Main",
   "country": "Germany",
   "contract": "Paid traineeship, 6 to 12 months",
   "salary": "€1.2k/month + housing",
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2027-01-11",
+  "posted": null,
   "url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Legal-profile/15696",
   "summary": "Trainees with a legal profile join banking supervision teams: they attend risk meetings with banks, support risk assessments, analyse reports and prepare supervisory materials. Several positions across the supervision directorates.",
   "requirements": "Bachelor's degree in law (master's desired); English C1 and B1 in another EU language; EU national. The general ECB traineeship rules on prior experience were not shown on the page and should be checked.",
   "fit": 3,
   "fit_reason": "Clearly paid entry route into an EU institution in Germany, but financial supervision is off the profile's themes and the candidate may be over-experienced.",
-  "source": "ECB careers (talent.ecb.europa.eu)",
-  "salary_original": null,
-  "id": "8725a4795edf",
-  "posted": null,
-  "category": "Institutions"
+  "source": "ECB careers (talent.ecb.europa.eu)"
  },
  {
+  "id": "3551b798921d",
   "title": "Associate Legal Officer, P2 (Judicial Support and Cooperation Section)",
   "organization": "United Nations, International, Impartial and Independent Mechanism for Syria (IIIM)",
+  "category": "Institutions",
   "city": "Geneva",
   "country": "Switzerland",
   "contract": "P-2, fixed-term",
   "salary": "~€7.2k/month net",
+  "salary_original": "~$7.8k/month",
   "salary_is_estimate": true,
   "deadline": "2027-01-23",
+  "posted": null,
   "url": "https://careers.un.org/jobSearchDescription/288527?language=en",
   "summary": "Assists the Mechanism's responses to requests for assistance from national judicial authorities prosecuting crimes committed in Syria, including evidence sharing assessments and secure transmission. Helps negotiate cooperation frameworks with states and organisations and researches international criminal law and procedure.",
   "requirements": "Master's in law and 2 years of legal experience; English AND Arabic are required, French desirable. Experience with international tribunals or core international crimes desirable.",
   "fit": 3,
   "fit_reason": "Near perfect match on level and judicial cooperation content, but Arabic is a stated requirement the profile does not list.",
-  "source": "UN Careers (careers.un.org API)",
-  "salary_original": "~$7.8k/month",
-  "id": "3551b798921d",
-  "posted": null,
-  "category": "Institutions"
+  "source": "UN Careers (careers.un.org API)"
  },
  {
+  "id": "83caed321f25",
   "title": "Associate Programme Officer, Roma and Sinti Issues (S)",
   "organization": "OSCE Office for Democratic Institutions and Human Rights (ODIHR)",
+  "category": "Institutions",
   "city": "Warsaw",
   "country": "Poland",
   "contract": "Secondment, grade S",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2027-01-28",
+  "posted": null,
   "url": "https://vacancies.osce.org/jobs/associate-programme-officer-roma-and-sinti-issues-s-5187",
   "summary": "Monitors, analyses and reports on the human rights situation of Roma and Sinti in the OSCE area, in particular racism and discrimination. Drafts reports, briefing papers and talking points and contributes to projects and dialogue activities of the Contact Point for Roma and Sinti Issues.",
   "requirements": "Second-level university degree in law, political science, international relations or a human rights related discipline and at least 2 years of directly related experience in human rights or public policy, preferably on Roma and Sinti issues; excellent English. Secondment only: nomination by an OSCE participating State is required (Slovakia can second; ODIHR pays no board and lodging allowance, so remuneration depends on the nominating authority).",
   "fit": 3,
   "fit_reason": "Entry-level human rights post open to law graduates with 2 years, but thematic focus on Roma issues and secondment-only.",
-  "source": "OSCE vacancies (vacancies.osce.org)",
-  "salary_original": null,
-  "id": "83caed321f25",
-  "posted": null,
-  "category": "Institutions"
+  "source": "OSCE vacancies (vacancies.osce.org)"
  },
  {
   "id": "661b5b23f508",
   "title": "Legal Engineer, In-House",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Paris",
   "country": null,
   "contract": "Full-time",
@@ -836,13 +837,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "72e53043b9f9",
   "title": "Legal Engineer, Law Firms",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Paris",
   "country": null,
   "contract": "Full-time",
@@ -856,13 +857,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "262e9569d051",
   "title": "Technical Legal Engineer - Evals",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Stockholm HQ",
   "country": null,
   "contract": "Full-time",
@@ -876,13 +877,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "12b4cf4395c5",
   "title": "Juriste - Axe thématique « Ce qui façonne la Suisse »",
   "organization": "Bundesverwaltung",
+  "category": "Public sector",
   "city": "Lausanne, Vaud, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -896,13 +897,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "d11bce2a383d",
   "title": "Juriste droit foncier à 80% en CDM (12 mois)",
   "organization": "LHH",
+  "category": "Companies",
   "city": "Lausanne, Vaud, Switzerland",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -916,13 +917,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6e46de01379c",
   "title": "Compliance Officer – CDD 3 à 6 mois",
   "organization": "Lexton Stanley",
+  "category": "Companies",
   "city": "Lausanne, Vaud, Switzerland",
   "country": null,
   "contract": "Temporary · Associate",
@@ -936,13 +937,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "42ba1b5909bc",
   "title": "Trade Compliance Specialist (m/f/d)",
   "organization": "ARX Robotics",
+  "category": "Companies",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -956,13 +957,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6e4b3ac563db",
   "title": "Juriste droit des contrats business (H/F) @Chargemap",
   "organization": "Chargemap",
+  "category": "Companies",
   "city": "Strasbourg, Grand Est, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -976,13 +977,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b6b6c68f221b",
   "title": "Traineeship Jurist Rijksoverheid",
   "organization": "EIFFEL",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -996,13 +997,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "bf6cb948e1a4",
   "title": "Juriste statutaire",
   "organization": "cdg69 - Centre de gestion de la fonction publique territoriale du Rhône et de la Métropole de Lyon",
+  "category": "Public sector",
   "city": "Sainte-Foy-lès-Lyon, Auvergne-Rhône-Alpes, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1016,13 +1017,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "3f59bec56fc1",
   "title": "Associate Corporate Counsel, Health & Safety",
   "organization": "Amazon",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time",
@@ -1036,13 +1037,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "5886ca6aecb9",
   "title": "Juriste Droit des Affaires F/H",
   "organization": "Babcock France",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1056,13 +1057,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "9109c22c3da4",
   "title": "Legal Advisor",
   "organization": "OECD - OCDE",
+  "category": "Institutions",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1076,13 +1077,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "a9418230c1b3",
   "title": "Legal Counsel (Fixed-Term Contract -Maternity Leave Cover)",
   "organization": "MENARINI Group",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1096,13 +1097,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "c4e94031c7ed",
   "title": "Développeur IA & Innovation / Legal Tech (H/F)",
   "organization": "Gide",
+  "category": "Law firms",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1116,13 +1117,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "81d7d2e06522",
   "title": "Legal Engineer",
   "organization": "Tomorro",
+  "category": "Legal Tech",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Other",
@@ -1136,13 +1137,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "4ea30f0817b0",
   "title": "Legal Ops",
   "organization": "Mirakl",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time",
@@ -1156,13 +1157,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "cc8ee2803236",
   "title": "CDD Premier Emploi - Juriste d'entreprise 1",
   "organization": "SIG",
+  "category": "Companies",
   "city": "Vernier, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -1176,13 +1177,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "79aa6c1c19d0",
   "title": "Data Protection Officer",
   "organization": "MSC Cruises",
+  "category": "Companies",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1196,13 +1197,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "0c6853baaa75",
   "title": "Compliance Data & Automation Engineer",
   "organization": "Swissquote",
+  "category": "Companies",
   "city": "Gland, Vaud, Switzerland",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1216,13 +1217,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "296cbcb4c329",
   "title": "Associate Banking and Finance Lawyer - Latin America and Caribbean Unit – based in Luxembourg",
   "organization": "European Investment Bank (EIB)",
+  "category": "Institutions",
   "city": "Vienna, Vienna, Austria",
   "country": null,
   "contract": "Full-time",
@@ -1236,13 +1237,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "e6b00b660574",
   "title": "Legal Advisor Regulatory Affairs",
   "organization": "Fednot",
+  "category": "Companies",
   "city": "Brussels Metropolitan Area",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1256,13 +1257,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "5c0d49c34fd1",
   "title": "Compliance Counsel EMEA",
   "organization": "Terumo Blood and Cell Technologies",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1276,13 +1277,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "fe0c59253b54",
   "title": "Data Protection and Regulatory Advisor",
   "organization": "Arendt Regulatory & Consulting",
+  "category": "Law firms",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -1296,13 +1297,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "a453703d3360",
   "title": "Legal Engineer, Product Specialist",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1316,13 +1317,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "8b731051d7cd",
   "title": "(Associate) Consultant Legal Engineer (w/m/d)",
   "organization": "Capgemini Invent",
+  "category": "Companies",
   "city": "Frankfurt am Main, Hesse, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1336,13 +1337,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "fe99dc948c00",
   "title": "Regulatory Compliance Officer – Luxembourg",
   "organization": "Corpay",
+  "category": "Companies",
   "city": "Kirchberg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1356,13 +1357,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3ff9188b34f9",
   "title": "Jurist Publiek Domein - Jobbird.com",
   "organization": "Jobster",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1376,13 +1377,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "d6c41854e0a4",
   "title": "Junior Lawyer - Alternative Investment Funds",
   "organization": "Arendt & Medernach",
+  "category": "Law firms",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -1396,13 +1397,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "9cc45ea1a272",
   "title": "AML/CFT Compliance, Advisor",
   "organization": "Arendt Regulatory & Consulting",
+  "category": "Law firms",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -1416,13 +1417,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "f32944287c00",
   "title": "Compliance Officer",
   "organization": "Pluxee",
+  "category": "Companies",
   "city": "Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1436,13 +1437,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "59a7421f0cd2",
   "title": "Legal Counsel - Regulation",
   "organization": "Bybit EU",
+  "category": "Companies",
   "city": "Vienna, Austria",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1456,13 +1457,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "67d81128de35",
   "title": "Legal Advisor",
   "organization": "LHH",
+  "category": "Companies",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -1476,13 +1477,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "cecb6decc63c",
   "title": "Rechtsanwaltsanwärter:innen Public Law",
   "organization": "Freshfields",
+  "category": "Law firms",
   "city": "Vienna, Austria",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -1496,13 +1497,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "28a4771e4f9c",
   "title": "MIFID Compliance Officer",
   "organization": "Bybit EU",
+  "category": "Companies",
   "city": "Vienna, Austria",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1516,13 +1517,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "eba3376326c2",
   "title": "Legal Counsel Digital Law (ID2201)",
   "organization": "AO Foundation",
+  "category": "Companies",
   "city": "Davos Platz, Graubünden, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1536,13 +1537,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "995ed3ce9262",
   "title": "Lawyer - Legal Financial Services - Financial Crime Compliance (Zurich)",
   "organization": "EY",
+  "category": "Companies",
   "city": "Zurich, Zurich, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1556,13 +1557,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "741b4a183790",
   "title": "Juriste 60 - 100 %",
   "organization": "Kanton Bern",
+  "category": "Public sector",
   "city": "Bern, Berne, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1576,13 +1577,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "893d4cea21d7",
   "title": "Legal Counsel – Compliance Europe (m/f/x)",
   "organization": "Magna International",
+  "category": "Companies",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1596,13 +1597,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6f3a88f11352",
   "title": "Legal Counsel - IT & Data Protection",
   "organization": "AMBOSS",
+  "category": "Companies",
   "city": "Berlin, Berlin, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1616,13 +1617,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "46b5b7fe093b",
   "title": "Juriste Confirmé Ethique et Conformité Groupe H/F",
   "organization": "Egis en France",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1636,13 +1637,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ff3792138729",
   "title": "Legal Counsel - Investment Platform",
   "organization": "XB Luxembourg",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1656,13 +1657,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2ea5700eeac6",
   "title": "Tenure track professorship in History of Democracy and Human Rights since the 18th Century",
   "organization": "University of Vienna",
+  "category": "Public sector",
   "city": "Innere Stadt, Vienna, Austria",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1676,13 +1677,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "6357a6413b92",
   "title": "Compliance Associate - Luxembourg - Five Arrows",
   "organization": "Rothschild & Co",
+  "category": "Companies",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1696,13 +1697,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "547623a6dfb2",
   "title": "Junior Legal Counsel Arbeidsrecht",
   "organization": "OneLane Accounting and Advisory Services",
+  "category": "Companies",
   "city": "Rotterdam and The Hague",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -1716,13 +1717,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2f6ad25106da",
   "title": "Abogado/a Junior Compliance",
   "organization": "PKF Attest",
+  "category": "Companies",
   "city": "Madrid, Community of Madrid, Spain",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1736,13 +1737,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b50622d2fb6e",
   "title": "Legal Affairs Specialist",
   "organization": "Ansaldo Energia",
+  "category": "Companies",
   "city": "Genoa, Liguria, Italy",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1756,13 +1757,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b3cd3bf83c01",
   "title": "Lawyer – Investment Funds | International Law Firm",
   "organization": "Chess Recruitment",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1776,13 +1777,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e50c23524a34",
   "title": "Legal Researcher",
   "organization": "publicjobs",
+  "category": "Public sector",
   "city": "Dublin, County Dublin, Ireland",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1796,13 +1797,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "4f15b0a612aa",
   "title": "Juriste Droit des Affaires Groupe (H/F)",
   "organization": "Lyreco Group",
+  "category": "Companies",
   "city": "Valenciennes, Hauts-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1816,13 +1817,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "9f6bc80ccff0",
   "title": "Group Data Protection Officer (DPO) - H/F",
   "organization": "Orisha",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1836,13 +1837,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "53bcf510444a",
   "title": "Juriste Aménagement du territoire, responsable des dossiers en italien",
   "organization": "Federal Office for Spatial Development ARE",
+  "category": "Public sector",
   "city": "Ittigen, Berne, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1856,13 +1857,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "fd9dabf672f8",
   "title": "Legal IA Product Specialist",
   "organization": "Hays",
+  "category": "Companies",
   "city": "Greater Madrid Metropolitan Area",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1876,13 +1877,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "c0756bf80cde",
   "title": "German Banking & Finance Associate - US law firm",
   "organization": "Austin Bright Luxembourg",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time",
@@ -1896,13 +1897,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3beff387d733",
   "title": "Legal Operations Administrator",
   "organization": "Nebius",
+  "category": "Legal Tech",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1916,13 +1917,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "48c89b61db9b",
   "title": "Data & AI Compliance Consultant",
   "organization": "Datashift",
+  "category": "Companies",
   "city": "Antwerp, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1936,13 +1937,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "d50a78be460c",
   "title": "Legal Counsel - DPG Media",
   "organization": "YouConnect | Tailored Talent Solutions",
+  "category": "Companies",
   "city": "Vilvoorde, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -1956,13 +1957,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "690911e0b99c",
   "title": "Life Sciences Privacy Counsel (Full Time, Remote Position)",
   "organization": "VeraSafe",
+  "category": "Companies",
   "city": "Brussels Metropolitan Area",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1976,13 +1977,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ea2a34abc55a",
   "title": "Legal - Associate - Data Protection, Cybersecurity & AI - Milano",
   "organization": "Pirola Pennuto Zei & Associati",
+  "category": "Law firms",
   "city": "Milan, Lombardy, Italy",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -1996,13 +1997,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "4c2b3cd28b49",
   "title": "Associate data protection Torino",
   "organization": "Deloitte Legal",
+  "category": "Law firms",
   "city": "Turin, Piedmont, Italy",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -2016,13 +2017,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "a441be369b89",
   "title": "Legal Counsel, DeepMind",
   "organization": "Google DeepMind",
+  "category": "Legal Tech",
   "city": "Mountain View, CA",
   "country": null,
   "contract": "Full-time",
@@ -2036,13 +2037,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "f5e3c12fb7fd",
   "title": "Especialista en Legal Operations",
   "organization": "FYR LEGAL",
+  "category": "Law firms",
   "city": "Mataró, Catalonia, Spain",
   "country": null,
   "contract": "Full-time",
@@ -2056,13 +2057,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "a4e317dbb07a",
   "title": "Legal Product Architect",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2076,13 +2077,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "65ee791e794a",
   "title": "Legal Engineer (Transactional or In-house)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": "Full-time",
@@ -2096,13 +2097,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "0129ce5e0b38",
   "title": "Legal Engineer, (In-house or Funds), EMEA",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2116,13 +2117,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "710aeba8d9c2",
   "title": "Legal Engineer, Product Specialist (in-house)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2136,13 +2137,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "0f0610e12d60",
   "title": "Legal Engineer (Law Firm, Corporate)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2156,13 +2157,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "c4ba32902bf3",
   "title": "Legal Engineer (Law Firm, Litigation/Regulatory)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2176,13 +2177,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "05a9a4c66d46",
   "title": "Legal Engineer (In-House)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2196,13 +2197,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "3d433b333f24",
   "title": "Compliance Analyst",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2216,13 +2217,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "24cd47bbf496",
   "title": "Legal Engineer, Custom Solutions",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2236,13 +2237,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "f0c7c5d2e43c",
   "title": "Associate Commercial Counsel",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": "Full-time",
@@ -2256,13 +2257,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d7a7fe613737",
   "title": "M&A Counsel",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2276,13 +2277,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "a153b9063fcb",
   "title": "Legal Engineer",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Stockholm",
   "country": null,
   "contract": "Full-time",
@@ -2296,13 +2297,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "8579394452dc",
   "title": "Associate Legal Engineer",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2316,13 +2317,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "688957fe4814",
   "title": "Legal Engineer (Transactional or In-house)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Germany",
   "country": null,
   "contract": "Full-time",
@@ -2336,13 +2337,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "2167a60ca5f4",
   "title": "Legal Engineer, Product Specialist",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Madrid",
   "country": null,
   "contract": "Full-time",
@@ -2356,13 +2357,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "76777ab757ad",
   "title": "Legal Engineer, Product Specialist",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": "Full-time",
@@ -2376,13 +2377,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "4728321339c9",
   "title": "Legal Engineer, Product Specialist",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Stockholm",
   "country": null,
   "contract": "Full-time",
@@ -2396,13 +2397,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d85155459f29",
   "title": "Legal Engineer",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "Milan",
   "country": null,
   "contract": "Full-time",
@@ -2416,13 +2417,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "66ca570c6484",
   "title": "Compliance Engineer",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2436,13 +2437,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "68e318eb6811",
   "title": "Customer Success Leader, Enterprise Law Firms, Northern Europe",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2456,13 +2457,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "884b765ff575",
   "title": "Legal Engineer - In-House",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2476,13 +2477,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "cb3bdef6cc99",
   "title": "Legal Engineer - Law Firms",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Stockholm HQ",
   "country": null,
   "contract": "Full-time",
@@ -2496,13 +2497,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "73d613c089b4",
   "title": "Legal Engineer - In-House",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Stockholm HQ",
   "country": null,
   "contract": "Full-time",
@@ -2516,13 +2517,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "9f578f2ee1bc",
   "title": "Legal Engineer - Tax",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Stockholm HQ",
   "country": null,
   "contract": "Full-time",
@@ -2536,13 +2537,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "a2a9391a9599",
   "title": "Legal Engineer",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2556,13 +2557,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "65475c2da520",
   "title": "Legal Engineer, Law Firms",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": "Full-time",
@@ -2576,13 +2577,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "b79adce523e1",
   "title": "Legal Engineer",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2596,13 +2597,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "7f949844221b",
   "title": "Legal Engineer Associate",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2616,13 +2617,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "181f607c4986",
   "title": "Legal Engineer, In-House",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": "Full-time",
@@ -2636,13 +2637,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "a36882225af0",
   "title": "Legal Engineer - Tax & Consulting",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2656,13 +2657,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "612e9eb8d301",
   "title": "Legal Engineer - In-House",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -2676,13 +2677,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "9d13e299f82e",
   "title": "Legal Engineer, Denmark",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Copenhagen",
   "country": null,
   "contract": "Full-time",
@@ -2696,13 +2697,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d321b2b3f9bf",
   "title": "Legal Engineer - Tax & Audit, Munich",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": "Full-time",
@@ -2716,13 +2717,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "ab52dfdb317c",
   "title": "Technical Legal Engineer - Evals, Legal Research",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Stockholm HQ",
   "country": null,
   "contract": "Full-time",
@@ -2736,13 +2737,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "96d1867cfb85",
   "title": "Legal Engineer, Tax & Audit",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Paris",
   "country": null,
   "contract": "Full-time",
@@ -2756,13 +2757,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "4bc1e2887851",
   "title": "Legal Engineer - Law Firms (Polish-speaking) - Stockholm",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Stockholm HQ",
   "country": null,
   "contract": "Full-time",
@@ -2776,13 +2777,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "c7c973aec2d0",
   "title": "Legal Solutions Engineer",
   "organization": "Wordsmith",
+  "category": "Legal Tech",
   "city": "Edinburgh",
   "country": null,
   "contract": "Full-time",
@@ -2796,13 +2797,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "8b192b88af71",
   "title": "GTM Legal Engineer",
   "organization": "Wordsmith",
+  "category": "Legal Tech",
   "city": "Edinburgh",
   "country": null,
   "contract": "Full-time",
@@ -2816,13 +2817,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "613714ef869a",
   "title": "Solutions Advisor, Legal Ops",
   "organization": "GC AI",
+  "category": "Legal Tech",
   "city": "San Mateo, California",
   "country": null,
   "contract": "Full-time",
@@ -2836,13 +2837,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "4506148d5d4c",
   "title": "Legal Expert | Spanish Market (Madrid)",
   "organization": "Lexroom",
+  "category": "Legal Tech",
   "city": "Madrid",
   "country": null,
   "contract": "Full-time",
@@ -2856,13 +2857,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "42fb9f8d306c",
   "title": "Legal and Product Engineer (Patent Prosecution)",
   "organization": "Solve Intelligence",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2876,13 +2877,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "e0b5f39c6d5d",
   "title": "Legal and Product Engineer (Patent Litigator)",
   "organization": "Solve Intelligence",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -2896,13 +2897,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d2d1927b581a",
   "title": "Forward Deployed Lawyer",
   "organization": "Eudia",
+  "category": "Legal Tech",
   "city": "Palo Alto, CA",
   "country": null,
   "contract": null,
@@ -2916,13 +2917,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d24df1c4a496",
   "title": "Commercial and Product Counsel",
   "organization": "Arceus",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": "Full-time",
@@ -2936,13 +2937,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "24ccd4b86540",
   "title": "Product Counsel 🇩🇪",
   "organization": "Doctrine",
+  "category": "Legal Tech",
   "city": "Paris",
   "country": null,
   "contract": "Full-time",
@@ -2956,13 +2957,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d1d70a55ac3f",
   "title": "Product Counsel 🇪🇸",
   "organization": "Doctrine",
+  "category": "Legal Tech",
   "city": "Paris",
   "country": null,
   "contract": "Full-time",
@@ -2976,13 +2977,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "6ccf7a7a637d",
   "title": "Product Counsel 🇫🇷",
   "organization": "Doctrine",
+  "category": "Legal Tech",
   "city": "Paris",
   "country": null,
   "contract": "Full-time",
@@ -2996,13 +2997,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "f8b2e5c01b88",
   "title": "Product Counsel 🇮🇹",
   "organization": "Doctrine",
+  "category": "Legal Tech",
   "city": "Paris",
   "country": null,
   "contract": "Full-time",
@@ -3016,13 +3017,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "944b3b8512b4",
   "title": "Junior Legal Counsel Germany - 6 Monate (m/w/d)",
   "organization": "Qonto",
+  "category": "Legal Tech",
   "city": "Berlin, Germany",
   "country": null,
   "contract": "Temporary",
@@ -3036,13 +3037,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "c76725bd4fca",
   "title": "Commercial Counsel",
   "organization": "Dust",
+  "category": "Legal Tech",
   "city": "London",
   "country": null,
   "contract": "Full-time",
@@ -3056,13 +3057,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "2caaec17bf39",
   "title": "Commercial Counsel, GTM",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY | Seattle, WA",
   "country": null,
   "contract": null,
@@ -3076,13 +3077,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "59bdb7840fc6",
   "title": "Commercial Counsel, GTM Strategic Alliances",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY | Seattle, WA",
   "country": null,
   "contract": null,
@@ -3096,13 +3097,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "cfa3b35452b7",
   "title": "Commercial Counsel, Procurement",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3116,13 +3117,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "59647a33d1b3",
   "title": "Commercial Counsel, Product Partnerships",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3136,13 +3137,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d3c329d72ea3",
   "title": "Commercial Counsel, SPARC",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3156,13 +3157,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "da9fa945d166",
   "title": "Commercial Legal Specialist, Technical AI Implementation",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3176,13 +3177,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "68f6ce35d0e2",
   "title": "Compute & Infrastructure Counsel, Networks & Datacenter Operations",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
   "country": null,
   "contract": null,
@@ -3196,13 +3197,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "49101d0b84d3",
   "title": "Corporate Counsel, Public Reporting",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3216,13 +3217,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "b1523ddc6523",
   "title": "IP Counsel, Copyright",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3236,13 +3237,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "bfa1c45c3158",
   "title": "IP Counsel, Life Sciences Patents",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3256,13 +3257,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "0a341be60792",
   "title": "IP Counsel, Trademarks & Domains",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": null,
@@ -3276,13 +3277,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "1f9a39c41231",
   "title": "Legal Operations Specialist",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": null,
@@ -3296,13 +3297,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d29d7c0ad8c7",
   "title": "Privacy Counsel",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3316,13 +3317,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "b9cb02c078ee",
   "title": "Product Counsel",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": null,
@@ -3336,13 +3337,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "7a49046df05f",
   "title": "Research Counsel",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3356,13 +3357,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "7ed26303a979",
   "title": "Research Counsel, Bio & Life Sciences",
   "organization": "Anthropic",
+  "category": "Legal Tech",
   "city": "San Francisco, CA | New York City, NY",
   "country": null,
   "contract": null,
@@ -3376,13 +3377,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "37ba9d003329",
   "title": "Forward Deployed Engineer (FDE), Legal-SF",
   "organization": "OpenAI",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -3396,13 +3397,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "c09f95f31fc3",
   "title": "Counsel, Employment",
   "organization": "OpenAI",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -3416,13 +3417,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "ef526bc1676a",
   "title": "Counsel, AI Safety & Cyber Incident Response",
   "organization": "OpenAI",
+  "category": "Legal Tech",
   "city": "San Francisco",
   "country": null,
   "contract": "Full-time",
@@ -3436,13 +3437,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "d1b440f6fc4a",
   "title": "Controller Public Pricing Law",
   "organization": "Helsing",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": null,
@@ -3456,13 +3457,13 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
   "id": "f5d0299df925",
   "title": "Legal Counsel IT & Privacy",
   "organization": "Helsing",
+  "category": "Legal Tech",
   "city": "Munich",
   "country": null,
   "contract": null,
@@ -3476,133 +3477,133 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board",
-  "category": "Legal Tech"
+  "source": "company hiring board"
  },
  {
+  "id": "58e2620beb4c",
   "title": "Legal Officer, P3 (Investigation and Analysis Section)",
   "organization": "United Nations, International, Impartial and Independent Mechanism for Syria (IIIM)",
+  "category": "Institutions",
   "city": "Geneva",
   "country": "Switzerland",
   "contract": "P-3, 1 year renewable",
   "salary": "~€8.8k/month net",
+  "salary_original": "~$9.5k/month",
   "salary_is_estimate": true,
   "deadline": "2026-12-13",
+  "posted": null,
   "url": "https://careers.un.org/jobSearchDescription/287480?language=en",
   "summary": "Works in a multidisciplinary team of legal officers, analysts and investigators on the Mechanism's structural investigation. Prepares legal and analytical products on core international crimes that are shared with national jurisdictions.",
   "requirements": "Master's in law or related field and 5 years of legal experience on core international crimes; English required, French or Arabic desirable.",
   "fit": 2,
   "fit_reason": "Right theme and P-3 level but 5 years on core international crimes is above the profile's experience.",
-  "source": "UN Careers (careers.un.org API)",
-  "salary_original": "~$9.5k/month",
-  "id": "58e2620beb4c",
-  "posted": null,
-  "category": "Institutions"
+  "source": "UN Careers (careers.un.org API)"
  },
  {
+  "id": "f0646f85b016",
   "title": "Legal and Policy Officer (temporary), P3",
   "organization": "United Nations Office at Vienna / UNODC, Human Resources Management Service",
+  "category": "Institutions",
   "city": "Vienna",
   "country": "Austria",
   "contract": "P-3, temporary until June 2027",
   "salary": "~€7.6k/month net",
+  "salary_original": "~$8.2k/month",
   "salary_is_estimate": true,
   "deadline": "2026-12-16",
+  "posted": null,
   "url": "https://careers.un.org/jobSearchDescription/289994?language=en",
   "summary": "Handles the legal and policy side of human resources at the Vienna office, including the local individual contractor modality run with UNOPS. Provides legal analysis and advice on staff rules and administration of justice matters.",
   "requirements": "Master's in law, human resources or related field and 5 years of experience in law and/or human resources; English required.",
   "fit": 2,
   "fit_reason": "Vienna and international administrative law, but 5 years required and the subject is internal staff law.",
-  "source": "UN Careers (careers.un.org API)",
-  "salary_original": "~$8.2k/month",
-  "id": "f0646f85b016",
-  "posted": null,
-  "category": "Institutions"
+  "source": "UN Careers (careers.un.org API)"
  },
  {
+  "id": "fa5a94ecf38a",
   "title": "Senior Legal Associate, GS-7 (temporary)",
   "organization": "UNHCR (United Nations High Commissioner for Refugees)",
+  "category": "Institutions",
   "city": "Prague",
   "country": "Czechia",
   "contract": "GS-7, temporary 8 months",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2026-12-21",
+  "posted": null,
   "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Prague-Czechia/Senior-Legal-Associate_JR2670174-1",
   "summary": "Member of the protection and legal team of the UNHCR office in Czechia, monitoring national legislative and judicial developments in asylum and migration law and supporting protection responses for refugees, notably from Ukraine. Works with authorities, NGOs and lawyers.",
   "requirements": "2 years of relevant experience with a Bachelor's or higher degree; experience in asylum or migration law; English and Czech required at B2 level or above; locally recruited General Service post.",
   "fit": 2,
   "fit_reason": "Legal and human rights content fits, but Czech at B2 is required (candidate is a Slovak native) and the post is a local, temporary support grade.",
-  "source": "UNHCR careers (Workday)",
-  "salary_original": null,
-  "id": "fa5a94ecf38a",
-  "posted": null,
-  "category": "Institutions"
+  "source": "UNHCR careers (Workday)"
  },
  {
+  "id": "6d66b6b71ea1",
   "title": "Legal Officer (General Legal), P-3",
   "organization": "International Atomic Energy Agency (IAEA), Office of Legal Affairs",
+  "category": "Institutions",
   "city": "Vienna",
   "country": "Austria",
   "contract": "P-3, fixed-term 3 years",
   "salary": "~€7.3k/month net",
+  "salary_original": "~$8.0k/month",
   "salary_is_estimate": true,
   "deadline": "2026-12-23",
+  "posted": null,
   "url": "https://www.impactpool.org/jobs/1251361",
   "summary": "Prepares legal opinions and instruments for the General Legal Section on administrative and corporate matters: staff regulations, privileges and immunities, confidentiality, contracts, procurement and financial rules. May assist with administrative litigation and internal appeals.",
   "requirements": "Law degree and admission to a national bar or equivalent; minimum 5 years of relevant experience at the international level; excellent English.",
   "fit": 2,
   "fit_reason": "Institutional law in Vienna at P-3, but 5 years of international experience and bar admission are required.",
-  "source": "Impactpool (IAEA Taleo page not readable by scraper)",
-  "salary_original": "~$8.0k/month",
-  "id": "6d66b6b71ea1",
-  "posted": null,
-  "category": "Institutions"
+  "source": "Impactpool (IAEA Taleo page not readable by scraper)"
  },
  {
+  "id": "f34f689fb685",
   "title": "Legal Counsel, GL D (defined duration until June 2029)",
   "organization": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+  "category": "Institutions",
   "city": "Geneva",
   "country": "Switzerland",
   "contract": "Fixed-term until June 2029",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": "2027-01-04",
+  "posted": null,
   "url": "https://theglobalfund.wd1.myworkdayjobs.com/External/job/Geneva/Legal-Counsel---GL-D---Temporary-until-December-2027_JR4802-1",
   "summary": "Legal advice either on grant management (grant agreements, implementation arrangements, privileges and immunities, dispute resolution) or on institutional matters (governance, employment law, procurement, ethics and sanctions). Part of the Legal and Governance Department.",
   "requirements": "Advanced law degree; at least 5 years of legal experience in a law firm or legal department; fluent English, French desired.",
   "fit": 2,
   "fit_reason": "Institutional law of an international organisation in Geneva, but 5 years of experience are required.",
-  "source": "Global Fund careers (Workday), also on UNjobs and Impactpool",
-  "salary_original": null,
-  "id": "f34f689fb685",
-  "posted": null,
-  "category": "Institutions"
+  "source": "Global Fund careers (Workday), also on UNjobs and Impactpool"
  },
  {
+  "id": "4da9fe73f9ba",
   "title": "Legal Counsel (Roster)",
   "organization": "Permanent Court of Arbitration, International Bureau",
+  "category": "Institutions",
   "city": "The Hague",
   "country": "Netherlands",
   "contract": "Roster for future vacancies",
   "salary": null,
+  "salary_original": null,
   "salary_is_estimate": false,
   "deadline": null,
+  "posted": null,
   "url": "https://pca-cpa.org/en/about/employment/legal-counsel/",
   "summary": "Standing roster from which the Permanent Court of Arbitration fills Legal Counsel positions when they arise. Legal Counsel advise the Secretary-General, directly support arbitral tribunals and parties in proceedings, and assist with services under the UNCITRAL Arbitration Rules.",
   "requirements": "Admission to practice law in the home jurisdiction and at least 4 years of legal practice in arbitration or public international law; fluent English or French. Open to nationals of Contracting Parties of the Court (Slovakia is one).",
   "fit": 2,
   "fit_reason": "Public international law in The Hague, but requires bar admission and 4 years of arbitration or international law practice, above the profile.",
-  "source": "Permanent Court of Arbitration employment page (pca-cpa.org)",
-  "salary_original": null,
-  "id": "4da9fe73f9ba",
-  "posted": null,
-  "category": "Institutions"
+  "source": "Permanent Court of Arbitration employment page (pca-cpa.org)"
  },
  {
   "id": "b42fc0b14a57",
   "title": "Associate Legal Counsel",
   "organization": "Silverfin",
+  "category": "Companies",
   "city": "Ghent, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -3616,13 +3617,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "20785aa507d4",
   "title": "Legal Counsel",
   "organization": "BNY",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3636,13 +3637,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "915a0029c32b",
   "title": "Legal Counsel",
   "organization": "Vivid Resourcing",
+  "category": "Companies",
   "city": "Leuven, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3656,13 +3657,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ab7d713994ae",
   "title": "Legal Officer",
   "organization": "TOPO-IMMO",
+  "category": "Companies",
   "city": "Aalst, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -3676,13 +3677,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "bdca65354135",
   "title": "Legal Advisor",
   "organization": "CM - Christelijke Mutualiteit",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3696,13 +3697,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6d33d60df593",
   "title": "Privacy Jurist / Privacy Officer",
   "organization": "Empiric",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3716,13 +3717,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3aa2fa41b698",
   "title": "De Rijksoverheid zoekt: Jurist bezwaar en beroep",
   "organization": "Ministerie van Sociale Zaken en Werkgelegenheid",
+  "category": "Public sector",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time",
@@ -3736,13 +3737,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "36c2f04f0c7d",
   "title": "Legal Counsel",
   "organization": "Essentiel Antwerp",
+  "category": "Companies",
   "city": "Antwerp, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -3756,13 +3757,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "a3867be0b91f",
   "title": "WOO-Jurist | Midlance - Jobbird.com",
   "organization": "Jobster",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3776,13 +3777,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f93c31692c86",
   "title": "Jurist Open Overheid (medior)",
   "organization": "EIFFEL",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -3796,13 +3797,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "29981007200e",
   "title": "Juriste",
   "organization": "Etat de Vaud",
+  "category": "Public sector",
   "city": "Lausanne, Vaud, Switzerland",
   "country": null,
   "contract": "Temporary · Associate",
@@ -3816,13 +3817,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "0b99034b7e41",
   "title": "Legal Expert – Defence, Dual-Use Regulatory and Investment Law (Cat. II)",
   "organization": "NTU International A/S",
+  "category": "Companies",
   "city": "Vienna, Austria",
   "country": null,
   "contract": "Contract · Mid-Senior level",
@@ -3836,13 +3837,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "843c3634a705",
   "title": "International Graduate Trainee - focus on law/legal studies (m/f/d)*",
   "organization": "Munich Re",
+  "category": "Companies",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -3856,13 +3857,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "65916a847eaf",
   "title": "Contracts Counsel (m/w/d)",
   "organization": "Emerson",
+  "category": "Companies",
   "city": "Korschenbroich, North Rhine-Westphalia, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3876,13 +3877,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "a7425983e758",
   "title": "Juriste en charge des Assemblées",
   "organization": "Syndicat des Eaux et de l’Assainissement Alsace-Moselle",
+  "category": "Public sector",
   "city": "Schiltigheim, Grand Est, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -3896,13 +3897,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "71264ff298b3",
   "title": "Juriste Ressources Humaines F/H",
   "organization": "Ville de Lyon",
+  "category": "Public sector",
   "city": "Lyon, Auvergne-Rhône-Alpes, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3916,13 +3917,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "d2fba5eb113d",
   "title": "Juriste marchés H/F",
   "organization": "Alsace Habitat",
+  "category": "Public sector",
   "city": "Strasbourg, Grand Est, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3936,13 +3937,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "7904af276900",
   "title": "Juriste Ressources Humaines F/H",
   "organization": "La Gazette des Communes",
+  "category": "Public sector",
   "city": "Lyon, Auvergne-Rhône-Alpes, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -3956,13 +3957,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "2b5b934ade3c",
   "title": "Juriste en droit des étrangers - F/H",
   "organization": "Forum réfugiés",
+  "category": "Public sector",
   "city": "Lyon, Auvergne-Rhône-Alpes, France",
   "country": null,
   "contract": "Contract",
@@ -3976,13 +3977,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "edc89c8ee70d",
   "title": "Employment Counsel - International (NL posting)",
   "organization": "Howmet Aerospace",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -3996,13 +3997,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "895937ebd14e",
   "title": "Legal Counsel International Projects (m/w/d) - EPC & Anlagenbau",
   "organization": "BEUMER Group",
+  "category": "Companies",
   "city": "Beckum, North Rhine-Westphalia, Germany",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4016,13 +4017,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f569c1be4b38",
   "title": "Juriste conformité et droit des affaires",
   "organization": "Atorus Executive - Recrutement RH et Juridique en CDI et Management de Transition",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4036,13 +4037,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "31ecb9579a39",
   "title": "Legal Counsel",
   "organization": "Riot",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4056,13 +4057,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b131b3623fda",
   "title": "Privacy Legal Counsel",
   "organization": "Mistral",
+  "category": "Legal Tech",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4076,13 +4077,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "900ea514f4b1",
   "title": "Private Equity Legal Associate",
   "organization": "Select HR Luxembourg",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4096,13 +4097,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "de58f17bd13f",
   "title": "Legal Advisor (m/f/d)",
   "organization": "PwC Luxembourg",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4116,13 +4117,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "5565f75be242",
   "title": "Legal Counsel",
   "organization": "AVEGA Luxembourg",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4136,13 +4137,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "a0a105f614d4",
   "title": "Legal Associate - Transactions",
   "organization": "Anderson Wise",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4156,13 +4157,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "201e2e0f1798",
   "title": "Legal Counsel & Data protection correspondent - Luxembourg",
   "organization": "Ayvens",
+  "category": "Companies",
   "city": "Strassen, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4176,13 +4177,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f476bb5a877c",
   "title": "Juriste – Droit des contrats & marchés publics (m/f/d)",
   "organization": "Schroeder & Associés S.A.",
+  "category": "Law firms",
   "city": "Roeser, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4196,13 +4197,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "348a3f7588ff",
   "title": "Legal Counsel",
   "organization": "HSBC",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4216,13 +4217,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2cb7d1ce815d",
   "title": "Product Counsel 🇮🇹",
   "organization": "Doctrine",
+  "category": "Legal Tech",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4236,13 +4237,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "d224274e0bc0",
   "title": "Commercial Counsel — AI Hardware",
   "organization": "Axelera AI",
+  "category": "Legal Tech",
   "city": "Eindhoven, North Brabant, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4256,13 +4257,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "639edd71f602",
   "title": "Legal Engineer, Law Firms",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4276,13 +4277,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "2e44ca5a6652",
   "title": "Junior Legal - IT/Software & Contracts ( M/F)",
   "organization": "Horizon Trading Solutions",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4296,13 +4297,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "102b317e374f",
   "title": "Legal Engineer, In-House",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4316,13 +4317,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "4e462f9bd1b1",
   "title": "Legal Counsel",
   "organization": "Lloyds Bank Deutschland",
+  "category": "Companies",
   "city": "Berlin, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4336,13 +4337,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "8987c119e29f",
   "title": "Legal Counsel (m/f/d)",
   "organization": "Rakuten Symphony",
+  "category": "Companies",
   "city": "Düsseldorf, North Rhine-Westphalia, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4356,13 +4357,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6e8d6aa4baf6",
   "title": "Rechtsreferendar (m/w/d)",
   "organization": "Flora Food Group",
+  "category": "Companies",
   "city": "Hamburg, Hamburg, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4376,13 +4377,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2a4cbfe87f6e",
   "title": "Legal Counsel, Commercial Contracts",
   "organization": "Jus Mundi",
+  "category": "Legal Tech",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Contract · Mid-Senior level",
@@ -4396,13 +4397,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "2ca5b34e5a81",
   "title": "Corporate Governance Counsel",
   "organization": "Satispay",
+  "category": "Companies",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4416,13 +4417,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "a8c1ea6a67f9",
   "title": "Compliance Officer",
   "organization": "ĀRYA Banque Privée",
+  "category": "Companies",
   "city": "Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4436,13 +4437,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e4702810c859",
   "title": "Legal Counsel - Contracts, Distribution & Partnerships",
   "organization": "Ubisoft",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4456,13 +4457,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e1986535b711",
   "title": "Junior Dutch-speaking Energy and Public Procurement lawyer",
   "organization": "Liedekerke",
+  "category": "Law firms",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4476,13 +4477,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "f65b8b8f27ad",
   "title": "Legal Officer - 26322-FT",
   "organization": "World Intellectual Property Organization – WIPO",
+  "category": "Institutions",
   "city": "Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4496,13 +4497,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "ddd67906ac23",
   "title": "Lawyer - Litigation Fact Finding Unit",
   "organization": "UBS",
+  "category": "Companies",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time",
@@ -4516,13 +4517,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ddc3b2ea1d6d",
   "title": "Group Data Protection Advisor",
   "organization": "UBP - Union Bancaire Privée",
+  "category": "Companies",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4536,13 +4537,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e2c51aa50ffc",
   "title": "Junior Legal Counsel | Sociaal Recht (NL/FR)",
   "organization": "Kingfisher Recruitment",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4556,13 +4557,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f82367b65e18",
   "title": "DPO/Legal Counsel IT & Telecom (H/F)",
   "organization": "Davidson consulting",
+  "category": "Companies",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4576,13 +4577,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "16d8a3f1694a",
   "title": "Corporate Governance & Compliance Officer",
   "organization": "Michael Page",
+  "category": "Companies",
   "city": "Vernier, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4596,13 +4597,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "dc77f992d9a3",
   "title": "Group Patent Counsel",
   "organization": "Verisure",
+  "category": "Companies",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time",
@@ -4616,13 +4617,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "4e8e546cb24b",
   "title": "Legal and Compliance Specialist (m/f/d)",
   "organization": "Daikin Chemical Europe GmbH",
+  "category": "Companies",
   "city": "Düsseldorf, North Rhine-Westphalia, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4636,13 +4637,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "d9e22cba964c",
   "title": "Legal Counsel",
   "organization": "Harry Winston",
+  "category": "Companies",
   "city": "Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4656,13 +4657,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2efaeb147f12",
   "title": "Juriste junior- droit des sociétés",
   "organization": "EXTENTIS GROUPE",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4676,13 +4677,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "8aed741db1f5",
   "title": "Juriste droit des sociétés junior (H/F)",
   "organization": "Grand Paris Aménagement",
+  "category": "Public sector",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4696,13 +4697,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "4745a3c98994",
   "title": "Legal Counsel Europe - Deputy DPO",
   "organization": "Unlimitail",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4716,13 +4717,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6c1e109d0640",
   "title": "Junior Associate | Droit Social",
   "organization": "Morgan, Lewis & Bockius LLP",
+  "category": "Law firms",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4736,13 +4737,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "2f14c1d7d09e",
   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
   "organization": "Pictet Group",
+  "category": "Companies",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4756,13 +4757,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3a0fd309da14",
   "title": "Junior Lawyer",
   "organization": "Capital Fund Management (CFM)",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4776,13 +4777,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "1075eca09eb5",
   "title": "Group Real Estate Legal Officer",
   "organization": "KLEPIERRE",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time",
@@ -4796,13 +4797,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "72e57f47acc4",
   "title": "Medior jurist Contracten- en aansprakelijkheidsrecht",
   "organization": "BrandMR",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4816,13 +4817,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "c03833f39ccd",
   "title": "Legal Counsel",
   "organization": "Antithesis",
+  "category": "Companies",
   "city": "Vienna, VA",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4836,13 +4837,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "5aabe9b08b8c",
   "title": "Jurist Vergunningverlening, Toezicht en Handhaving | West Nederland - Jobbird.com",
   "organization": "Jobster",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4856,13 +4857,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "a4ccafad3d35",
   "title": "Jurist Open Overheid (medior) - Jobbird.com",
   "organization": "Jobster",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4876,13 +4877,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "8a489ac290a5",
   "title": "De Rijksoverheid zoekt: Jurist aanbesteding- en inkooprecht",
   "organization": "Ministerie van Justitie en Veiligheid",
+  "category": "Public sector",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time",
@@ -4896,13 +4897,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "e0c300e000c7",
   "title": "Spécialiste Compliance front",
   "organization": "BCGE",
+  "category": "Companies",
   "city": "Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4916,13 +4917,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "7076b9470961",
   "title": "L’Udaf du Bas-Rhin recrute un Juriste H/F (67)",
   "organization": "UDAF - Union départementale des associations familiales",
+  "category": "Public sector",
   "city": "Strasbourg, Grand Est, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4936,13 +4937,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "0d74548c8a33",
   "title": "Medior jurist Aanneming van Werk",
   "organization": "BrandMR",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -4956,13 +4957,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "efb4ceec057d",
   "title": "Associate Legal & Operations (m/w/d)",
   "organization": "OMMAX",
+  "category": "Companies",
   "city": "Greater Munich Metropolitan Area",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -4976,13 +4977,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "c97d1d26dec9",
   "title": "WOO-Jurist | Midlance",
   "organization": "EIFFEL",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -4996,13 +4997,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "25b0632720d9",
   "title": "Employment Counsel - International (BE posting)",
   "organization": "Howmet Aerospace",
+  "category": "Companies",
   "city": "Brussels Metropolitan Area",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5016,13 +5017,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "1c8c44e68da8",
   "title": "Data Protection & AI Legal Expert",
   "organization": "Proximus Group",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5036,13 +5037,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "1152bcfd2d05",
   "title": "Regulatory Compliance Officer,",
   "organization": "Keytrade Bank",
+  "category": "Companies",
   "city": "Brussels Metropolitan Area",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5056,13 +5057,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e2919b475315",
   "title": "SD-26103 AI ENGINEER, RAG & LLM SYSTEMS FOR FINANCIAL COMPLIANCE",
   "organization": "Luxembourg Institute of Science and Technology (LIST)",
+  "category": "Public sector",
   "city": "Esch-sur-Alzette, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5076,13 +5077,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "9eb5107e623a",
   "title": "Knowledge & Innovation Lawyer",
   "organization": "CMS Luxembourg",
+  "category": "Law firms",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5096,13 +5097,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "ea863ac5173b",
   "title": "Legal and Product Engineer (Patent Prosecution)",
   "organization": "Solve Intelligence",
+  "category": "Legal Tech",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5116,13 +5117,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "062695e9ad78",
   "title": "Founding Legal Engineer",
   "organization": "grubel",
+  "category": "Legal Tech",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5136,13 +5137,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "ba1ffdb19cf3",
   "title": "Experienced Lawyer - Capital Markets",
   "organization": "Arendt & Medernach",
+  "category": "Law firms",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5156,13 +5157,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "cdd324729644",
   "title": "Wirtschaftsinformatiker / Legal Engineer (m/w/d)",
   "organization": "helpcheck",
+  "category": "Legal Tech",
   "city": "Düsseldorf, North Rhine-Westphalia, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5176,13 +5177,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "f00f07ae0653",
   "title": "Legal Engineer (d/w/m)",
   "organization": "Rulemapping",
+  "category": "Legal Tech",
   "city": "Berlin, Berlin, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5196,13 +5197,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "de757cb57a8b",
   "title": "Legal Engineer (Jurist:in) – Legal AI Scaleup",
   "organization": "Silvernova GmbH",
+  "category": "Companies",
   "city": "Munich, Bavaria, Germany",
   "country": null,
   "contract": "Full-time · Associate",
@@ -5216,13 +5217,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "4e1f297ad521",
   "title": "Fund & Corporate Legal Officer",
   "organization": "Belasko",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5236,13 +5237,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b28f34932050",
   "title": "Corporate Governance Counsel F/M - LU880573",
   "organization": "Morgan Philips Executive Search",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5256,13 +5257,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b44bb8c51141",
   "title": "Regulatory & Product Compliance Officer F/M - LU879662",
   "organization": "Morgan Philips Executive Search",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5276,13 +5277,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "382f51b8c171",
   "title": "Junior Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x)",
   "organization": "Schoenherr Attorneys at Law",
+  "category": "Law firms",
   "city": "Vienna, Vienna, Austria",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5296,13 +5297,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "82e0a9f61c77",
   "title": "Juriste – Protection des données personnelles",
   "organization": "Volkswagen Group Retail France",
+  "category": "Companies",
   "city": "Roissy-en-France, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5316,13 +5317,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "9ec3d3959f55",
   "title": "Unsolicited - Junior Lawyer",
   "organization": "Linklaters Luxembourg",
+  "category": "Law firms",
   "city": "Luxembourg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5336,13 +5337,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "868056cfc9be",
   "title": "Legal Counsel - Öffentlichkeitsgesetz, Donationen, interne Untersuchungen, IT-Recht, Personalrecht (m/w/d)",
   "organization": "ETH Zürich",
+  "category": "Public sector",
   "city": "Zurich, Zurich, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5356,13 +5357,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "f75ea5627829",
   "title": "Argenta - Compliance Expert Anti Money Laundering (juridisch)",
   "organization": "Vialegis - Legal Staffing Solutions",
+  "category": "Companies",
   "city": "Antwerp, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -5376,13 +5377,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "cab88a62494c",
   "title": "Data Protection Officer",
   "organization": "Ford Motor Company",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5396,13 +5397,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ec1d100df280",
   "title": "Compliance Expert Anti Money Laundering (juridisch)",
   "organization": "Argenta",
+  "category": "Companies",
   "city": "Antwerp, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time",
@@ -5416,13 +5417,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f62546f8f347",
   "title": "Compliance Expert",
   "organization": "BMW Group",
+  "category": "Companies",
   "city": "Bornem, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5436,13 +5437,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2802b60b8807",
   "title": "Juriste Export Control",
   "organization": "Cyblex Consulting",
+  "category": "Companies",
   "city": "Aix-en-Provence, Provence-Alpes-Côte d'Azur, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5456,13 +5457,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "7c57fa0616be",
   "title": "Funds Lawyer - based in Luxembourg",
   "organization": "European Investment Bank (EIB)",
+  "category": "Institutions",
   "city": "Vienna, Vienna, Austria",
   "country": null,
   "contract": "Full-time",
@@ -5476,13 +5477,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Institutions"
+  "source": "LinkedIn"
  },
  {
   "id": "c3dfcd7751ff",
   "title": "JURISTE H/F",
   "organization": "GROUPE SOS",
+  "category": "Public sector",
   "city": "Montpellier, Occitanie, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5496,13 +5497,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "fb85153aa7b7",
   "title": "Jurist:in (w/m/d)",
   "organization": "Austrian Agency for Health and Food Safety",
+  "category": "Public sector",
   "city": "Vienna, Vienna, Austria",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5516,13 +5517,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "93bbc4c94d4c",
   "title": "Juriste (H/F)",
   "organization": "Randstad Luxembourg",
+  "category": "Companies",
   "city": "Kirchberg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Part-time · Mid-Senior level",
@@ -5536,13 +5537,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "61dce2ca1735",
   "title": "Legal & Corporate Affairs Officer - Maternity Cover",
   "organization": "Generali",
+  "category": "Companies",
   "city": "Luxembourg, Luxembourg",
   "country": null,
   "contract": "Temporary · Associate",
@@ -5556,13 +5557,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "4d9b787b7345",
   "title": "Rechtsanwalt (m/w/d) Kartellrecht",
   "organization": "CMS in Germany",
+  "category": "Law firms",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5576,13 +5577,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "5c81fbc49e33",
   "title": "Avocat débutant en Droit des affaires / Droit des sociétés EY Ventury Avocats - Nantes - F/H",
   "organization": "EY",
+  "category": "Companies",
   "city": "Nantes, Pays de la Loire, France",
   "country": null,
   "contract": "Full-time",
@@ -5596,13 +5597,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "5d3436ccbf29",
   "title": "AML Compliance Officer (all genders)",
   "organization": "Austrian Lotteries",
+  "category": "Companies",
   "city": "Vienna, Austria",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5616,13 +5617,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "1da5fcb9514b",
   "title": "Legal Officer",
   "organization": "OTC FLOW",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -5636,13 +5637,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "9d3a868aa3c1",
   "title": "Medior Legal & Compliance",
   "organization": "Peaks",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5656,13 +5657,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "7aba59c52ca7",
   "title": "Juriste junior - Contrats & Conformité",
   "organization": "SEPTEO",
+  "category": "Legal Tech",
   "city": "Montpellier, Occitanie, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5676,13 +5677,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "eb2a62b1d43a",
   "title": "Deputy Compliance Officer (m/w/d)",
   "organization": "Hays",
+  "category": "Companies",
   "city": "Vienna, Austria",
   "country": null,
   "contract": "Full-time · Associate",
@@ -5696,13 +5697,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6d707ea0cda6",
   "title": "Legal Officer - German",
   "organization": "OTC FLOW",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -5716,13 +5717,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "9836a188e398",
   "title": "Legal Counsel",
   "organization": "Bynder",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5736,13 +5737,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "4a9d82332762",
   "title": "Associate Corporate Counsel, AWS Legal",
   "organization": "Amazon Web Services (AWS)",
+  "category": "Companies",
   "city": "Zurich, Zurich, Switzerland",
   "country": null,
   "contract": "Full-time",
@@ -5756,13 +5757,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "981089dc4e79",
   "title": "Legal Counsel (w/m/d) 80-100 %",
   "organization": "Andermatt Swiss Alps",
+  "category": "Companies",
   "city": "Altdorf, Uri, Switzerland",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5776,13 +5777,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "069726dd2bd6",
   "title": "Jurist/e A/F 80 - 100%",
   "organization": "Bundesverwaltung",
+  "category": "Public sector",
   "city": "Fehraltorf, Zurich, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5796,13 +5797,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "ff813219a5b1",
   "title": "Legal Counsel",
   "organization": "Plopsa",
+  "category": "Companies",
   "city": "De Panne, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5816,13 +5817,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "6770f90e7815",
   "title": "Employment Lawyer - Europe",
   "organization": "Ericsson",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time",
@@ -5836,13 +5837,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "fb55963ebca4",
   "title": "Data Protection and Compliance Consultant (m/f/d)",
   "organization": "commercetools",
+  "category": "Companies",
   "city": "Berlin, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5856,13 +5857,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "81beaadb8dc6",
   "title": "Privacy Expert (m/w/d) – DSGVO & Digitale Compliance",
   "organization": "SECJUR",
+  "category": "Legal Tech",
   "city": "Hamburg, Hamburg, Germany",
   "country": null,
   "contract": "Full-time · Associate",
@@ -5876,13 +5877,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "e0ecdf6031a0",
   "title": "Sachbearbeiter*in Rechtsbehelfe",
   "organization": "Deutsche Rentenversicherung Nord",
+  "category": "Public sector",
   "city": "Neubrandenburg, Mecklenburg-West Pomerania, Germany",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5896,13 +5897,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "1b7298adf5ed",
   "title": "Mandarin Speaking Legal and Compliance Specialist",
   "organization": "ABL Recruitment",
+  "category": "Companies",
   "city": "Frankfurt am Main, Hesse, Germany",
   "country": null,
   "contract": "Full-time · Associate",
@@ -5916,13 +5917,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "c4ff68b85808",
   "title": "Investment Banking – Junior Compliance Officer (H/F)",
   "organization": "ODDO BHF",
+  "category": "Companies",
   "city": "Greater Paris Metropolitan Region",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5936,13 +5937,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "34812aa1020c",
   "title": "Legal Counsel Procurement 80-100% (f/m/d)",
   "organization": "Julius Baer",
+  "category": "Companies",
   "city": "Zurich, Zurich, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5956,13 +5957,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e864bf01f0ad",
   "title": "Officier Jurist (WO)",
   "organization": "Ministerie van Defensie",
+  "category": "Public sector",
   "city": "Breda, North Brabant, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -5976,13 +5977,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "b22dd867529e",
   "title": "Juriste Compliance F/H",
   "organization": "EUROAPI",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -5996,13 +5997,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "8a9d441dffa4",
   "title": "Officier Jurist",
   "organization": "Ministerie van Defensie",
+  "category": "Public sector",
   "city": "Breda, North Brabant, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6016,13 +6017,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "787c4ef7f6fb",
   "title": "Vi søger to jurister til Fødevarestyrelsens juraenhed",
   "organization": "Fødevarestyrelsen",
+  "category": "Public sector",
   "city": "Glostrup, Capital Region of Denmark, Denmark",
   "country": null,
   "contract": "Full-time · Associate",
@@ -6036,13 +6037,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "0cde8fbbaf1b",
   "title": "Legal Counsel I",
   "organization": "Civitatis",
+  "category": "Companies",
   "city": "Madrid, Community of Madrid, Spain",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6056,13 +6057,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "35c1f6e414a1",
   "title": "Legal Advisor - Social",
   "organization": "VGD",
+  "category": "Companies",
   "city": "Mechelen, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6076,13 +6077,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "1add5c1d00e2",
   "title": "Junior Digital Law Consultant",
   "organization": "CRANIUM",
+  "category": "Companies",
   "city": "Ghent, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6096,13 +6097,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "d91728a6fafa",
   "title": "Privacy Legal Counsel",
   "organization": "Pon IT",
+  "category": "Companies",
   "city": "Leusden, Utrecht, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6116,13 +6117,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "4ccb0dd9aaf0",
   "title": "Référent Droit et Logement H/F",
   "organization": "GROUPE SOS",
+  "category": "Public sector",
   "city": "Nouvelle-Aquitaine, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6136,13 +6137,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "fbf472d23593",
   "title": "Jurist IT-recht, Privacy & AI",
   "organization": "ICTRecht",
+  "category": "Law firms",
   "city": "Enschede, Overijssel, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6156,13 +6157,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "311c207d2a00",
   "title": "Junior Associate Public Law",
   "organization": "A&O Shearman",
+  "category": "Law firms",
   "city": "Milan, Lombardy, Italy",
   "country": null,
   "contract": "Full-time",
@@ -6176,13 +6177,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "b913fcfe8202",
   "title": "Junior Compliance and ESG Lawyer",
   "organization": "YoBrands",
+  "category": "Companies",
   "city": "Barcelona, Catalonia, Spain",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6196,13 +6197,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f1570cb01f83",
   "title": "Compliance Officer (AIFM)",
   "organization": "Apex Group Ltd",
+  "category": "Companies",
   "city": "Senningerberg, Luxembourg, Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6216,13 +6217,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "be14543f01d6",
   "title": "Junior Legal Advisor Verbintenissen-en goederenrecht",
   "organization": "Fednot",
+  "category": "Companies",
   "city": "Brussels Metropolitan Area",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6236,13 +6237,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "533d438bae6b",
   "title": "Legal services - Starting in September 2027",
   "organization": "Deloitte",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6256,13 +6257,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "692b34a83145",
   "title": "Legal Counsel",
   "organization": "GT Motive Spain",
+  "category": "Companies",
   "city": "Madrid, Community of Madrid, Spain",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6276,13 +6277,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "99a1f0b02a32",
   "title": "Legal Counsel Specialist",
   "organization": "Eurobet Italia",
+  "category": "Companies",
   "city": "Rome, Latium, Italy",
   "country": null,
   "contract": "Full-time · Associate",
@@ -6296,13 +6297,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e970e1152434",
   "title": "Legal Counsel Specialist",
   "organization": "Entain",
+  "category": "Companies",
   "city": "Rome, Latium, Italy",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6316,13 +6317,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "184c21f75e23",
   "title": "Legal Counsel",
   "organization": "Gubra",
+  "category": "Companies",
   "city": "Hørsholm Municipality, Capital Region of Denmark, Denmark",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6336,13 +6337,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "38866bd267f5",
   "title": "Legal & Corporate Affairs Specialist",
   "organization": "ECO Energia Corrente",
+  "category": "Companies",
   "city": "Milan, Lombardy, Italy",
   "country": null,
   "contract": "Full-time · Associate",
@@ -6356,13 +6357,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ebae0d2cb04d",
   "title": "Trade Compliance Specialist",
   "organization": "CNH",
+  "category": "Companies",
   "city": "Zedelgem, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6376,13 +6377,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "4f04f81dc2da",
   "title": "Junior Jurist Bezwaar & Beroep",
   "organization": "EIFFEL",
+  "category": "Companies",
   "city": "'s-Hertogenbosch, North Brabant, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6396,13 +6397,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "0a545fd26bf0",
   "title": "Data Protection Officer | Mechelen Hybride",
   "organization": "De Lijn",
+  "category": "Public sector",
   "city": "Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6416,13 +6417,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "578284cc247b",
   "title": "Jurist Regres",
   "organization": "de Vereende",
+  "category": "Companies",
   "city": "The Hague, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -6436,13 +6437,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f80a4b375428",
   "title": "Compliance, International Investigations Associate",
   "organization": "Coinbase",
+  "category": "Companies",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6456,13 +6457,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e57293fb1d88",
   "title": "Legal Knowledge & Research Specialist - Madrid",
   "organization": "Andersen in Spain",
+  "category": "Law firms",
   "city": "Madrid, Community of Madrid, Spain",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6476,13 +6477,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "f567a5585c73",
   "title": "JURISTE EN CONTRATS DE RECHERCHE - DRI - 100% - H/F",
   "organization": "CHRU de Nancy",
+  "category": "Public sector",
   "city": "Vandoeuvre-lès-Nancy, Grand Est, France",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6496,13 +6497,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "0dccb2095058",
   "title": "Jurist Woo | West Nederland - Jobbird.com",
   "organization": "Jobster",
+  "category": "Companies",
   "city": "Rotterdam, South Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6516,13 +6517,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "74040a832a54",
   "title": "Jurist Woo & Bestuursrecht Noord-Nederland - Jobbird.com",
   "organization": "Jobster",
+  "category": "Companies",
   "city": "Leeuwarden, Friesland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6536,13 +6537,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "dea28b1bb494",
   "title": "Expert Rechtsbijstand",
   "organization": "AXA",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6556,13 +6557,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "216fb8e0007a",
   "title": "Legal Counsel",
   "organization": "OMRON Management Center Europe",
+  "category": "Companies",
   "city": "Hoofddorp, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time",
@@ -6576,13 +6577,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "573928d510b0",
   "title": "Legal Medewerker Audit",
   "organization": "Moore Belgium",
+  "category": "Companies",
   "city": "Antwerp, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6596,13 +6597,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ba41ca2e3ef1",
   "title": "Sanctions Compliance Officer",
   "organization": "Flex Suisse",
+  "category": "Companies",
   "city": "Zurich, Switzerland",
   "country": null,
   "contract": "Temporary · Associate",
@@ -6616,13 +6617,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b819decf8696",
   "title": "Commercial Legal Counsel, EMEA",
   "organization": "Mistral",
+  "category": "Legal Tech",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6636,13 +6637,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "754b4a0960bd",
   "title": "Corporate Legal Affairs Advisor",
   "organization": "Gestamp",
+  "category": "Companies",
   "city": "Madrid, Community of Madrid, Spain",
   "country": null,
   "contract": "Full-time",
@@ -6656,13 +6657,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "c8a76458737b",
   "title": "International Legal Counsel",
   "organization": "Universidad Alfonso X El Sabio",
+  "category": "Public sector",
   "city": "Villanueva de la Cañada, Community of Madrid, Spain",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6676,13 +6677,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "25e2938a57d0",
   "title": "Legal Counsel - Procurement Legal",
   "organization": "Booking.com",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time",
@@ -6696,13 +6697,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3681a1881d06",
   "title": "Legal Counsel, Corporate",
   "organization": "Equinix",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6716,13 +6717,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "77cc0e6e833a",
   "title": "Compliance Officer",
   "organization": "Pictet Group",
+  "category": "Companies",
   "city": "Geneva, Geneva, Switzerland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6736,13 +6737,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "d2d86fe0cef4",
   "title": "Compliance Officer",
   "organization": "Tokio Marine HCC",
+  "category": "Companies",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6756,13 +6757,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "a438366703b0",
   "title": "Jurist Bezwaar & Beroep | Oost Nederland - Jobbird.com",
   "organization": "Jobster",
+  "category": "Companies",
   "city": "Enschede, Overijssel, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6776,13 +6777,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "d384743a5413",
   "title": "Law Graduate",
   "organization": "Angove Partners",
+  "category": "Companies",
   "city": "Amsterdam Area",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6796,13 +6797,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e548cceb85d8",
   "title": "Law Graduate - Insurance",
   "organization": "Angove Partners",
+  "category": "Companies",
   "city": "Amsterdam Area",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6816,13 +6817,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "3f83ca929407",
   "title": "Legal Counsel (m/w/d)",
   "organization": "BEUMER Group",
+  "category": "Companies",
   "city": "Beckum, North Rhine-Westphalia, Germany",
   "country": null,
   "contract": "Full-time · Associate",
@@ -6836,13 +6837,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b7800581d142",
   "title": "Legal Expert / Consultant - Regulatory & Product Compliance (all genders)",
   "organization": "Wavestone",
+  "category": "Companies",
   "city": "Stuttgart, Baden-Württemberg, Germany",
   "country": null,
   "contract": "Full-time · Associate",
@@ -6856,13 +6857,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "68905de8fe7f",
   "title": "Data Protection Legal Counsel /Juriste en protection des données",
   "organization": "Europcar Mobility Group",
+  "category": "Companies",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -6876,13 +6877,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2ba405a2d623",
   "title": "Legal Engineer - In-House",
   "organization": "Legora",
+  "category": "Legal Tech",
   "city": "Stockholm, Stockholm County, Sweden",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6896,13 +6897,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "b06731b3750b",
   "title": "Legal Engineer",
   "organization": "Instaclause Nederland",
+  "category": "Legal Tech",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6916,13 +6917,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "255472a937ea",
   "title": "Legal Engineer – Fiscalidad",
   "organization": "Silima",
+  "category": "Companies",
   "city": "A Coruña, Galicia, Spain",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6936,13 +6937,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "87041f992dfd",
   "title": "Legal Engineer",
   "organization": "Dirkzwager legal & tax",
+  "category": "Law firms",
   "city": "Arnhem, Gelderland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6956,13 +6957,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "59d6222877d8",
   "title": "Legal Engineer",
   "organization": "Struck",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -6976,13 +6977,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "affb0933aa8d",
   "title": "Regulatory Counsel, EMEA",
   "organization": "Airwallex",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -6996,13 +6997,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "36ac8ac8a99f",
   "title": "Compliance Counsel",
   "organization": "ASICS EMEA",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7016,13 +7017,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "7e12cfea5e7b",
   "title": "Legal Affairs Specialist",
   "organization": "Artelia Italia",
+  "category": "Companies",
   "city": "Rome, Latium, Italy",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7036,13 +7037,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "04f90d1ee669",
   "title": "Compliance Specialist",
   "organization": "Banca Ifis",
+  "category": "Companies",
   "city": "Milan, Lombardy, Italy",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -7056,13 +7057,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "caa7acccf61a",
   "title": "HR Legal Specialist Sede Regionale Anagni",
   "organization": "Lidl Italia",
+  "category": "Companies",
   "city": "Anagni, Latium, Italy",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7076,13 +7077,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "f4e1b6389d7e",
   "title": "2026_176 TÈCNIC/A JUNIOR DE LA UNITAT LEGAL",
   "organization": "Germans Trias i Pujol Research Institute (IGTP)",
+  "category": "Public sector",
   "city": "Badalona, Catalonia, Spain",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -7096,13 +7097,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "092f5f6b3340",
   "title": "Legal Analyst/Specialist KYC - Team Compliance Management & Investigation",
   "organization": "beLab",
+  "category": "Companies",
   "city": "Milan, Lombardy, Italy",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -7116,13 +7117,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "7b316069f671",
   "title": "Legal & Compliance Specialist",
   "organization": "La Sportiva",
+  "category": "Companies",
   "city": "Ziano di Fiemme, Trentino-Alto Adige, Italy",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7136,13 +7137,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "c55d83f6be46",
   "title": "CD26/99 - JUNIOR LEGAL SPECIALIST",
   "organization": "AENEAS - Ricerca&Selezione",
+  "category": "Companies",
   "city": "Udine, Friuli-Venezia Giulia, Italy",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -7156,13 +7157,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "1a4adddb1b5b",
   "title": "LEGAL & CONTRACT AFFAIRS SPECIALIST",
   "organization": "Gruppo Proper Transearch",
+  "category": "Companies",
   "city": "Milan, Lombardy, Italy",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7176,13 +7177,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "8a290b8930d3",
   "title": "DOSSIERBEHEERDER AUTO - RECHTSBIJSTAND (m/v/x)",
   "organization": "ARAG SE - Branch Belgium",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7196,13 +7197,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "2e63d02462ac",
   "title": "Junior Lawyer - Banking, Insurance & Financial Services",
   "organization": "Arendt & Medernach",
+  "category": "Law firms",
   "city": "Luxembourg",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7216,13 +7217,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "2c268ff62fa2",
   "title": "Gestionnaire de dossiers successions et droit familial",
   "organization": "Michael Page",
+  "category": "Companies",
   "city": "Brussels, Brussels Region, Belgium",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -7236,13 +7237,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "5731cbcf6de9",
   "title": "Schadebeheerder Autoverzekeringen (jurist) - NL",
   "organization": "P&V Group",
+  "category": "Companies",
   "city": "Antwerp, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time",
@@ -7256,13 +7257,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "220942290866",
   "title": "Legal Engineer (Law Firm, Corporate)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7276,13 +7277,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "3257b6cd4afd",
   "title": "Legal Engineer (In-House)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7296,13 +7297,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "84061ce78ed4",
   "title": "Forward Deployed Engineer (FDE), Legal-SF",
   "organization": "OpenAI",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7316,13 +7317,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "a75750d69a4a",
   "title": "Legal Transformer, Compliance, Professional Intelligence, DeepMind",
   "organization": "Google DeepMind",
+  "category": "Legal Tech",
   "city": "Mountain View, CA",
   "country": null,
   "contract": "Full-time",
@@ -7336,13 +7337,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "b7afcaa6adbb",
   "title": "Legal & Mobility Compliance",
   "organization": "Winthrop Technologies",
+  "category": "Companies",
   "city": "Ballymount Great, South Dublin, Ireland",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7356,13 +7357,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "7804ee2cafcf",
   "title": "Compliance Specialist",
   "organization": "Gestamp",
+  "category": "Companies",
   "city": "Madrid, Community of Madrid, Spain",
   "country": null,
   "contract": "Full-time",
@@ -7376,13 +7377,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "ba3ff4786adb",
   "title": "Legal counsel, compliance",
   "organization": "Bending Spoons",
+  "category": "Companies",
   "city": "Barcelona, Catalonia, Spain",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7396,13 +7397,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "370766dd2add",
   "title": "Legal & Compliance Specialist",
   "organization": "AxL Spa – ALTI PROFILI",
+  "category": "Companies",
   "city": "Rome, Latium, Italy",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7416,13 +7417,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "aa701b872c29",
   "title": "Juriste droit public - H/F",
   "organization": "La Gazette des Communes",
+  "category": "Public sector",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7436,13 +7437,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "8d8bfbff6495",
   "title": "Juriste financier - Marchés financiers et services sur crypto-actifs H/F",
   "organization": "Autorité des marchés financiers (AMF) – France",
+  "category": "Public sector",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7456,13 +7457,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "cc21530464ca",
   "title": "Legal & Privacy Operations Associate",
   "organization": "Ramp",
+  "category": "Companies",
   "city": "San Francisco, CA",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -7476,13 +7477,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "5ada0677ec6e",
   "title": "Compliance Expert (m/f/d)",
   "organization": "Riverty",
+  "category": "Companies",
   "city": "Amsterdam, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7496,13 +7497,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "e6dc2de5c0cb",
   "title": "Compliance Medewerker (junior/medior)",
   "organization": "Benkey",
+  "category": "Companies",
   "city": "Laren, North Holland, Netherlands",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7516,13 +7517,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "9c4f7cad39b6",
   "title": "Avocat collaborateur en droit social H/F (junior)",
   "organization": "Cabinet Klar",
+  "category": "Law firms",
   "city": "Greater Lyon Area",
   "country": null,
   "contract": "Full-time · Entry level",
@@ -7536,13 +7537,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "a285733a744e",
   "title": "Avocat collaborateur en Droit Social (H/F)",
   "organization": "Littler France",
+  "category": "Law firms",
   "city": "Paris, Île-de-France, France",
   "country": null,
   "contract": "Full-time",
@@ -7556,13 +7557,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "f9f9bb36d12b",
   "title": "JURISTE DROIT DES CONTRATS ET CONSTRUCTION / MARCHES PUBLICS F/H",
   "organization": "Civils de la Défense",
+  "category": "Public sector",
   "city": "Rennes, Brittany, France",
   "country": null,
   "contract": "Contract · Mid-Senior level",
@@ -7576,13 +7577,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "1c1aaffdfbdb",
   "title": "Adviseur AI Adoptie & Compliance",
   "organization": "Provincie Noord-Holland",
+  "category": "Public sector",
   "city": "Haarlem, North Holland, Netherlands",
   "country": null,
   "contract": "Contract · Mid-Senior level",
@@ -7596,13 +7597,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Public sector"
+  "source": "LinkedIn"
  },
  {
   "id": "48345cfb8588",
   "title": "Legal Counsel",
   "organization": "EnergyVision",
+  "category": "Companies",
   "city": "Ghent, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7616,13 +7617,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "eae304f1ba28",
   "title": "Data Protection Officer (DPO)",
   "organization": "B-Recruited",
+  "category": "Companies",
   "city": "Aartselaar, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7636,13 +7637,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "b9dd0a0b4e51",
   "title": "Data Protection Specialist",
   "organization": "Attentia",
+  "category": "Companies",
   "city": "Ghent, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7656,13 +7657,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "758b47eeadac",
   "title": "Data Protection Specialist",
   "organization": "Colruyt Group",
+  "category": "Companies",
   "city": "Halle, Flemish Region, Belgium",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7676,13 +7677,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "1d67adbcf3be",
   "title": "Corporate Legal Counsel | Privacy & Data Protection",
   "organization": "Unipol Assicurazioni",
+  "category": "Companies",
   "city": "Bologna, Emilia-Romagna, Italy",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7696,13 +7697,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "cf0549f04efe",
   "title": "Legal Counsel & DPO",
   "organization": "Taylor Root",
+  "category": "Companies",
   "city": "Barcelona, Catalonia, Spain",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7716,13 +7717,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "92d861202a36",
   "title": "Jurist overheidsopdrachten en contracten",
   "organization": "i-mens",
+  "category": "Companies",
   "city": "Ghent, Flemish Region, Belgium",
   "country": null,
   "contract": "Contract · Mid-Senior level",
@@ -7736,13 +7737,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "13b09da944c7",
   "title": "Legal Operations Lawyer (m/w/d)",
   "organization": "Greenberg Traurig Germany, LLP",
+  "category": "Law firms",
   "city": "Berlin, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7756,13 +7757,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "78889c424d5f",
   "title": "Legal Engineer (Law Firm, Litigation/Regulatory)",
   "organization": "Harvey",
+  "category": "Legal Tech",
   "city": "San Francisco, CA",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7776,13 +7777,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Legal Tech"
+  "source": "LinkedIn"
  },
  {
   "id": "8208825e8d1f",
   "title": "(Legal) AI & Digitalization Specialist (w/m/d)",
   "organization": "Gleiss Lutz",
+  "category": "Law firms",
   "city": "Stuttgart, Baden-Württemberg, Germany",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7796,13 +7797,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "d9a6ae2570b7",
   "title": "Legal Tech Architect (w/m/d)",
   "organization": "Osborne Clarke Germany",
+  "category": "Law firms",
   "city": "Cologne, North Rhine-Westphalia, Germany",
   "country": null,
   "contract": "Full-time · Associate",
@@ -7816,13 +7817,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Law firms"
+  "source": "LinkedIn"
  },
  {
   "id": "d034599e43ca",
   "title": "Rechtsanwält:in im Bereich IT / IP & NewTech",
   "organization": "EY",
+  "category": "Companies",
   "city": "Vienna, Vienna, Austria",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7836,13 +7837,13 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  },
  {
   "id": "14e14e1e3362",
   "title": "Juriste Expérimenté(e) Business Unit",
   "organization": "Capgemini",
+  "category": "Companies",
   "city": "Issy-les-Moulineaux, Île-de-France, France",
   "country": null,
   "contract": "Full-time · Mid-Senior level",
@@ -7856,7 +7857,6 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn",
-  "category": "Companies"
+  "source": "LinkedIn"
  }
 ]

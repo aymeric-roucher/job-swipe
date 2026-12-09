@@ -9,8 +9,9 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).parent.parent
 JOBS: list[dict] = [
-    {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": "Org", "city": "Lyon", "country": "France",
-     "contract": "P-2", "salary": "5000 EUR", "salary_is_estimate": True, "deadline": "2027-01-15", "posted": None,
+    {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": "Lyon", "country": "France",
+     "category": ["Institutions", "Legal Tech", "Companies"][i],
+     "contract": "P-2", "salary": f"€{i + 3}k/month", "salary_is_estimate": True, "deadline": "2027-01-15", "posted": None,
      "url": "https://example.org/", "summary": "Summary", "requirements": "Law degree", "fit_reason": "Good", "source": "test"}
     for i in range(3)
 ]
@@ -48,6 +49,24 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         page.click("#tab-all")
         assert page.locator("#swipe-view").is_hidden()
         assert page.locator("#list .row").count() == 3
+        # Sorting, and picking organizations by category or one by one.
+        page.select_option("#sort", "salary")
+        assert page.locator("#list .row a").first.inner_text() == "Legal Officer 2"
+        page.select_option("#sort", "fit")
+        page.click("#filter-category button[data-value='Legal Tech']")
+        assert page.locator("#list .row").count() == 1
+        assert "1" in page.inner_text("#orgs-button")
+        page.click("#filter-category button[data-value=all]")
+        assert page.locator("#list .row").count() == 3
+        page.click("#orgs-button")
+        page.fill("#orgs-search", "org2")
+        assert page.locator("#orgs-list label").count() == 1
+        page.click("#orgs-list label")
+        assert page.locator("#list .row").count() == 1
+        page.click("#orgs-list label")
+        assert page.locator("#list .row").count() == 3
+        page.click("#orgs-button")
+        assert page.locator("#orgs-panel").is_hidden()
         page.click("#filter-status button[data-value=like]")
         assert page.locator("#list .row").count() == 2
         assert page.locator("#share").is_visible()

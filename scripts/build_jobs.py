@@ -84,6 +84,42 @@ def short_salary(raw: str | None) -> tuple[str | None, str | None]:
     return in_euros, f"{currency}{' ' if currency.isalpha() else ''}{'-'.join(map(short_amount, values))}/{period}"
 
 
+# Organization types, matched on the start of the lowercased organization name. Anything else is "Companies".
+ORG_CATEGORIES: dict[str, tuple[str, ...]] = {
+    "Legal Tech": (
+        "doctrine", "harvey", "legora", "jus mundi", "tomorro", "mistral", "openai", "google deepmind", "hybridity", "rulemapping",
+        "secjur", "septeo", "solve intelligence", "instaclause", "grubel", "helpcheck", "axelera ai", "nebius",
+    ),
+    "Institutions": (
+        "esm - european stability", "european investment bank", "international committee of the red cross",
+        "international fund for agricultural", "oecd", "world intellectual property", "the global fund",
+    ),
+    "Public sector": (
+        "austrian agency", "autorité des marchés financiers", "bundesverwaltung", "chru ", "civils de la défense",
+        "deutsche rentenversicherung", "eth zürich", "etat de vaud", "federal office", "fødevarestyrelsen", "grand paris aménagement",
+        "hochschule", "kanton ", "luxembourg institute of science", "ministerie ", "provincie ", "syndicat des eaux", "university of",
+        "universidad", "ville de", "cdg69", "publicjobs", "de lijn", "la gazette des communes", "alsace habitat", "forum réfugiés",
+        "groupe sos", "udaf", "germans trias",
+    ),
+    "Law firms": (
+        "a&o shearman", "arendt", "cms ", "cabinet klar", "deloitte legal", "dirkzwager", "fyr legal", "freshfields", "gide",
+        "gleiss lutz", "greenberg traurig", "ictrecht", "liedekerke", "linklaters", "littler", "morgan, lewis", "osborne clarke",
+        "pirola pennuto", "schoenherr", "schroeder & associés", "andersen in",
+    ),
+}
+
+
+def org_category(organization: str, source: str) -> str:
+    """Type of organization: Institutions, Legal Tech, Public sector, Law firms or Companies."""
+    name = organization.lower()
+    for category, prefixes in ORG_CATEGORIES.items():
+        if name.startswith(prefixes):
+            return category
+    if source == "company hiring board":
+        return "Legal Tech"
+    return "Companies" if source == "LinkedIn" else "Institutions"
+
+
 def job_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:12]
 
@@ -155,6 +191,8 @@ def load_institutional() -> list[dict]:
 def main() -> None:
     jobs = load_institutional() + load_linkedin() + load_legaltech()
     unique = list({job["id"]: job for job in jobs}.values())
+    for job in unique:
+        job["category"] = org_category(job["organization"], job["source"])
     unique.sort(key=lambda job: -job["fit"])
     (ROOT / "jobs.json").write_text(json.dumps(unique, ensure_ascii=False, indent=1))
     print(f"{len(unique)} jobs written")

@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
-from build_jobs import fit_score, is_relevant, short_salary  # noqa: E402
+from build_jobs import fit_score, is_relevant, org_category, short_salary  # noqa: E402
 
 
 @pytest.mark.parametrize(
@@ -61,3 +61,20 @@ def test_fit_score_ranks_target_roles_higher(better: tuple[str, str, str], worse
 )
 def test_short_salary(raw: str | None, expected: tuple[str | None, str | None]) -> None:
     assert short_salary(raw) == expected
+
+
+@pytest.mark.parametrize(
+    ("organization", "source", "expected"),
+    [
+        ("OECD - OCDE", "LinkedIn", "Institutions"),
+        ("European Central Bank", "ECB careers", "Institutions"),
+        ("Legora", "Legora careers", "Legal Tech"),
+        ("Harvey", "LinkedIn", "Legal Tech"),
+        ("Anthropic", "company hiring board", "Legal Tech"),
+        ("Ville de Lyon", "LinkedIn", "Public sector"),
+        ("CMS in Germany", "LinkedIn", "Law firms"),
+        ("Amazon", "LinkedIn", "Companies"),
+    ],
+)
+def test_org_category(organization: str, source: str, expected: str) -> None:
+    assert org_category(organization, source) == expected

@@ -16,7 +16,8 @@
   "source": "Court of Justice of the EU (curia.europa.eu)",
   "salary_original": null,
   "id": "d9b44a1a2973",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "id": "d9be1496402c",
@@ -35,7 +36,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f7ba0480f0c9",
@@ -54,7 +56,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "83906cd41471",
@@ -73,7 +76,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "77ff3b94b4cf",
@@ -92,7 +96,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "2290be567d97",
@@ -111,7 +116,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "6725c66a232e",
@@ -130,7 +136,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3c265279cd33",
@@ -149,7 +156,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "045ac960f5eb",
@@ -168,7 +176,8 @@
   "requirements": null,
   "fit": 5,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "title": "AML Expert (Contract Agent FG IV), AMLA/CA/2026/38",
@@ -187,7 +196,8 @@
   "source": "EU Careers (eu-careers.europa.eu) and AMLA recruitment portal",
   "salary_original": null,
   "id": "09e605f35793",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal Advisor (Staff Association, 2 posts)",
@@ -206,7 +216,8 @@
   "source": "OECD careers (SmartRecruiters)",
   "salary_original": null,
   "id": "35ee200f4666",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Data Protection Assistant (Contract Agent FG III), eu-LISA/26/CA/FGIII/20.1",
@@ -225,7 +236,8 @@
   "source": "EU Careers (eu-careers.europa.eu) and eu-LISA recruitment portal",
   "salary_original": null,
   "id": "bf9ce52ca585",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Administrators (AD 5 to AD 7), standing call for the candidate pool, legal administrator profile",
@@ -244,7 +256,8 @@
   "source": "Court of Justice of the EU (curia.europa.eu)",
   "salary_original": null,
   "id": "cec6d72dfe24",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Contract staff CAST Permanent, Law profile, Function Group IV (EPSO/CAST/P)",
@@ -263,7 +276,8 @@
   "source": "EU Careers (selection.eu-careers.europa.eu)",
   "salary_original": null,
   "id": "b2d7164d364e",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "id": "82047e726466",
@@ -282,7 +296,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "46f12deb884a",
@@ -301,7 +316,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "04d78937877e",
@@ -320,7 +336,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "91e11641cfda",
@@ -339,7 +356,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "a95702281e54",
@@ -358,7 +376,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "dbc23aeff4c5",
@@ -377,7 +396,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "db950478b431",
@@ -396,7 +416,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e08420750484",
@@ -415,7 +436,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "257184193d41",
@@ -434,7 +456,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "4a420b973aa5",
@@ -453,7 +476,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "8c478ac592bb",
@@ -472,7 +496,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3eb2f84876fc",
@@ -491,7 +516,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "bc7b80be875b",
@@ -510,7 +536,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "bf202a08fae6",
@@ -529,7 +556,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "7e38c8d5d42f",
@@ -548,7 +576,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "9fe589e10d10",
@@ -567,7 +596,8 @@
   "requirements": null,
   "fit": 4,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "title": "Policy and Legal Officer (parental leave cover), P-2",
@@ -586,7 +616,8 @@
   "source": "IOM careers (also on Impactpool)",
   "salary_original": "$5.5k-7.5k/month",
   "id": "fcad06d174c8",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Senior Project Associate (Legal Counselling), G-6 (VN 2026-11)",
@@ -605,7 +636,8 @@
   "source": "IOM careers",
   "salary_original": null,
   "id": "311d6bc60c3d",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal Assistant (AST 3), Administrative Law and EU Civil Service Law Division (SG.LD.2), Job 427262",
@@ -624,7 +656,8 @@
   "source": "EU Careers (eu-careers.europa.eu)",
   "salary_original": null,
   "id": "7c4e84d06828",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Policy Officer, Public Procurement (Contract Agent FG IV), EC-2026-GROW-407730",
@@ -643,7 +676,8 @@
   "source": "EU Careers (eu-careers.europa.eu)",
   "salary_original": null,
   "id": "7a30de2a8270",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal Associate (traineeship), Delegation for Cyberspace and Global Cyber Hub",
@@ -662,7 +696,8 @@
   "source": "ICRC careers",
   "salary_original": null,
   "id": "00102d6d942e",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal Officer, Procurement, Contracts and Finance matters (Contract Agent FG IV), Job no 338809",
@@ -681,7 +716,8 @@
   "source": "EU Careers (eu-careers.europa.eu)",
   "salary_original": null,
   "id": "80d1c7baaf83",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Communities Policy Officer (S1)",
@@ -700,7 +736,8 @@
   "source": "OSCE vacancies (vacancies.osce.org)",
   "salary_original": null,
   "id": "2db789a4b669",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Associate Lawyer, Contracts and Mandates (Job ID 111985)",
@@ -719,7 +756,8 @@
   "source": "EIB careers portal (found through Impactpool)",
   "salary_original": null,
   "id": "221f769e44ff",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Traineeships in Banking Supervision, Legal profile",
@@ -738,7 +776,8 @@
   "source": "ECB careers (talent.ecb.europa.eu)",
   "salary_original": null,
   "id": "8725a4795edf",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Associate Legal Officer, P2 (Judicial Support and Cooperation Section)",
@@ -757,7 +796,8 @@
   "source": "UN Careers (careers.un.org API)",
   "salary_original": "$7.5k-8k/month",
   "id": "3551b798921d",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Associate Programme Officer, Roma and Sinti Issues (S)",
@@ -776,7 +816,8 @@
   "source": "OSCE vacancies (vacancies.osce.org)",
   "salary_original": null,
   "id": "83caed321f25",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "id": "661b5b23f508",
@@ -795,7 +836,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "72e53043b9f9",
@@ -814,7 +856,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "262e9569d051",
@@ -833,7 +876,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "12b4cf4395c5",
@@ -852,7 +896,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "d11bce2a383d",
@@ -871,7 +916,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6e46de01379c",
@@ -890,7 +936,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "42ba1b5909bc",
@@ -909,7 +956,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6e4b3ac563db",
@@ -928,7 +976,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b6b6c68f221b",
@@ -947,7 +996,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "bf6cb948e1a4",
@@ -966,7 +1016,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "3f59bec56fc1",
@@ -985,7 +1036,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "5886ca6aecb9",
@@ -1004,7 +1056,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "9109c22c3da4",
@@ -1023,7 +1076,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "a9418230c1b3",
@@ -1042,7 +1096,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "c4e94031c7ed",
@@ -1061,7 +1116,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "81d7d2e06522",
@@ -1080,7 +1136,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "4ea30f0817b0",
@@ -1099,7 +1156,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "cc8ee2803236",
@@ -1118,7 +1176,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "79aa6c1c19d0",
@@ -1137,7 +1196,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "0c6853baaa75",
@@ -1156,7 +1216,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "296cbcb4c329",
@@ -1175,7 +1236,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "e6b00b660574",
@@ -1194,7 +1256,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "5c0d49c34fd1",
@@ -1213,7 +1276,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "fe0c59253b54",
@@ -1232,7 +1296,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "a453703d3360",
@@ -1251,7 +1316,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "8b731051d7cd",
@@ -1270,7 +1336,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "fe99dc948c00",
@@ -1289,7 +1356,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3ff9188b34f9",
@@ -1308,7 +1376,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "d6c41854e0a4",
@@ -1327,7 +1396,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "9cc45ea1a272",
@@ -1346,7 +1416,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "f32944287c00",
@@ -1365,7 +1436,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "59a7421f0cd2",
@@ -1384,7 +1456,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "67d81128de35",
@@ -1403,7 +1476,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "cecb6decc63c",
@@ -1422,7 +1496,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "28a4771e4f9c",
@@ -1441,7 +1516,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "eba3376326c2",
@@ -1460,7 +1536,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "995ed3ce9262",
@@ -1479,7 +1556,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "741b4a183790",
@@ -1498,7 +1576,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "893d4cea21d7",
@@ -1517,7 +1596,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6f3a88f11352",
@@ -1536,7 +1616,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "46b5b7fe093b",
@@ -1555,7 +1636,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ff3792138729",
@@ -1574,7 +1656,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2ea5700eeac6",
@@ -1593,7 +1676,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "6357a6413b92",
@@ -1612,7 +1696,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "547623a6dfb2",
@@ -1631,7 +1716,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2f6ad25106da",
@@ -1650,7 +1736,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b50622d2fb6e",
@@ -1669,7 +1756,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b3cd3bf83c01",
@@ -1688,7 +1776,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e50c23524a34",
@@ -1707,7 +1796,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "4f15b0a612aa",
@@ -1726,7 +1816,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "9f6bc80ccff0",
@@ -1745,7 +1836,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "53bcf510444a",
@@ -1764,7 +1856,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "fd9dabf672f8",
@@ -1783,7 +1876,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "c0756bf80cde",
@@ -1802,7 +1896,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3beff387d733",
@@ -1821,7 +1916,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "48c89b61db9b",
@@ -1840,7 +1936,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "d50a78be460c",
@@ -1859,7 +1956,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "690911e0b99c",
@@ -1878,7 +1976,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ea2a34abc55a",
@@ -1897,7 +1996,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "4c2b3cd28b49",
@@ -1916,7 +2016,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "a441be369b89",
@@ -1935,7 +2036,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "f5e3c12fb7fd",
@@ -1954,7 +2056,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "a4e317dbb07a",
@@ -1973,7 +2076,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "65ee791e794a",
@@ -1992,7 +2096,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "0129ce5e0b38",
@@ -2011,7 +2116,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "710aeba8d9c2",
@@ -2030,7 +2136,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "0f0610e12d60",
@@ -2049,7 +2156,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "c4ba32902bf3",
@@ -2068,7 +2176,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "05a9a4c66d46",
@@ -2087,7 +2196,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "3d433b333f24",
@@ -2106,7 +2216,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "24cd47bbf496",
@@ -2125,7 +2236,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "f0c7c5d2e43c",
@@ -2144,7 +2256,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d7a7fe613737",
@@ -2163,7 +2276,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "a153b9063fcb",
@@ -2182,7 +2296,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "8579394452dc",
@@ -2201,7 +2316,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "688957fe4814",
@@ -2220,7 +2336,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "2167a60ca5f4",
@@ -2239,7 +2356,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "76777ab757ad",
@@ -2258,7 +2376,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "4728321339c9",
@@ -2277,7 +2396,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d85155459f29",
@@ -2296,7 +2416,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "66ca570c6484",
@@ -2315,7 +2436,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "68e318eb6811",
@@ -2334,7 +2456,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "884b765ff575",
@@ -2353,7 +2476,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "cb3bdef6cc99",
@@ -2372,7 +2496,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "73d613c089b4",
@@ -2391,7 +2516,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "9f578f2ee1bc",
@@ -2410,7 +2536,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "a2a9391a9599",
@@ -2429,7 +2556,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "65475c2da520",
@@ -2448,7 +2576,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "b79adce523e1",
@@ -2467,7 +2596,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "7f949844221b",
@@ -2486,7 +2616,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "181f607c4986",
@@ -2505,7 +2636,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "a36882225af0",
@@ -2524,7 +2656,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "612e9eb8d301",
@@ -2543,7 +2676,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "9d13e299f82e",
@@ -2562,7 +2696,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d321b2b3f9bf",
@@ -2581,7 +2716,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "ab52dfdb317c",
@@ -2600,7 +2736,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "96d1867cfb85",
@@ -2619,7 +2756,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "4bc1e2887851",
@@ -2638,7 +2776,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "c7c973aec2d0",
@@ -2657,7 +2796,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "8b192b88af71",
@@ -2676,7 +2816,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "613714ef869a",
@@ -2695,7 +2836,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "4506148d5d4c",
@@ -2714,7 +2856,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "42fb9f8d306c",
@@ -2733,7 +2876,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "e0b5f39c6d5d",
@@ -2752,7 +2896,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d2d1927b581a",
@@ -2771,7 +2916,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d24df1c4a496",
@@ -2790,7 +2936,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "24ccd4b86540",
@@ -2809,7 +2956,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d1d70a55ac3f",
@@ -2828,7 +2976,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "6ccf7a7a637d",
@@ -2847,7 +2996,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "f8b2e5c01b88",
@@ -2866,7 +3016,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "944b3b8512b4",
@@ -2885,7 +3036,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "c76725bd4fca",
@@ -2904,7 +3056,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "2caaec17bf39",
@@ -2923,7 +3076,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "59bdb7840fc6",
@@ -2942,7 +3096,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "cfa3b35452b7",
@@ -2961,7 +3116,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "59647a33d1b3",
@@ -2980,7 +3136,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d3c329d72ea3",
@@ -2999,7 +3156,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "da9fa945d166",
@@ -3018,7 +3176,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "68f6ce35d0e2",
@@ -3037,7 +3196,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "49101d0b84d3",
@@ -3056,7 +3216,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "b1523ddc6523",
@@ -3075,7 +3236,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "bfa1c45c3158",
@@ -3094,7 +3256,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "0a341be60792",
@@ -3113,7 +3276,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "1f9a39c41231",
@@ -3132,7 +3296,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d29d7c0ad8c7",
@@ -3151,7 +3316,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "b9cb02c078ee",
@@ -3170,7 +3336,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "7a49046df05f",
@@ -3189,7 +3356,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "7ed26303a979",
@@ -3208,7 +3376,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "37ba9d003329",
@@ -3227,7 +3396,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "c09f95f31fc3",
@@ -3246,7 +3416,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "ef526bc1676a",
@@ -3265,7 +3436,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "d1b440f6fc4a",
@@ -3284,7 +3456,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "id": "f5d0299df925",
@@ -3303,7 +3476,8 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "Legal Tech company",
-  "source": "company hiring board"
+  "source": "company hiring board",
+  "category": "Legal Tech"
  },
  {
   "title": "Legal Officer, P3 (Investigation and Analysis Section)",
@@ -3322,7 +3496,8 @@
   "source": "UN Careers (careers.un.org API)",
   "salary_original": "$9k-10k/month",
   "id": "58e2620beb4c",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal and Policy Officer (temporary), P3",
@@ -3341,7 +3516,8 @@
   "source": "UN Careers (careers.un.org API)",
   "salary_original": "$8k-8.5k/month",
   "id": "f0646f85b016",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Senior Legal Associate, GS-7 (temporary)",
@@ -3360,7 +3536,8 @@
   "source": "UNHCR careers (Workday)",
   "salary_original": null,
   "id": "fa5a94ecf38a",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal Officer (General Legal), P-3",
@@ -3379,7 +3556,8 @@
   "source": "Impactpool (IAEA Taleo page not readable by scraper)",
   "salary_original": "$7.5k-8.5k/month",
   "id": "6d66b6b71ea1",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal Counsel, GL D (defined duration until June 2029)",
@@ -3398,7 +3576,8 @@
   "source": "Global Fund careers (Workday), also on UNjobs and Impactpool",
   "salary_original": null,
   "id": "f34f689fb685",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "title": "Legal Counsel (Roster)",
@@ -3417,7 +3596,8 @@
   "source": "Permanent Court of Arbitration employment page (pca-cpa.org)",
   "salary_original": null,
   "id": "4da9fe73f9ba",
-  "posted": null
+  "posted": null,
+  "category": "Institutions"
  },
  {
   "id": "b42fc0b14a57",
@@ -3436,7 +3616,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "20785aa507d4",
@@ -3455,7 +3636,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "915a0029c32b",
@@ -3474,7 +3656,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ab7d713994ae",
@@ -3493,7 +3676,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "bdca65354135",
@@ -3512,7 +3696,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6d33d60df593",
@@ -3531,7 +3716,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3aa2fa41b698",
@@ -3550,7 +3736,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "36c2f04f0c7d",
@@ -3569,7 +3756,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "a3867be0b91f",
@@ -3588,7 +3776,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f93c31692c86",
@@ -3607,7 +3796,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "29981007200e",
@@ -3626,7 +3816,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "0b99034b7e41",
@@ -3645,7 +3836,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "843c3634a705",
@@ -3664,7 +3856,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "65916a847eaf",
@@ -3683,7 +3876,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "a7425983e758",
@@ -3702,7 +3896,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "71264ff298b3",
@@ -3721,7 +3916,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "d2fba5eb113d",
@@ -3740,7 +3936,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "7904af276900",
@@ -3759,7 +3956,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "2b5b934ade3c",
@@ -3778,7 +3976,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "edc89c8ee70d",
@@ -3797,7 +3996,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "895937ebd14e",
@@ -3816,7 +4016,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f569c1be4b38",
@@ -3835,7 +4036,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "31ecb9579a39",
@@ -3854,7 +4056,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b131b3623fda",
@@ -3873,7 +4076,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "900ea514f4b1",
@@ -3892,7 +4096,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "de58f17bd13f",
@@ -3911,7 +4116,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "5565f75be242",
@@ -3930,7 +4136,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "a0a105f614d4",
@@ -3949,7 +4156,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "201e2e0f1798",
@@ -3968,7 +4176,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f476bb5a877c",
@@ -3987,7 +4196,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "348a3f7588ff",
@@ -4006,7 +4216,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2cb7d1ce815d",
@@ -4025,7 +4236,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "d224274e0bc0",
@@ -4044,7 +4256,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "639edd71f602",
@@ -4063,7 +4276,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "2e44ca5a6652",
@@ -4082,7 +4296,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "102b317e374f",
@@ -4101,7 +4316,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "4e462f9bd1b1",
@@ -4120,7 +4336,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "8987c119e29f",
@@ -4139,7 +4356,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6e8d6aa4baf6",
@@ -4158,7 +4376,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2a4cbfe87f6e",
@@ -4177,7 +4396,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "2ca5b34e5a81",
@@ -4196,7 +4416,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "a8c1ea6a67f9",
@@ -4215,7 +4436,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e4702810c859",
@@ -4234,7 +4456,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e1986535b711",
@@ -4253,7 +4476,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "f65b8b8f27ad",
@@ -4272,7 +4496,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "ddd67906ac23",
@@ -4291,7 +4516,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ddc3b2ea1d6d",
@@ -4310,7 +4536,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e2c51aa50ffc",
@@ -4329,7 +4556,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f82367b65e18",
@@ -4348,7 +4576,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "16d8a3f1694a",
@@ -4367,7 +4596,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "dc77f992d9a3",
@@ -4386,7 +4616,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "4e8e546cb24b",
@@ -4405,7 +4636,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "d9e22cba964c",
@@ -4424,7 +4656,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2efaeb147f12",
@@ -4443,7 +4676,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "8aed741db1f5",
@@ -4462,7 +4696,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "4745a3c98994",
@@ -4481,7 +4716,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6c1e109d0640",
@@ -4500,7 +4736,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "2f14c1d7d09e",
@@ -4519,7 +4756,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3a0fd309da14",
@@ -4538,7 +4776,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "1075eca09eb5",
@@ -4557,7 +4796,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "72e57f47acc4",
@@ -4576,7 +4816,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "c03833f39ccd",
@@ -4595,7 +4836,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "5aabe9b08b8c",
@@ -4614,7 +4856,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "a4ccafad3d35",
@@ -4633,7 +4876,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "8a489ac290a5",
@@ -4652,7 +4896,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "e0c300e000c7",
@@ -4671,7 +4916,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "7076b9470961",
@@ -4690,7 +4936,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "0d74548c8a33",
@@ -4709,7 +4956,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "efb4ceec057d",
@@ -4728,7 +4976,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "c97d1d26dec9",
@@ -4747,7 +4996,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "25b0632720d9",
@@ -4766,7 +5016,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "1c8c44e68da8",
@@ -4785,7 +5036,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "1152bcfd2d05",
@@ -4804,7 +5056,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e2919b475315",
@@ -4823,7 +5076,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "9eb5107e623a",
@@ -4842,7 +5096,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "ea863ac5173b",
@@ -4861,7 +5116,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "062695e9ad78",
@@ -4880,7 +5136,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "ba1ffdb19cf3",
@@ -4899,7 +5156,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "cdd324729644",
@@ -4918,7 +5176,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "f00f07ae0653",
@@ -4937,7 +5196,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "de757cb57a8b",
@@ -4956,7 +5216,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "4e1f297ad521",
@@ -4975,7 +5236,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b28f34932050",
@@ -4994,7 +5256,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b44bb8c51141",
@@ -5013,7 +5276,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "382f51b8c171",
@@ -5032,7 +5296,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "82e0a9f61c77",
@@ -5051,7 +5316,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "9ec3d3959f55",
@@ -5070,7 +5336,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "868056cfc9be",
@@ -5089,7 +5356,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "f75ea5627829",
@@ -5108,7 +5376,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "cab88a62494c",
@@ -5127,7 +5396,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ec1d100df280",
@@ -5146,7 +5416,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f62546f8f347",
@@ -5165,7 +5436,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2802b60b8807",
@@ -5184,7 +5456,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "7c57fa0616be",
@@ -5203,7 +5476,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Institutions"
  },
  {
   "id": "c3dfcd7751ff",
@@ -5222,7 +5496,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "fb85153aa7b7",
@@ -5241,7 +5516,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "93bbc4c94d4c",
@@ -5260,7 +5536,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "61dce2ca1735",
@@ -5279,7 +5556,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "4d9b787b7345",
@@ -5298,7 +5576,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "5c81fbc49e33",
@@ -5317,7 +5596,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "5d3436ccbf29",
@@ -5336,7 +5616,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "1da5fcb9514b",
@@ -5355,7 +5636,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "9d3a868aa3c1",
@@ -5374,7 +5656,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "7aba59c52ca7",
@@ -5393,7 +5676,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "eb2a62b1d43a",
@@ -5412,7 +5696,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6d707ea0cda6",
@@ -5431,7 +5716,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "9836a188e398",
@@ -5450,7 +5736,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "4a9d82332762",
@@ -5469,7 +5756,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "981089dc4e79",
@@ -5488,7 +5776,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "069726dd2bd6",
@@ -5507,7 +5796,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "ff813219a5b1",
@@ -5526,7 +5816,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "6770f90e7815",
@@ -5545,7 +5836,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "fb55963ebca4",
@@ -5564,7 +5856,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "81beaadb8dc6",
@@ -5583,7 +5876,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "e0ecdf6031a0",
@@ -5602,7 +5896,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "1b7298adf5ed",
@@ -5621,7 +5916,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "c4ff68b85808",
@@ -5640,7 +5936,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "34812aa1020c",
@@ -5659,7 +5956,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e864bf01f0ad",
@@ -5678,7 +5976,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "b22dd867529e",
@@ -5697,7 +5996,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "8a9d441dffa4",
@@ -5716,7 +6016,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "787c4ef7f6fb",
@@ -5735,7 +6036,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "0cde8fbbaf1b",
@@ -5754,7 +6056,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "35c1f6e414a1",
@@ -5773,7 +6076,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "1add5c1d00e2",
@@ -5792,7 +6096,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "d91728a6fafa",
@@ -5811,7 +6116,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "4ccb0dd9aaf0",
@@ -5830,7 +6136,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "fbf472d23593",
@@ -5849,7 +6156,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "311c207d2a00",
@@ -5868,7 +6176,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "b913fcfe8202",
@@ -5887,7 +6196,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f1570cb01f83",
@@ -5906,7 +6216,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "be14543f01d6",
@@ -5925,7 +6236,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "533d438bae6b",
@@ -5944,7 +6256,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "692b34a83145",
@@ -5963,7 +6276,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "99a1f0b02a32",
@@ -5982,7 +6296,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e970e1152434",
@@ -6001,7 +6316,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "184c21f75e23",
@@ -6020,7 +6336,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "38866bd267f5",
@@ -6039,7 +6356,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ebae0d2cb04d",
@@ -6058,7 +6376,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "4f04f81dc2da",
@@ -6077,7 +6396,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "0a545fd26bf0",
@@ -6096,7 +6416,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "578284cc247b",
@@ -6115,7 +6436,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f80a4b375428",
@@ -6134,7 +6456,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e57293fb1d88",
@@ -6153,7 +6476,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "f567a5585c73",
@@ -6172,7 +6496,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "0dccb2095058",
@@ -6191,7 +6516,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "74040a832a54",
@@ -6210,7 +6536,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "dea28b1bb494",
@@ -6229,7 +6556,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "216fb8e0007a",
@@ -6248,7 +6576,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "573928d510b0",
@@ -6267,7 +6596,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ba41ca2e3ef1",
@@ -6286,7 +6616,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b819decf8696",
@@ -6305,7 +6636,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "754b4a0960bd",
@@ -6324,7 +6656,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "c8a76458737b",
@@ -6343,7 +6676,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "25e2938a57d0",
@@ -6362,7 +6696,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3681a1881d06",
@@ -6381,7 +6716,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "77cc0e6e833a",
@@ -6400,7 +6736,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "d2d86fe0cef4",
@@ -6419,7 +6756,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "a438366703b0",
@@ -6438,7 +6776,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "d384743a5413",
@@ -6457,7 +6796,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e548cceb85d8",
@@ -6476,7 +6816,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "3f83ca929407",
@@ -6495,7 +6836,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b7800581d142",
@@ -6514,7 +6856,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "68905de8fe7f",
@@ -6533,7 +6876,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2ba405a2d623",
@@ -6552,7 +6896,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "b06731b3750b",
@@ -6571,7 +6916,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "255472a937ea",
@@ -6590,7 +6936,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "87041f992dfd",
@@ -6609,7 +6956,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "59d6222877d8",
@@ -6628,7 +6976,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "affb0933aa8d",
@@ -6647,7 +6996,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "36ac8ac8a99f",
@@ -6666,7 +7016,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "7e12cfea5e7b",
@@ -6685,7 +7036,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "04f90d1ee669",
@@ -6704,7 +7056,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "caa7acccf61a",
@@ -6723,7 +7076,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "f4e1b6389d7e",
@@ -6742,7 +7096,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "092f5f6b3340",
@@ -6761,7 +7116,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "7b316069f671",
@@ -6780,7 +7136,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "c55d83f6be46",
@@ -6799,7 +7156,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "1a4adddb1b5b",
@@ -6818,7 +7176,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "8a290b8930d3",
@@ -6837,7 +7196,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "2e63d02462ac",
@@ -6856,7 +7216,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "2c268ff62fa2",
@@ -6875,7 +7236,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "5731cbcf6de9",
@@ -6894,7 +7256,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "220942290866",
@@ -6913,7 +7276,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "3257b6cd4afd",
@@ -6932,7 +7296,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "84061ce78ed4",
@@ -6951,7 +7316,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "a75750d69a4a",
@@ -6970,7 +7336,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "b7afcaa6adbb",
@@ -6989,7 +7356,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "7804ee2cafcf",
@@ -7008,7 +7376,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "ba3ff4786adb",
@@ -7027,7 +7396,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "370766dd2add",
@@ -7046,7 +7416,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "aa701b872c29",
@@ -7065,7 +7436,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "8d8bfbff6495",
@@ -7084,7 +7456,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "cc21530464ca",
@@ -7103,7 +7476,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "5ada0677ec6e",
@@ -7122,7 +7496,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "e6dc2de5c0cb",
@@ -7141,7 +7516,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "9c4f7cad39b6",
@@ -7160,7 +7536,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "a285733a744e",
@@ -7179,7 +7556,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "f9f9bb36d12b",
@@ -7198,7 +7576,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "1c1aaffdfbdb",
@@ -7217,7 +7596,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Public sector"
  },
  {
   "id": "48345cfb8588",
@@ -7236,7 +7616,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "eae304f1ba28",
@@ -7255,7 +7636,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "b9dd0a0b4e51",
@@ -7274,7 +7656,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "758b47eeadac",
@@ -7293,7 +7676,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "1d67adbcf3be",
@@ -7312,7 +7696,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "cf0549f04efe",
@@ -7331,7 +7716,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "92d861202a36",
@@ -7350,7 +7736,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "13b09da944c7",
@@ -7369,7 +7756,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "78889c424d5f",
@@ -7388,7 +7776,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Legal Tech"
  },
  {
   "id": "8208825e8d1f",
@@ -7407,7 +7796,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "d9a6ae2570b7",
@@ -7426,7 +7816,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Law firms"
  },
  {
   "id": "d034599e43ca",
@@ -7445,7 +7836,8 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  },
  {
   "id": "14e14e1e3362",
@@ -7464,6 +7856,7 @@
   "requirements": null,
   "fit": 2,
   "fit_reason": null,
-  "source": "LinkedIn"
+  "source": "LinkedIn",
+  "category": "Companies"
  }
 ]

@@ -80,6 +80,11 @@ def test_org_category(organization: str, source: str, expected: str) -> None:
     assert org_category(organization, source) == expected
 
 
+def test_org_category_uses_the_title_for_unknown_organizations() -> None:
+    assert org_category("Silvernova GmbH", "LinkedIn", "Legal Engineer (Jurist:in) – Legal AI Scaleup") == "Legal Tech"
+    assert org_category("Amazon", "LinkedIn", "Associate Corporate Counsel") == "Companies"
+
+
 @pytest.mark.parametrize(
     ("text", "expected"),
     [("€4.4k-5k/month pre-tax", "~€4.7k/month pre-tax"), ("$9k-10k/month", "~$9.5k/month"), ("€6k/month, tax-exempt", "€6k/month, tax-exempt"), (None, None)],

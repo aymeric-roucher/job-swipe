@@ -123,15 +123,20 @@ ORG_CATEGORIES: dict[str, tuple[str, ...]] = {
 }
 
 
-def org_category(organization: str, source: str) -> str:
-    """Type of organization: Institutions, Legal Tech, Public sector, Law firms or Companies."""
+def org_category(organization: str, source: str, title: str = "") -> str:
+    """Type of organization: Institutions, Legal Tech, Public sector, Law firms or Companies.
+
+    An organization that is not in the lists counts as Legal Tech when the job title itself is a Legal Tech role.
+    """
     name = organization.lower()
     for category, prefixes in ORG_CATEGORIES.items():
         if name.startswith(prefixes):
             return category
     if source == "company hiring board":
         return "Legal Tech"
-    return "Companies" if source == "LinkedIn" else "Institutions"
+    if source != "LinkedIn":
+        return "Institutions"
+    return "Legal Tech" if re.search(r"legal engineer|legal ?tech|legal (ai|ia)\b", title, re.I) else "Companies"
 
 
 COUNTRIES: set[str] = {
@@ -235,7 +240,7 @@ def load_linkedin(minimum_score: int = 2) -> list[Job]:
         # The same role is often posted several times: keep one per title and company.
         jobs[f"{posting.job_title.lower()}|{posting.company_name}"] = Job(
             id=job_id(url), title=posting.job_title, organization=posting.company_name,
-            category=org_category(posting.company_name, "LinkedIn"),
+            category=org_category(posting.company_name, "LinkedIn", posting.job_title),
             city=locate(posting.job_location)[0], country=locate(posting.job_location)[1],
             contract=" · ".join(level for level in levels if level and level != "Not Applicable"),
             salary=in_euros, salary_original=original, posted=posting.job_posted_date[:10] if posting.job_posted_date else None,

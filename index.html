@@ -185,6 +185,11 @@ const remaining = () => { const d = decided(); return jobs.filter((j) => !d.has(
 const liked = () => history.filter((h) => h.choice === "like").map((h) => jobs.find((j) => j.id === h.id)).filter(Boolean);
 const choiceOf = (id) => history.find((h) => h.id === id)?.choice;
 const filters = { status: "all", salary: false, label: false, search: "", sort: "fit" };
+// Locations ticked by default: the candidate's stated preferences, plus the San Francisco Bay Area and London.
+const PREFERRED_COUNTRIES = ["Luxembourg", "Germany"];
+const PREFERRED_CITIES = ["Lyon", "Paris", "Strasbourg", "Geneva", "Lausanne", "Brussels", "The Hague", "Vienna", "London",
+  "San Francisco", "Palo Alto", "San Mateo", "Mountain View", "Oakland", "San Jose"];
+const isPreferredPlace = (job) => PREFERRED_COUNTRIES.includes(job.country) || PREFERRED_CITIES.includes(job.city);
 const placeOf = (job) => `${job.country} › ${job.city || "(city not stated)"}`;
 // Monthly figure of a salary text such as "~€3.8k/month", in thousands of euros, to sort on.
 const salaryOf = (job) => job.salary ? Number(job.salary.match(/([\d.]+)k/)[1]) : -1;
@@ -530,7 +535,9 @@ document.addEventListener("keydown", (event) => {
 render();
 fetch("jobs.json", { cache: "no-store" })
   .then((response) => { if (!response.ok) throw new Error(`jobs.json: HTTP ${response.status}`); return response.json(); })
-  .then((data) => { jobs = data; render(); orgPicker.render(); placePicker.render(); contractPicker.render(); });
+  .then((data) => { jobs = data;
+    for (const job of jobs) if (isPreferredPlace(job)) placePicker.selected.add(placeOf(job));
+    render(); orgPicker.render(); placePicker.render(); contractPicker.render(); });
 </script>
 </body>
 </html>

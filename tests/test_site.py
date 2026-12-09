@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).parent.parent
 JOBS: list[dict] = [
-    {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": ["Lyon", "Paris", "Geneva"][i], "country": ["France", "France", "Switzerland"][i],
+    {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": ["Lyon", "Paris", "Antwerp"][i], "country": ["France", "France", "Belgium"][i],
      "category": ["Institutions", "Legal Tech", "Companies"][i],
      "fit_reason": ["Slovak required: you are native", None, None][i],
      "contract_type": ["Permanent", "Fixed-term", "Permanent"][i],
@@ -50,6 +50,11 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         # All jobs tab: every job listed, with filters by status and by text, and a choice editable from the list.
         page.click("#tab-all")
         assert page.locator("#swipe-view").is_hidden()
+        # By default only the preferred locations are ticked: Antwerp is not one of them.
+        assert page.locator("#list .row").count() == 2
+        page.click("#places .multi-button")
+        page.click("#places .multi-clear")
+        page.click("#places .multi-button")
         assert page.locator("#list .row").count() == 3
         # The resume-match label shows on the rows that have one, and can be filtered on.
         assert page.locator("#list .row .why").count() == 1

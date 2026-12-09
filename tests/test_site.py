@@ -11,8 +11,9 @@ ROOT = Path(__file__).parent.parent
 JOBS: list[dict] = [
     {"id": f"job{i}", "title": f"Legal Officer {i}", "organization": f"Org{i}", "city": ["Lyon", "Paris", "Geneva"][i], "country": ["France", "France", "Switzerland"][i],
      "category": ["Institutions", "Legal Tech", "Companies"][i],
+     "fit_reason": ["Slovak required: you are native", None, None][i],
      "contract": "P-2", "salary": f"€{i + 3}k/month", "salary_is_estimate": True, "deadline": "2027-01-15", "posted": None,
-     "url": "https://example.org/", "summary": "Summary", "requirements": "Law degree", "fit_reason": "Good", "source": "test"}
+     "url": "https://example.org/", "summary": "Summary", "requirements": "Law degree", "source": "test"}
     for i in range(3)
 ]
 
@@ -49,6 +50,12 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         page.click("#tab-all")
         assert page.locator("#swipe-view").is_hidden()
         assert page.locator("#list .row").count() == 3
+        # The resume-match label shows on the rows that have one, and can be filtered on.
+        assert page.locator("#list .row .why").count() == 1
+        page.check("#filter-label")
+        assert page.locator("#list .row").count() == 1
+        assert page.inner_text("#list .row .why") == "Slovak required: you are native"
+        page.uncheck("#filter-label")
         # Sorting, and picking organizations by category or one by one.
         page.select_option("#sort", "salary")
         assert page.locator("#list .row .title").first.inner_text() == "Legal Officer 2"

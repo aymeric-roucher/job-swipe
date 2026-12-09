@@ -78,6 +78,7 @@
   #zoom-actions button.on.like { background: var(--like); color: #fff; }
   #zoom-actions button.on.pass { background: var(--pass); color: #fff; }
   #list .row small { display: block; color: var(--muted); }
+  #list .row .why { margin: 6px 0 0; }
   #list .row button { border: 1px solid var(--line); background: none; color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 5px 11px; }
   #list .row button.like.on { background: var(--like); border-color: var(--like); color: #fff; }
   #list .row button.pass.on { background: var(--pass); border-color: var(--pass); color: #fff; }
@@ -146,6 +147,7 @@
         <option value="posted">Sort: most recent</option>
         <option value="organization">Sort: organization (A to Z)</option>
       </select>
+      <label class="check"><input type="checkbox" id="filter-label"> Has compatible points</label>
       <label class="check"><input type="checkbox" id="filter-salary"> Salary stated</label>
       <span id="total"></span>
     </div>
@@ -176,7 +178,7 @@ const decided = () => new Set(history.map((h) => h.id));
 const remaining = () => { const d = decided(); return jobs.filter((j) => !d.has(j.id)); };
 const liked = () => history.filter((h) => h.choice === "like").map((h) => jobs.find((j) => j.id === h.id)).filter(Boolean);
 const choiceOf = (id) => history.find((h) => h.id === id)?.choice;
-const filters = { status: "all", salary: false, search: "", sort: "fit" };
+const filters = { status: "all", salary: false, label: false, search: "", sort: "fit" };
 const placeOf = (job) => `${job.country} › ${job.city || "(city not stated)"}`;
 // Monthly figure of a salary text such as "~€3.8k/month", in thousands of euros, to sort on.
 const salaryOf = (job) => job.salary ? Number(job.salary.match(/([\d.]+)k/)[1]) : -1;
@@ -355,6 +357,7 @@ function renderAll() {
       && (orgPicker.selected.size === 0 || orgPicker.selected.has(job.organization))
       && (placePicker.selected.size === 0 || placePicker.selected.has(placeOf(job)))
       && (!filters.salary || job.salary)
+      && (!filters.label || job.fit_reason)
       && words.every((word) => text.includes(word));
   });
   if (SORTERS[filters.sort]) shown.sort(SORTERS[filters.sort]);
@@ -365,6 +368,7 @@ function renderAll() {
     row.onclick = () => openZoom(shown, index);
     const details = [job.organization, job.city, job.salary, job.deadline ? "deadline " + formatDate(job.deadline) : null].filter(Boolean).join(" · ");
     body.append(element("div", "title", job.title), element("small", "", details));
+    if (job.fit_reason) body.append(element("div", "fit why", job.fit_reason));
     const choice = choiceOf(job.id);
     const yes = element("button", "like" + (choice === "like" ? " on" : ""), "Yes");
     const no = element("button", "pass" + (choice === "pass" ? " on" : ""), "No");
@@ -495,6 +499,7 @@ bindPicker("filter-status", "status");
 for (const button of $("filter-category").children) button.onclick = () => pickCategory(button);
 $("sort").onchange = (event) => { filters.sort = event.target.value; renderAll(); };
 $("filter-salary").onchange = (event) => { filters.salary = event.target.checked; renderAll(); };
+$("filter-label").onchange = (event) => { filters.label = event.target.checked; renderAll(); };
 $("search").oninput = (event) => { filters.search = event.target.value; renderAll(); };
 $("zoom-like").onclick = () => decideZoom("like");
 $("zoom-pass").onclick = () => decideZoom("pass");

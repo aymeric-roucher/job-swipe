@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from models import BOARD_POSTINGS, AshbyPosting, BoardRow, GreenhousePosting, InstitutionalVacancy, Job, LeverPosting, LinkedInPosting
+from models import BOARD_POSTINGS, AshbyPosting, BoardRow, CardText, GreenhousePosting, InstitutionalVacancy, Job, LeverPosting, LinkedInPosting
 
 ROOT = Path(__file__).parent.parent
 LEGAL_TITLE = re.compile(r"\b(legal|lawyer|jurist\w*|juriste|counsel|law|droit|rechts\w*|compliance|data protection|human rights)\b", re.I)
@@ -281,7 +281,23 @@ def load_institutional() -> list[Job]:
 
 def main() -> None:
     jobs = load_institutional() + load_linkedin() + load_legaltech()
-    unique = sorted({job.id: job for job in jobs}.values(), key=lambda job: -job.fit)
+    # The highlight of each card: a few words on where the candidate's background matches the posting, written by
+    # reading each posting against the resume (tmp/labels_*.json, job id -> label or null). No label, no highlight.
+    labels: dict[str, str | None] = {}
+    for path in sorted((ROOT / "tmp").glob("labels_*.json")):
+        labels |= json.loads(path.read_text())
+    # One card per posting, and per title at an organization and city (the same job found through two sources).
+    by_id = {job.id: job for job in jobs}.values()
+    by_title = {(job.title.lower().strip(), job.organization, job.city): job for job in reversed(list(by_id))}.values()
+    unique = sorted(by_title, key=lambda job: -job.fit)
+    # Card texts rewritten from the full posting, replacing the raw excerpt, where available.
+    texts: dict[str, CardText] = {}
+    for path in sorted((ROOT / "tmp").glob("summaries_*.json")):
+        texts |= {job_id_: CardText.model_validate(text) for job_id_, text in json.loads(path.read_text()).items()}
+    for job in unique:
+        job.fit_reason = labels.get(job.id)
+        if job.id in texts:
+            job.summary, job.requirements = texts[job.id].summary, texts[job.id].requirements
     (ROOT / "jobs.json").write_text(json.dumps([job.model_dump() for job in unique], ensure_ascii=False, indent=1))
     print(f"{len(unique)} jobs written")
 

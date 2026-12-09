@@ -130,3 +130,10 @@ class BoardRow(BaseModel):
     company: str
     board: Board
     posting: dict
+
+
+class CardText(BaseModel):
+    """Rewritten texts of a card, replacing the raw excerpt of a posting (tmp/summaries_*.json, by job id)."""
+
+    summary: str
+    requirements: str | None

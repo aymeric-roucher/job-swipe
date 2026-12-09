@@ -29,7 +29,14 @@
   }
   nav button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
   main { flex: 1; min-height: 0; max-width: 560px; width: 100%; margin: 0 auto; padding: 0 16px; display: flex; flex-direction: column; }
-  #progress { font-size: 13px; color: var(--muted); text-align: center; padding-bottom: 8px; }
+  #progress { font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; padding-bottom: 8px; }
+  #gear { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 11px; font-size: 13px; cursor: pointer; }
+  body.filters-open #gear { background: var(--ink); color: #fff; border-color: var(--ink); }
+  main { position: relative; }
+  /* In the swipe view the shared filter bar is a panel opened by the gear button; in All jobs it is always shown. */
+  body:not(.wide) #filters { position: absolute; z-index: 6; top: 36px; left: 16px; right: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 28px rgba(0,0,0,.15); padding: 12px; }
+  body:not(.wide):not(.filters-open) #filters { display: none; }
+  body:not(.wide) #filter-status, body:not(.wide) #total { display: none; }
   #stack { position: relative; flex: 1; min-height: 0; }
   .card {
     position: absolute; inset: 0; background: var(--card); border-radius: 18px;
@@ -125,8 +132,30 @@
   </nav>
 </header>
 <main>
+  <div id="filters">
+    <input id="search" type="search" placeholder="Search title, organization, city">
+    <div class="picker" id="filter-status">
+      <button data-value="all" class="active">All</button><button data-value="like">Yes</button><button data-value="pass">No</button><button data-value="todo">Not swiped</button>
+    </div>
+    <div class="picker" id="filter-category">
+      <button data-value="all" class="active">All orgs</button><button data-value="Institutions">Institutions</button><button data-value="Legal Tech">Legal Tech</button><button data-value="Public sector">Public sector</button><button data-value="Law firms">Law firms</button><button data-value="Finance">Finance</button><button data-value="Companies">Other companies</button><button data-value="Recruiters">Recruiters</button>
+    </div>
+    <div class="multi" id="orgs"></div>
+    <div class="multi" id="places"></div>
+    <div class="multi" id="contracts"></div>
+    <select id="sort">
+      <option value="fit">Sort: best match</option>
+      <option value="salary">Sort: salary (high to low)</option>
+      <option value="deadline">Sort: deadline (soonest)</option>
+      <option value="posted">Sort: most recent</option>
+      <option value="organization">Sort: organization (A to Z)</option>
+    </select>
+    <label class="check"><input type="checkbox" id="filter-label"> Has compatible points</label>
+    <label class="check"><input type="checkbox" id="filter-salary"> Salary stated</label>
+    <span id="total"></span>
+  </div>
   <section id="swipe-view" style="display:flex;flex-direction:column;flex:1;min-height:0">
-    <div id="progress"></div>
+    <div id="progress"><span id="progress-text"></span><button id="gear" title="Filters">⚙ Filters</button></div>
     <div id="stack"></div>
     <div id="actions">
       <button class="pass" id="btn-pass" title="Pass (left arrow)">✕</button>
@@ -135,28 +164,6 @@
     </div>
   </section>
   <section id="all-view" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
-    <div id="filters">
-      <input id="search" type="search" placeholder="Search title, organization, city">
-      <div class="picker" id="filter-status">
-        <button data-value="all" class="active">All</button><button data-value="like">Yes</button><button data-value="pass">No</button><button data-value="todo">Not swiped</button>
-      </div>
-      <div class="picker" id="filter-category">
-        <button data-value="all" class="active">All orgs</button><button data-value="Institutions">Institutions</button><button data-value="Legal Tech">Legal Tech</button><button data-value="Public sector">Public sector</button><button data-value="Law firms">Law firms</button><button data-value="Finance">Finance</button><button data-value="Companies">Other companies</button><button data-value="Recruiters">Recruiters</button>
-      </div>
-      <div class="multi" id="orgs"></div>
-      <div class="multi" id="places"></div>
-      <div class="multi" id="contracts"></div>
-      <select id="sort">
-        <option value="fit">Sort: best match</option>
-        <option value="salary">Sort: salary (high to low)</option>
-        <option value="deadline">Sort: deadline (soonest)</option>
-        <option value="posted">Sort: most recent</option>
-        <option value="organization">Sort: organization (A to Z)</option>
-      </select>
-      <label class="check"><input type="checkbox" id="filter-label"> Has compatible points</label>
-      <label class="check"><input type="checkbox" id="filter-salary"> Salary stated</label>
-      <span id="total"></span>
-    </div>
     <button id="share" hidden>Send my picks</button>
     <div id="list"></div>
   </section>
@@ -181,7 +188,11 @@ let history = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
 const $ = (id) => document.getElementById(id);
 const save = () => localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
 const decided = () => new Set(history.map((h) => h.id));
-const remaining = () => { const d = decided(); return jobs.filter((j) => !d.has(j.id)); };
+// The swipe pile: the jobs matching the filters that are not swiped yet, in the chosen sort order.
+const remaining = () => {
+  const d = decided(), queue = jobs.filter((job) => matches(job) && !d.has(job.id));
+  return SORTERS[filters.sort] ? queue.sort(SORTERS[filters.sort]) : queue;
+};
 const liked = () => history.filter((h) => h.choice === "like").map((h) => jobs.find((j) => j.id === h.id)).filter(Boolean);
 const choiceOf = (id) => history.find((h) => h.id === id)?.choice;
 const filters = { status: "all", salary: false, label: false, search: "", sort: "fit" };
@@ -237,13 +248,15 @@ function render() {
   const queue = remaining();
   const stack = $("stack");
   stack.replaceChildren();
-  $("progress").textContent = jobs.length ? `${jobs.length - queue.length} of ${jobs.length} reviewed` : "";
+  const pool = jobs.filter(matches).length; // jobs matching the filters, swiped or not
+  $("progress-text").textContent = jobs.length ? `${pool - queue.length} of ${pool} reviewed` : "";
   $("swipe-count").textContent = queue.length;
   $("all-count").textContent = jobs.length;
   $("btn-undo").disabled = history.length === 0;
   $("btn-like").disabled = $("btn-pass").disabled = queue.length === 0;
   if (queue.length === 0) {
-    stack.append(element("div", "", jobs.length ? "All done! Open All jobs, filter on Yes, and send your picks." : "Loading…"));
+    const message = !jobs.length ? "Loading…" : pool ? "All done! Open All jobs, filter on Yes, and send your picks." : "No job matches the filters.";
+    stack.append(element("div", "", message));
     stack.firstChild.id = "empty";
     return;
   }
@@ -357,21 +370,25 @@ function setChoice(job, choice) {
   save(); render(); renderAll();
 }
 
+// Whether a job passes the filters shared by both views (everything but the Yes / No status).
+function matches(job) {
+  const words = filters.search.toLowerCase().split(/\s+/).filter(Boolean);
+  const text = [job.title, job.organization, job.city, job.country].filter(Boolean).join(" ").toLowerCase();
+  return (orgPicker.selected.size === 0 || orgPicker.selected.has(job.organization))
+    && (placePicker.selected.size === 0 || placePicker.selected.has(placeOf(job)))
+    && (contractPicker.selected.size === 0 || contractPicker.selected.has(job.contract_type))
+    && (!filters.salary || job.salary)
+    && (!filters.label || job.fit_reason)
+    && words.every((word) => text.includes(word));
+}
+
+// After a filter change: both the swipe pile and the list follow.
+function refresh() { render(); renderAll(); }
+
 function renderAll() {
   const list = $("list");
   list.replaceChildren();
-  const words = filters.search.toLowerCase().split(/\s+/).filter(Boolean);
-  const shown = jobs.filter((job) => {
-    const choice = choiceOf(job.id) || "todo";
-    const text = [job.title, job.organization, job.city, job.country].filter(Boolean).join(" ").toLowerCase();
-    return (filters.status === "all" || filters.status === choice)
-      && (orgPicker.selected.size === 0 || orgPicker.selected.has(job.organization))
-      && (placePicker.selected.size === 0 || placePicker.selected.has(placeOf(job)))
-      && (contractPicker.selected.size === 0 || contractPicker.selected.has(job.contract_type))
-      && (!filters.salary || job.salary)
-      && (!filters.label || job.fit_reason)
-      && words.every((word) => text.includes(word));
-  });
+  const shown = jobs.filter((job) => matches(job) && (filters.status === "all" || filters.status === (choiceOf(job.id) || "todo")));
   if (SORTERS[filters.sort]) shown.sort(SORTERS[filters.sort]);
   $("total").textContent = `${shown.length} of ${jobs.length}`;
   $("share").hidden = filters.status !== "like" || shown.length === 0;
@@ -462,16 +479,16 @@ function syncCategoryButtons() {
   }
 }
 
-const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => job.category, (key) => key, () => { syncCategoryButtons(); renderAll(); });
-const contractPicker = createPicker("contracts", "contract types", (job) => job.contract_type, () => "All contract types", (key) => key, () => renderAll());
-const placePicker = createPicker("places", "locations", placeOf, (job) => job.country, (key) => key.split(" › ")[1], () => renderAll());
+const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => job.category, (key) => key, () => { syncCategoryButtons(); refresh(); });
+const contractPicker = createPicker("contracts", "contract types", (job) => job.contract_type, () => "All contract types", (key) => key, refresh);
+const placePicker = createPicker("places", "locations", placeOf, (job) => job.country, (key) => key.split(" › ")[1], refresh);
 
 function pickCategory(button) {
   const category = button.dataset.value;
   orgPicker.selected.clear();
   if (category !== "all") for (const job of jobs) if (job.category === category) orgPicker.selected.add(job.organization);
   syncCategoryButtons();
-  orgPicker.render(); renderAll();
+  orgPicker.render(); refresh();
 }
 
 function bindPicker(id, key) {
@@ -500,6 +517,7 @@ function showTab(name) {
   $("tab-swipe").classList.toggle("active", name === "swipe");
   $("tab-all").classList.toggle("active", name === "all");
   document.body.classList.toggle("wide", name === "all");
+  document.body.classList.remove("filters-open");
   if (name === "all") { orgPicker.render(); placePicker.render(); contractPicker.render(); renderAll(); }
 }
 
@@ -511,10 +529,11 @@ $("tab-swipe").onclick = () => showTab("swipe");
 $("tab-all").onclick = () => showTab("all");
 bindPicker("filter-status", "status");
 for (const button of $("filter-category").children) button.onclick = () => pickCategory(button);
-$("sort").onchange = (event) => { filters.sort = event.target.value; renderAll(); };
-$("filter-salary").onchange = (event) => { filters.salary = event.target.checked; renderAll(); };
-$("filter-label").onchange = (event) => { filters.label = event.target.checked; renderAll(); };
-$("search").oninput = (event) => { filters.search = event.target.value; renderAll(); };
+$("sort").onchange = (event) => { filters.sort = event.target.value; refresh(); };
+$("filter-salary").onchange = (event) => { filters.salary = event.target.checked; refresh(); };
+$("filter-label").onchange = (event) => { filters.label = event.target.checked; refresh(); };
+$("search").oninput = (event) => { filters.search = event.target.value; refresh(); };
+$("gear").onclick = () => document.body.classList.toggle("filters-open");
 $("zoom-like").onclick = () => decideZoom("like");
 $("zoom-pass").onclick = () => decideZoom("pass");
 $("zoom-close").onclick = closeZoom;

@@ -47,15 +47,23 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         page.mouse.move(380, 305, steps=5)
         page.mouse.up()
         assert history()[-1] == {"id": "job1", "choice": "like"}
-        assert page.inner_text("#progress") == "2 of 3 reviewed"
+        # The swipe pile follows the filters: Antwerp is not a preferred location, so only 2 jobs were in the pile.
+        assert page.inner_text("#progress-text") == "2 of 2 reviewed"
+        assert page.locator("#filters").is_hidden()
+        page.click("#gear")
+        assert page.locator("#filters").is_visible()
+        page.click("#places .multi-button")
+        page.click("#places .multi-clear")
+        assert page.inner_text("#progress-text") == "2 of 3 reviewed"
+        assert page.inner_text(".card h2") == "Legal Officer 2"
+        page.click("#places .multi-button")
+        page.click("#gear")
+        assert page.locator("#filters").is_hidden()
         # All jobs tab: every job listed, with filters by status and by text, and a choice editable from the list.
         page.click("#tab-all")
         assert page.locator("#swipe-view").is_hidden()
-        # By default only the preferred locations are ticked: Antwerp is not one of them.
-        assert page.locator("#list .row").count() == 2
-        page.click("#places .multi-button")
-        page.click("#places .multi-clear")
-        page.click("#places .multi-button")
+        # The filters are shared with the swipe view: locations were cleared there, so all jobs are listed.
+        assert page.locator("#filters").is_visible()
         assert page.locator("#list .row").count() == 3
         # The resume-match label shows on the rows that have one, and can be filtered on.
         assert page.locator("#list .row .why").count() == 1

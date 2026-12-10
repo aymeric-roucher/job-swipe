@@ -119,7 +119,10 @@
   body.wide header, body.wide main { max-width: 860px; }
   body.wide { height: auto; min-height: 100%; }
   body.wide #list { overflow: visible; }
-  #share { width: 100%; padding: 14px; border: none; border-radius: 12px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; margin-bottom: 14px; }
+  /* The download button sits in its own column, to the right of the filters. */
+  body.wide #filters { position: relative; padding-right: 64px; }
+  #share { position: absolute; top: 0; right: 0; width: 48px; height: 48px; display: grid; place-items: center; border: none; border-radius: 12px; background: var(--accent); color: #fff; cursor: pointer; }
+  #share[hidden], body:not(.wide) #share { display: none; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -151,6 +154,9 @@
     <label class="check"><input type="checkbox" id="filter-label"> Has compatible points</label>
     <label class="check"><input type="checkbox" id="filter-salary"> Salary stated</label>
     <span id="total"></span>
+    <button id="share" title="Download my votes" aria-label="Download my votes" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+    </button>
   </div>
   <section id="swipe-view" style="display:flex;flex-direction:column;flex:1;min-height:0">
     <div id="progress"><span id="progress-text"></span><button id="gear" title="Filters">⚙ Filters</button></div>
@@ -162,7 +168,6 @@
     </div>
   </section>
   <section id="all-view" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
-    <button id="share" hidden>Download my votes</button>
     <div id="list"></div>
   </section>
 </main>

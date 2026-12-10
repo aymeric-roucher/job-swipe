@@ -119,7 +119,8 @@
   body.wide header, body.wide main { max-width: 860px; }
   body.wide { height: auto; min-height: 100%; }
   body.wide #list { overflow: visible; }
-  #share { width: 100%; padding: 14px; border: none; border-radius: 12px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; margin-bottom: 14px; }
+  #share { width: 100%; padding: 14px; border: none; border-radius: 12px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; cursor: pointer; margin-bottom: 14px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+  #share[hidden] { display: none; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -162,7 +163,10 @@
     </div>
   </section>
   <section id="all-view" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
-    <button id="share" hidden>Download my votes</button>
+    <button id="share" hidden>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+      Download my votes
+    </button>
     <div id="list"></div>
   </section>
 </main>

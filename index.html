@@ -162,7 +162,7 @@
     </div>
   </section>
   <section id="all-view" hidden style="display:flex;flex-direction:column;flex:1;min-height:0">
-    <button id="share" hidden>Share my votes</button>
+    <button id="share" hidden>Download my votes</button>
     <div id="list"></div>
   </section>
 </main>
@@ -185,16 +185,6 @@ let history = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
 
 const $ = (id) => document.getElementById(id);
 const save = () => localStorage.setItem(STORAGE_KEY, JSON.stringify(history));
-// Votes travel in a link ("#votes=id:y,id:n"): opening it imports them over the local ones.
-const votesLink = () => `${location.origin}${location.pathname}#votes=${history.map((h) => `${h.id}:${h.choice === "like" ? "y" : "n"}`).join(",")}`;
-if (location.hash.startsWith("#votes=")) {
-  for (const vote of location.hash.slice(7).split(",")) {
-    const [id, letter] = vote.split(":");
-    history = history.filter((h) => h.id !== id).concat({ id, choice: letter === "y" ? "like" : "pass" });
-  }
-  save();
-  window.history.replaceState(null, "", location.pathname);
-}
 const decided = () => new Set(history.map((h) => h.id));
 // The swipe pile: the jobs matching the filters that are not swiped yet, in the chosen sort order.
 const remaining = () => {
@@ -496,14 +486,13 @@ function bindPicker(id, key) {
   }
 }
 
-async function share() {
-  const passedCount = history.filter((h) => h.choice === "pass").length;
-  const lines = liked().map((job) => `♥ ${job.title} (${job.organization}, ${job.city || job.country})\n${job.url}`);
-  const text = `My job picks: ${lines.length} liked, ${passedCount} passed, ${remaining().length} not reviewed yet.\n\nOpen the site with my votes: ${votesLink()}\n\n${lines.join("\n\n")}`;
-  if (navigator.share) return navigator.share({ title: "My job picks", text });
-  await navigator.clipboard.writeText(text);
-  $("share").textContent = "Copied! Paste it in a message";
-  setTimeout(() => { $("share").textContent = "Share my votes"; }, 2500);
+// Downloads the votes as a file: each decision with the job it is about.
+function share() {
+  const votes = history.map((h) => { const job = jobs.find((j) => j.id === h.id); return { ...h, title: job?.title, organization: job?.organization, url: job?.url }; });
+  const link = element("a");
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(votes, null, 1)], { type: "application/json" }));
+  link.download = "job-votes.json";
+  link.click();
 }
 
 function showTab(name) {

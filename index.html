@@ -137,9 +137,7 @@
     <div class="picker" id="filter-status">
       <button data-value="all" class="active">All</button><button data-value="like">Yes</button><button data-value="pass">No</button><button data-value="todo">Not swiped</button>
     </div>
-    <div class="picker" id="filter-category">
-      <button data-value="all" class="active">All orgs</button><button data-value="Institutions">International institutions</button><button data-value="Legal Tech">Legal Tech</button><button data-value="Public sector">National public sector</button><button data-value="Law firms">Law firms</button><button data-value="Finance">Finance</button><button data-value="Companies">Other companies</button><button data-value="Recruiters">Recruiters</button>
-    </div>
+    <div class="multi" id="sectors"></div>
     <div class="multi" id="orgs"></div>
     <div class="multi" id="places"></div>
     <div class="multi" id="contracts"></div>
@@ -376,7 +374,8 @@ function setChoice(job, choice) {
 function matches(job) {
   const words = filters.search.toLowerCase().split(/\s+/).filter(Boolean);
   const text = [job.title, job.organization, job.city, job.country].filter(Boolean).join(" ").toLowerCase();
-  return (orgPicker.selected.size === 0 || orgPicker.selected.has(job.organization))
+  return (sectorPicker.selected.size === 0 || sectorPicker.selected.has(job.category))
+    && (orgPicker.selected.size === 0 || orgPicker.selected.has(job.organization))
     && (placePicker.selected.size === 0 || placePicker.selected.has(placeOf(job)))
     && (contractPicker.selected.size === 0 || contractPicker.selected.has(job.contract_type))
     && (!filters.salary || job.salary)
@@ -472,27 +471,10 @@ function createPicker(id, name, keyOf, groupOf, labelOf, onChange) {
   return picker;
 }
 
-// The type buttons mirror the organization picker: active when exactly that type's organizations are ticked.
-function syncCategoryButtons() {
-  for (const button of $("filter-category").children) {
-    const category = button.dataset.value;
-    button.hidden = category !== "all" && !jobs.some((job) => job.category === category); // no button for an empty type
-    const wanted = category === "all" ? [] : [...new Set(jobs.filter((job) => job.category === category).map((job) => job.organization))];
-    button.classList.toggle("active", wanted.length === orgPicker.selected.size && wanted.every((name) => orgPicker.selected.has(name)));
-  }
-}
-
-const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => CATEGORY_NAMES[job.category] || job.category, (key) => key, () => { syncCategoryButtons(); refresh(); });
+const orgPicker = createPicker("orgs", "organizations", (job) => job.organization, (job) => CATEGORY_NAMES[job.category] || job.category, (key) => key, refresh);
+const sectorPicker = createPicker("sectors", "sectors", (job) => job.category, () => "All sectors", (key) => CATEGORY_NAMES[key] || key, refresh);
 const contractPicker = createPicker("contracts", "contract types", (job) => job.contract_type, () => "All contract types", (key) => key, refresh);
 const placePicker = createPicker("places", "locations", placeOf, (job) => job.country, (key) => key.split(" › ")[1], refresh);
-
-function pickCategory(button) {
-  const category = button.dataset.value;
-  orgPicker.selected.clear();
-  if (category !== "all") for (const job of jobs) if (job.category === category) orgPicker.selected.add(job.organization);
-  syncCategoryButtons();
-  orgPicker.render(); refresh();
-}
 
 function bindPicker(id, key) {
   for (const button of $(id).children) {
@@ -521,7 +503,7 @@ function showTab(name) {
   $("tab-all").classList.toggle("active", name === "all");
   document.body.classList.toggle("wide", name === "all");
   document.body.classList.remove("filters-open");
-  if (name === "all") { orgPicker.render(); placePicker.render(); contractPicker.render(); renderAll(); }
+  if (name === "all") { sectorPicker.render(); orgPicker.render(); placePicker.render(); contractPicker.render(); renderAll(); }
 }
 
 $("btn-like").onclick = () => decideTop("like");
@@ -531,7 +513,6 @@ $("share").onclick = share;
 $("tab-swipe").onclick = () => showTab("swipe");
 $("tab-all").onclick = () => showTab("all");
 bindPicker("filter-status", "status");
-for (const button of $("filter-category").children) button.onclick = () => pickCategory(button);
 $("sort").onchange = (event) => { filters.sort = event.target.value; refresh(); };
 $("filter-salary").onchange = (event) => { filters.salary = event.target.checked; refresh(); };
 $("filter-label").onchange = (event) => { filters.label = event.target.checked; refresh(); };
@@ -559,9 +540,8 @@ render();
 fetch("jobs.json", { cache: "no-store" })
   .then((response) => { if (!response.ok) throw new Error(`jobs.json: HTTP ${response.status}`); return response.json(); })
   .then((data) => { jobs = data;
-    syncCategoryButtons();
     for (const job of jobs) if (isPreferredPlace(job)) placePicker.selected.add(placeOf(job));
-    render(); orgPicker.render(); placePicker.render(); contractPicker.render(); });
+    render(); sectorPicker.render(); orgPicker.render(); placePicker.render(); contractPicker.render(); });
 </script>
 </body>
 </html>

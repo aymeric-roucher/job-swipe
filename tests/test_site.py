@@ -81,11 +81,12 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         page.select_option("#sort", "salary")
         assert page.locator("#list .row .title").first.inner_text() == "Legal Officer 2"
         page.select_option("#sort", "fit")
-        page.click("#filter-category button[data-value='Legal Tech']")
+        page.click("#sectors .multi-button")
+        page.click("#sectors label.item:has-text('Legal Tech')")
         assert page.locator("#list .row").count() == 1
-        assert "1" in page.inner_text("#orgs .multi-button")
-        page.click("#filter-category button[data-value=all]")
+        page.click("#sectors .multi-clear")
         assert page.locator("#list .row").count() == 3
+        page.click("#sectors .multi-button")
         page.click("#orgs .multi-button")
         page.fill("#orgs .multi-search", "org2")
         assert page.locator("#orgs label.item").count() == 1

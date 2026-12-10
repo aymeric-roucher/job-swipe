@@ -106,6 +106,8 @@ def test_midpoint(text: str | None, expected: str | None) -> None:
         ("Betzdorf, Grevenmacher, Luxembourg", None, ("Betzdorf", "Luxembourg")),
         ("Innere Stadt, Vienna, Austria", None, ("Vienna", "Austria")),
         ("Courbevoie, Île-de-France, France", None, ("Paris", "France")),
+        ("Neuilly-sur-Seine", "France", ("Paris", "France")),
+        ("Courbevoie", "France", ("Paris", "France")),
         ("Brussels Metropolitan Area", None, ("Brussels", "Belgium")),
         ("San Francisco, CA | New York City, NY", None, ("San Francisco", "United States")),
         ("Vienna, VA", None, ("Vienna", "United States")),

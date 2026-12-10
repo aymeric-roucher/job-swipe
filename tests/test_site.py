@@ -134,5 +134,14 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         page.locator("#list .row .title").first.click()
         page.keyboard.press("Escape")
         assert page.locator("#zoom").is_hidden()
+        # A shared link carries the votes: opening it on another device imports them over the local ones.
+        assert "#votes=" in page.evaluate("votesLink()")
+        other = browser.new_page()
+        other.route("**/jobs.json", lambda route: route.fulfill(json=JOBS))
+        other.goto(f"http://127.0.0.1:{server.server_port}/index.html#votes=job0:n,job2:y")
+        other.wait_for_selector(".card h2")
+        assert other.evaluate("JSON.parse(localStorage.getItem('job-swipe-decisions-v1'))") == [
+            {"id": "job0", "choice": "pass"}, {"id": "job2", "choice": "like"}]
+        assert "#" not in other.url
         browser.close()
     server.shutdown()

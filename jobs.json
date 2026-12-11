@@ -3814,7 +3814,16 @@
   "requirements": "Degree in law or a field tied to investigations; 5 years of relevant experience with a master's degree or 3 years with a doctorate; fluent English. Bar qualification or Certified Fraud Examiner credential is an asset.",
   "fit": 3,
   "fit_reason": "Procurement fraud cases: you assessed EU-funded procurement",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Siddharth Kher",
+    "role": "Investigator (may have left recently)",
+    "organization": "UNIDO",
+    "profile_url": "https://at.linkedin.com/in/siddharth-kher",
+    "why": "Did this exact investigator job at UNIDO",
+    "source_url": "https://at.linkedin.com/in/siddharth-kher"
+   }
+  ],
   "source": "UNIDO careers page"
  },
  {
@@ -11846,7 +11855,24 @@
   "requirements": "Law degree and admission to a national bar or equivalent; minimum 5 years of relevant experience at the international level; excellent English.",
   "fit": 2,
   "fit_reason": "International organisation legal work, as at INTERPOL",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Jennifer Lusser",
+    "role": "Section Head, General Legal Section, Office of Legal Affairs",
+    "organization": "IAEA",
+    "profile_url": null,
+    "why": "Heads the General Legal Section; the post reports to her",
+    "source_url": "https://www.flickr.com/photos/iaea_imagebank/55156283686"
+   },
+   {
+    "name": "Naida Hadžiomerović",
+    "role": "Former Legal Officer, General Legal Section (until 2026), now at UNOV / UNODC",
+    "organization": "IAEA (former)",
+    "profile_url": "https://at.linkedin.com/in/naida-hadziomerovic",
+    "why": "Was Legal Officer in this section for six years until 2026",
+    "source_url": "https://at.linkedin.com/in/naida-hadziomerovic"
+   }
+  ],
   "source": "Impactpool (IAEA Taleo page not readable by scraper)"
  },
  {
@@ -11892,7 +11918,16 @@
   "requirements": "Master's in law, human resources or related field and 5 years of experience in law and/or human resources; English required.",
   "fit": 2,
   "fit_reason": "Staff policy at an international organisation: your INTERPOL internship",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Naida Hadžiomerović",
+    "role": "Legal and Policy Officer, Human Resources Management Service",
+    "organization": "UNOV / UNODC",
+    "profile_url": "https://at.linkedin.com/in/naida-hadziomerovic",
+    "why": "Has held this same role at UNOV/UNODC since June 2026",
+    "source_url": "https://at.linkedin.com/in/naida-hadziomerovic"
+   }
+  ],
   "source": "UN Careers (careers.un.org API)"
  },
  {

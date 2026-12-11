@@ -149,5 +149,19 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         assert download.value.suggested_filename == "job-votes.json"
         votes = json.loads(Path(download.value.path()).read_text())
         assert votes[-1] == {"id": "job2", "choice": "like", "title": "Legal Officer 2", "organization": "Org2", "url": JOBS[2]["url"]}
+        # Votes survive a change of the job list: a vote on a job that left the list is kept and breaks nothing.
+        errors: list[str] = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        page.evaluate("localStorage.setItem('job-swipe-decisions-v1', JSON.stringify([{id: 'gone', choice: 'like'}, {id: 'job0', choice: 'like'}]))")
+        page.reload()
+        page.wait_for_selector(".card h2")
+        assert page.inner_text("#progress-text") == "1 of 2 reviewed"  # the Antwerp job is outside the default locations
+        page.click("#tab-all")
+        page.click("#filter-status button[data-value=like]")
+        assert page.locator("#list .row").count() == 1
+        with page.expect_download() as download:
+            page.click("#share")
+        assert [vote["id"] for vote in json.loads(Path(download.value.path()).read_text())] == ["gone", "job0"]
+        assert errors == []
         browser.close()
     server.shutdown()

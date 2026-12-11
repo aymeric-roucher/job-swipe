@@ -20,7 +20,7 @@ NAMES: list[str] = [
     "Midpage", "Marveri", "Zeno", "Saga", "Ordalie", "Emma Legal", "Jurimesh", "JUNE", "Relativity", "Everlaw", "Ironclad",
     "Juro", "Robin AI", "Doctrine", "Bryter", "Jimini", "Dastra", "Darrow", "Hebbia", "Legalfly", "Henchman", "Libra",
     "Qonto", "Dust", "Xapien", "Anthropic", "OpenAI", "Mistral", "Mistral AI", "Cohere", "Hugging Face", "DeepL",
-    "Aleph Alpha", "Helsing", "OneTrust", "Didomi", "Predictice", "Leeway", "Covenant", "Trellis", "Theorem",
+    "Helsing", "OneTrust", "Didomi", "Predictice", "Leeway", "Covenant", "Trellis", "Theorem",
 ]
 
 

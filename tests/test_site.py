@@ -13,6 +13,8 @@ JOBS: list[dict] = [
      "place": ["Lyon", "Paris", "Other"][i],
      "category": ["Institutions", "Legal Tech", "Companies"][i],
      "fit_reason": ["Slovak required: you are native", None, None][i],
+     "contacts": [[], [{"name": "Ada Novak", "role": "Legal Officer", "organization": "Org1", "profile_url": "https://example.org/ada",
+                        "why": "Works in the hiring section", "source_url": "https://example.org/source"}], []][i],
      "contract_type": ["Permanent", "Fixed-term", "Permanent"][i],
      "contract": "P-2", "salary": f"€{i + 3}k/month", "salary_is_estimate": True, "deadline": "2027-01-15", "posted": None,
      "url": "https://example.org/", "summary": "Summary", "requirements": "Law degree", "source": "test"}
@@ -71,6 +73,13 @@ def test_swipe_buttons_keyboard_drag_and_undo() -> None:
         assert page.locator("#list .row").count() == 1
         assert page.inner_text("#list .row .why") == "Slovak required: you are native"
         page.uncheck("#filter-label")
+        # Contact cards show on the rows of the jobs that have contacts, link to the profile, and can be filtered on.
+        page.check("#filter-contacts")
+        assert page.locator("#list .row").count() == 1
+        assert page.inner_text("#list .row .contact a") == "Ada Novak"
+        assert page.get_attribute("#list .row .contact a", "href") == "https://example.org/ada"
+        assert "Works in the hiring section" in page.inner_text("#list .row .contact")
+        page.uncheck("#filter-contacts")
         page.click("#contracts .multi-button")
         page.click("#contracts label.item:has-text('Fixed-term')")
         assert page.locator("#list .row").count() == 1

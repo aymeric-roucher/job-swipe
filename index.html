@@ -86,6 +86,11 @@
   #zoom-actions button.on.pass { background: var(--pass); color: #fff; }
   #list .row small { display: block; color: var(--muted); }
   #list .row .why { margin: 6px 0 0; }
+  .contact { display: grid; gap: 2px; margin: 8px 0; padding: 8px 12px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; background: var(--card); font-size: 14px; }
+  .contact a { color: var(--accent); font-weight: 600; }
+  .contact small { color: var(--muted); }
+  .contact .contact-why { color: var(--ink); }
+  .contact-tag { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
   #list .row button { border: 1px solid var(--line); background: none; color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer; border-radius: 999px; padding: 5px 11px; }
   #list .row button.like.on { background: var(--like); border-color: var(--like); color: #fff; }
   #list .row button.pass.on { background: var(--pass); border-color: var(--pass); color: #fff; }
@@ -150,6 +155,7 @@
       <option value="organization">Sort: organization (A to Z)</option>
     </select>
     <label class="check"><input type="checkbox" id="filter-label"> Has compatible points</label>
+    <label class="check"><input type="checkbox" id="filter-contacts"> Has contacts</label>
     <label class="check"><input type="checkbox" id="filter-salary"> Salary stated</label>
     <span id="total"></span>
   </div>
@@ -197,7 +203,7 @@ const remaining = () => {
 };
 const liked = () => history.filter((h) => h.choice === "like").map((h) => jobs.find((j) => j.id === h.id)).filter(Boolean);
 const choiceOf = (id) => history.find((h) => h.id === id)?.choice;
-const filters = { status: "all", salary: false, label: false, search: "", sort: "fit" };
+const filters = { status: "all", salary: false, label: false, contacts: false, search: "", sort: "fit" };
 // Locations ticked by default: the candidate's stated preferences, plus the San Francisco Bay Area and London.
 const PREFERRED_COUNTRIES = ["Luxembourg", "Germany"];
 const PREFERRED_CITIES = ["Lyon", "Paris", "Strasbourg", "Geneva", "Lausanne", "Brussels", "The Hague", "Vienna", "London",
@@ -226,11 +232,22 @@ function formatDate(iso) {
   return new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 }
 
+// One small card per person worth contacting about the job; the name links to their profile when known.
+function contactCards(job) {
+  return job.contacts.map((person) => {
+    const card = element("div", "contact"), name = element(person.profile_url ? "a" : "b", "", person.name);
+    if (person.profile_url) { name.href = person.profile_url; name.target = "_blank"; name.rel = "noopener"; name.onclick = (event) => event.stopPropagation(); }
+    card.append(element("span", "contact-tag", "Contact"), name, element("small", "", `${person.role}, ${person.organization}`), element("small", "contact-why", person.why));
+    return card;
+  });
+}
+
 function buildCard(job) {
   const card = element("article", "card");
   card.append(element("div", "stamp like", "LIKE"), element("div", "stamp pass", "PASS"));
   card.append(element("div", "org", job.organization), element("h2", "", job.title));
   if (job.fit_reason) card.append(element("div", "fit", job.fit_reason));
+  card.append(...contactCards(job));
   const facts = element("dl", "facts");
   const addFact = (label, value) => { if (value) facts.append(element("dt", "", label), element("dd", "", value)); };
   addFact("Location", [job.city, job.country].filter(Boolean).join(", "));
@@ -384,6 +401,7 @@ function matches(job) {
     && (contractPicker.selected.size === 0 || contractPicker.selected.has(job.contract_type))
     && (!filters.salary || job.salary)
     && (!filters.label || job.fit_reason)
+    && (!filters.contacts || job.contacts.length > 0)
     && words.every((word) => text.includes(word));
 }
 
@@ -403,6 +421,7 @@ function renderAll() {
     const details = [job.organization, job.city, job.salary, job.deadline ? "deadline " + formatDate(job.deadline) : null].filter(Boolean).join(" · ");
     body.append(element("div", "title", job.title), element("small", "", details));
     if (job.fit_reason) body.append(element("div", "fit why", job.fit_reason));
+    body.append(...contactCards(job));
     const choice = choiceOf(job.id);
     const yes = element("button", "like" + (choice === "like" ? " on" : ""), "Yes");
     const no = element("button", "pass" + (choice === "pass" ? " on" : ""), "No");
@@ -519,6 +538,7 @@ bindPicker("filter-status", "status");
 $("sort").onchange = (event) => { filters.sort = event.target.value; refresh(); };
 $("filter-salary").onchange = (event) => { filters.salary = event.target.checked; refresh(); };
 $("filter-label").onchange = (event) => { filters.label = event.target.checked; refresh(); };
+$("filter-contacts").onchange = (event) => { filters.contacts = event.target.checked; refresh(); };
 $("search").oninput = (event) => { filters.search = event.target.value; refresh(); };
 $("gear").onclick = () => document.body.classList.toggle("filters-open");
 $("zoom-like").onclick = () => decideZoom("like");

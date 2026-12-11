@@ -5,7 +5,7 @@ import json
 import re
 from pathlib import Path
 
-from models import BOARD_POSTINGS, AshbyPosting, BoardRow, CardText, GreenhousePosting, InstitutionalVacancy, Job, LeverPosting, LinkedInPosting
+from models import BOARD_POSTINGS, AshbyPosting, BoardRow, CardText, Contact, GreenhousePosting, InstitutionalVacancy, Job, LeverPosting, LinkedInPosting
 
 ROOT = Path(__file__).parent.parent
 LEGAL_TITLE = re.compile(r"\b(legal|lawyer|jurist\w*|juriste|counsel|law|droit|rechts\w*|compliance|data protection|human rights)\b", re.I)
@@ -351,8 +351,13 @@ def main() -> None:
     texts: dict[str, CardText] = {}
     for path in sorted((ROOT / "tmp").glob("summaries_*.json")):
         texts |= {job_id_: CardText.model_validate(text) for job_id_, text in json.loads(path.read_text()).items()}
+    contacts: dict[str, list[Contact]] = {}
+    for path in sorted((ROOT / "tmp").glob("contacts_*.json")):
+        contacts |= {job_id_: [Contact.model_validate(person) for person in people] for job_id_, people in json.loads(path.read_text()).items()}
+    assert contacts.keys() <= {job.id for job in unique}, "contacts for unknown jobs"
     for job in unique:
         job.fit_reason = labels.get(job.id)
+        job.contacts = contacts.get(job.id, [])
         if job.category == "Recruiters" and job.id in DESTINATION_OF:
             job.category = DESTINATION_OF[job.id]
         if job.id in texts:

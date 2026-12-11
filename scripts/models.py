@@ -10,6 +10,17 @@ Category = Literal["Institutions", "Legal Tech", "Public sector", "Law firms", "
 ContractType = Literal["Permanent", "Full-time", "Fixed-term", "Part-time", "Traineeship", "Not stated"]
 
 
+class Contact(BaseModel):
+    """Someone worth contacting to learn more about a posting (tmp/contacts_*.json, job id -> contacts)."""
+
+    name: str
+    role: str
+    organization: str
+    profile_url: str | None
+    why: str
+    source_url: str
+
+
 class Job(BaseModel):
     """One card of the swipe page, as written to jobs.json."""
 
@@ -32,6 +43,7 @@ class Job(BaseModel):
     requirements: str | None = None
     fit: int  # 1 to 5
     fit_reason: str | None = None
+    contacts: list[Contact] = []
     source: str
 
 

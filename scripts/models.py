@@ -18,7 +18,7 @@ class Contact(BaseModel):
     organization: str
     profile_url: str | None
     why: str
-    source_url: str
+    source_url: str | None
 
 
 class Job(BaseModel):

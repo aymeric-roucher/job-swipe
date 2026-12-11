@@ -3791,7 +3791,56 @@
   "requirements": "Master's degree in law, criminal justice, human rights or similar; junior level needs 2 years of relevant experience (legal analysis, compliance, case management count), intermediate level 5 years. Fluent English.",
   "fit": 3,
   "fit_reason": "Intake and case assessment, like your INTERPOL screening",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Maria Pia Norbis",
+    "role": "Chief, Intake and Operations Support, Office of Internal Oversight",
+    "organization": "IOM",
+    "profile_url": "https://nl.linkedin.com/in/maria-pia-norbis-7212a030",
+    "why": "Heads intake and publicly invited applications to this exact roster",
+    "source_url": "https://www.linkedin.com/posts/maria-pia-norbis-7212a030_consultancy-roster-intake-and-investigations-activity-7534261124595085312-osvB"
+   },
+   {
+    "name": "Sofía Iglesias",
+    "role": "Senior Programme and Policy Officer, Office of Internal Oversight (Quality Assurance, Policy and Legal Support)",
+    "organization": "IOM",
+    "profile_url": "https://ch.linkedin.com/in/sof%C3%ADa-iglesias",
+    "why": "Wants roster candidates with a legal background for her quality assurance unit",
+    "source_url": "https://www.linkedin.com/posts/sof%C3%ADa-iglesias_iom-office-of-internal-oversight-is-looking-activity-7535622612261978112-m8pS"
+   },
+   {
+    "name": "Malek Diraneyya",
+    "role": "Intake Investigator (consultant), Office of Internal Oversight",
+    "organization": "IOM",
+    "profile_url": "https://be.linkedin.com/in/malekdiraneyya",
+    "why": "Does intake work as a consultant, the same contract you would get",
+    "source_url": "https://be.linkedin.com/in/malekdiraneyya"
+   },
+   {
+    "name": "Álvaro Valdés Fernández-Palacios",
+    "role": "Associate Investigator (Intake), Office of Internal Oversight",
+    "organization": "IOM",
+    "profile_url": "https://at.linkedin.com/in/avfp",
+    "why": "Junior intake investigator in the team, close to your level",
+    "source_url": "https://at.linkedin.com/in/avfp"
+   },
+   {
+    "name": "Anaïs Nau",
+    "role": "Deputy Director, Office of Internal Oversight",
+    "organization": "IOM",
+    "profile_url": "https://ch.linkedin.com/in/ana%C3%AFs-nau-137326331",
+    "why": "Deputy Director in Geneva since 2025, shared this roster call herself",
+    "source_url": "https://ch.linkedin.com/in/ana%C3%AFs-nau-137326331"
+   },
+   {
+    "name": "Philip Simon",
+    "role": "Former Chief, Intake Division, Office of Internal Oversight (2022 to 2024)",
+    "organization": "IOM (former)",
+    "profile_url": "https://ch.linkedin.com/in/philip-simon-39b44328",
+    "why": "Ran the intake division until 2024, lawyer in Geneva, can speak freely",
+    "source_url": "https://ch.linkedin.com/in/philip-simon-39b44328"
+   }
+  ],
   "source": "IOM careers portal"
  },
  {
@@ -4723,7 +4772,48 @@
   "requirements": "Master's in law and 2 years of legal experience; English AND Arabic are required, French desirable. Experience with international tribunals or core international crimes desirable.",
   "fit": 3,
   "fit_reason": "Judicial assistance requests, like your INTERPOL casework",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Chris Benedik",
+    "role": "Associate Legal Officer (P2), Judicial Support and Cooperation Section",
+    "organization": "IIIM Syria",
+    "profile_url": "https://ch.linkedin.com/in/chris-benedik-617664b8",
+    "why": "Holds the same P2 job in the hiring section, recruits its interns",
+    "source_url": "https://www.linkedin.com/posts/chris-benedik-617664b8_come-join-my-team-in-geneva-for-peers-who-activity-7529607926097911808-EJmA"
+   },
+   {
+    "name": "Laetitia Husson",
+    "role": "Senior Legal Officer, Chief of the Judicial Support and Cooperation Section",
+    "organization": "IIIM Syria",
+    "profile_url": "https://ch.linkedin.com/in/laetitia-husson-88528214",
+    "why": "Heads the hiring section, French-trained lawyer, likely hiring manager",
+    "source_url": "https://iiim.un.org/strengthening-cooperation-across-borders-is-critical-to-advancing-accountability-for-core-international-crimes/"
+   },
+   {
+    "name": "Chelsea Fewkes",
+    "role": "Legal Officer",
+    "organization": "IIIM Syria",
+    "profile_url": "https://nz.linkedin.com/in/chelsea-fewkes-72a96626",
+    "why": "Legal Officer at the Mechanism, the grade this post reports to",
+    "source_url": "https://nz.linkedin.com/in/chelsea-fewkes-72a96626"
+   },
+   {
+    "name": "Eya Turki",
+    "role": "Support and Sharing (former name of the hiring section)",
+    "organization": "IIIM Syria",
+    "profile_url": "https://ch.linkedin.com/in/eya-turki-9148b6a4",
+    "why": "Works on support and sharing, the daily work of this section",
+    "source_url": "https://ch.linkedin.com/in/eya-turki-9148b6a4"
+   },
+   {
+    "name": "Bettina Spilker",
+    "role": "Former Legal Officer (2020 to 2025), now Legal Advisor at the Venice Commission",
+    "organization": "IIIM Syria (former), Council of Europe",
+    "profile_url": "https://fr.linkedin.com/in/bettina-julia-spilker-88a2441b8",
+    "why": "Five years as Legal Officer there, left in 2025, can speak freely",
+    "source_url": "https://rocketreach.co/bettina-spilker-email_261384338"
+   }
+  ],
   "source": "UN Careers (careers.un.org API)"
  },
  {
@@ -12054,7 +12144,56 @@
   "requirements": "Master's in law or related field and 5 years of legal experience on core international crimes; English required, French or Arabic desirable.",
   "fit": 2,
   "fit_reason": "Core international crimes: your ICJ genocide briefing",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Rosalind Sipos",
+    "role": "Legal Officer (leads the work on ISIL crimes)",
+    "organization": "IIIM Syria",
+    "profile_url": "https://ch.linkedin.com/in/rosalind-sipos-1840691a",
+    "why": "Legal Officer since 2020, leads an investigation line like this post",
+    "source_url": "https://www.yazidilegalnetwork.org/conference-a-decade-after-the-yazidi-genocide"
+   },
+   {
+    "name": "Kim Janssens",
+    "role": "Legal Officer",
+    "organization": "IIIM Syria",
+    "profile_url": "https://ch.linkedin.com/in/kim-janssens-7a961658",
+    "why": "Current Legal Officer at the Mechanism, same grade family as this post",
+    "source_url": "https://ch.linkedin.com/in/kim-janssens-7a961658"
+   },
+   {
+    "name": "Bettina Spilker",
+    "role": "Former Legal Officer (2020 to 2025), now Legal Advisor at the Venice Commission",
+    "organization": "IIIM Syria (former), Council of Europe",
+    "profile_url": "https://fr.linkedin.com/in/bettina-julia-spilker-88a2441b8",
+    "why": "Held this Legal Officer job five years, left in 2025, speaks freely",
+    "source_url": "https://rocketreach.co/bettina-spilker-email_261384338"
+   },
+   {
+    "name": "Sandra Ramirez-Rodriguez",
+    "role": "Criminal Analyst",
+    "organization": "IIIM Syria",
+    "profile_url": "https://ch.linkedin.com/in/sandra-ramirez-rodriguez",
+    "why": "Analyst in the mixed legal, analysis and investigation teams you would join",
+    "source_url": "https://ch.linkedin.com/in/sandra-ramirez-rodriguez"
+   },
+   {
+    "name": "Amitis Khojasteh",
+    "role": "Consultant (international lawyer)",
+    "organization": "IIIM Syria",
+    "profile_url": "https://it.linkedin.com/in/amitis-khojasteh-a0413513",
+    "why": "Lawyer working for the Mechanism as a consultant: ask about entry routes",
+    "source_url": "https://it.linkedin.com/in/amitis-khojasteh-a0413513"
+   },
+   {
+    "name": "Claire Pouyat",
+    "role": "Legal and Information Analyst Intern",
+    "organization": "IIIM Syria",
+    "profile_url": "https://ch.linkedin.com/in/claire-pouyat",
+    "why": "Entered as a legal intern, French law graduate, knows the junior route",
+    "source_url": "https://ch.linkedin.com/in/claire-pouyat"
+   }
+  ],
   "source": "UN Careers (careers.un.org API)"
  }
 ]

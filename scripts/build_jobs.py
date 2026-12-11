@@ -101,10 +101,12 @@ def midpoint(text: str | None) -> str | None:
 # Organization types, matched on the start of the lowercased organization name. Anything else is "Companies".
 ORG_CATEGORIES: dict[str, tuple[str, ...]] = {
     "Legal Tech": (
-        "doctrine", "harvey", "legora", "jus mundi", "tomorro", "mistral", "openai", "google deepmind", "hybridity", "rulemapping",
-        "secjur", "septeo", "solve intelligence", "instaclause", "grubel", "helpcheck", "axelera ai", "nebius",
+        "doctrine", "harvey", "legora", "jus mundi", "tomorro", "hybridity", "rulemapping",
+        "secjur", "septeo", "solve intelligence", "instaclause", "grubel", "helpcheck",
         "belab", "silvernova", "silima", "struck",
     ),
+    # General Artificial Intelligence and technology companies found on hiring boards, which default to Legal Tech.
+    "Companies": ("mistral", "openai", "anthropic", "google deepmind", "helsing", "axelera ai", "nebius", "dust"),
     "Institutions": (
         "esm - european stability", "european investment bank", "international committee of the red cross",
         "international fund for agricultural", "oecd", "world intellectual property", "the global fund",
@@ -339,7 +341,7 @@ def load_institutional() -> list[Job]:
 # Venture-backed companies left out because their valuation stagnates: no round since June 2025 that raised the
 # valuation by at least 50% (listed companies: share price not up 50%), or a down round. Checked on 2026-12-11.
 STAGNATING: frozenset[str] = frozenset({
-    "Palantir", "Scale AI", "Perplexity", "H Company", "Helsing", "Luminance", "Everlaw", "Ontra", "Eudia", "Jus Mundi", "Tomorro",
+    "Palantir", "Scale AI", "Perplexity", "H Company", "Luminance", "Everlaw", "Ontra", "Eudia", "Jus Mundi", "Tomorro",
     "Legartis", "SECJUR", "helpcheck", "Consilio", "Qonto", "OneTrust", "AMBOSS", "Mirakl", "Riot", "commercetools", "Booking.com",
 })
 

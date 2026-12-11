@@ -336,8 +336,16 @@ def load_institutional() -> list[Job]:
     return jobs
 
 
+# Venture-backed companies left out because their valuation stagnates: no round since June 2025 that raised the
+# valuation by at least 50% (listed companies: share price not up 50%), or a down round. Checked on 2026-12-11.
+STAGNATING: frozenset[str] = frozenset({
+    "Palantir", "Scale AI", "Perplexity", "H Company", "Helsing", "Luminance", "Everlaw", "Ontra", "Eudia", "Jus Mundi", "Tomorro",
+    "Legartis", "SECJUR", "helpcheck", "Consilio", "Qonto", "OneTrust", "AMBOSS", "Mirakl", "Riot", "commercetools", "Booking.com",
+})
+
+
 def main() -> None:
-    jobs = load_institutional() + load_linkedin() + load_legaltech()
+    jobs = [job for job in load_institutional() + load_linkedin() + load_legaltech() if job.organization not in STAGNATING]
     # The highlight of each card: a few words on where the candidate's background matches the posting, written by
     # reading each posting against the resume (tmp/labels_*.json, job id -> label or null). No label, no highlight.
     labels: dict[str, str | None] = {}

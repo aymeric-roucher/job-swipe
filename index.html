@@ -86,7 +86,8 @@
   #zoom-actions button.on.pass { background: var(--pass); color: #fff; }
   #list .row small { display: block; color: var(--muted); }
   #list .row .why { margin: 6px 0 0; }
-  .contact { display: grid; gap: 2px; margin: 8px 0; padding: 8px 12px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; background: var(--card); font-size: 14px; }
+  .contacts { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; margin: 8px 0; }
+  .contact { display: grid; gap: 2px; align-content: start; padding: 8px 12px; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; background: var(--card); font-size: 14px; }
   .contact a { color: var(--accent); font-weight: 600; }
   .contact small { color: var(--muted); }
   .contact .contact-why { color: var(--ink); }
@@ -232,14 +233,16 @@ function formatDate(iso) {
   return new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 }
 
-// One small card per person worth contacting about the job; the name links to their profile when known.
+// One small card per person worth contacting about the job, side by side; the name links to their profile when known.
 function contactCards(job) {
-  return job.contacts.map((person) => {
+  const grid = element("div", "contacts");
+  grid.append(...job.contacts.map((person) => {
     const card = element("div", "contact"), name = element(person.profile_url ? "a" : "b", "", person.name);
     if (person.profile_url) { name.href = person.profile_url; name.target = "_blank"; name.rel = "noopener"; name.onclick = (event) => event.stopPropagation(); }
     card.append(element("span", "contact-tag", "Contact"), name, element("small", "", `${person.role}, ${person.organization}`), element("small", "contact-why", person.why));
     return card;
-  });
+  }));
+  return job.contacts.length ? [grid] : [];
 }
 
 function buildCard(job) {

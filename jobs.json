@@ -3837,7 +3837,24 @@
   "requirements": null,
   "fit": 3,
   "fit_reason": "European Law doctorate suits its legal roles",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Elinor Wahal",
+    "role": "Legal and Policy Officer, Unit A2 AI Regulation and Compliance",
+    "organization": "European AI Office",
+    "profile_url": "https://be.linkedin.com/in/elinorwahal",
+    "why": "Legal officer in the unit that implements and enforces the AI Act",
+    "source_url": "https://provinceditalia.it/wp-content/uploads/2025/05/Wahal-EU-AI-Office-AI4PA24062025.pdf"
+   },
+   {
+    "name": "Paul-John Loewenthal",
+    "role": "Head of Unit, AI Regulation and Compliance (CNECT.A.2)",
+    "organization": "European AI Office",
+    "profile_url": null,
+    "why": "Heads the regulation and compliance unit, where legal officers are hired",
+    "source_url": "https://op.europa.eu/en/web/who-is-who/organization/-/organization/COM/COM_CRF_211802"
+   }
+  ],
   "source": "European Commission AI Office page"
  },
  {
@@ -11588,7 +11605,24 @@
   "requirements": "Europe-based qualified lawyer with 5 or more years post-qualification, at least 3 of them in-house; fluent English.",
   "fit": 2,
   "fit_reason": "Remote work open from Slovakia",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Christoph Both",
+    "role": "General Counsel",
+    "organization": "n8n",
+    "profile_url": "https://uk.linkedin.com/in/chris-k-both",
+    "why": "The role reports to him, so he is the hiring manager",
+    "source_url": "https://uk.linkedin.com/in/chris-k-both"
+   },
+   {
+    "name": "Max von Schönfeld",
+    "role": "Senior Legal Counsel EMEA",
+    "organization": "n8n",
+    "profile_url": "https://de.linkedin.com/in/maxvonschoenfeld",
+    "why": "Berlin legal team peer working on AI and data regulation",
+    "source_url": "https://www.juve.de/hintergrund/wie-zwei-juristen-legal-work-neu-denken/"
+   }
+  ],
   "source": "n8n careers page (Ashby)"
  },
  {
@@ -11749,7 +11783,24 @@
   "requirements": "Admission to practice law in the home jurisdiction and at least 4 years of legal practice in arbitration or public international law; fluent English or French. Open to nationals of Contracting Parties of the Court (Slovakia is one).",
   "fit": 2,
   "fit_reason": "Public international law, open to Slovak nationals",
-  "contacts": [],
+  "contacts": [
+   {
+    "name": "Lyra Çela",
+    "role": "Assistant Legal Counsel, International Bureau (The Hague)",
+    "organization": "Permanent Court of Arbitration",
+    "profile_url": "https://nl.linkedin.com/in/lyrac",
+    "why": "Recently joined the legal team in The Hague through the fellowship route",
+    "source_url": "https://pca-cpa.org/en/about/staff"
+   },
+   {
+    "name": "Levent Herberstein",
+    "role": "Senior Legal Counsel and Head of the PCA Vienna Office",
+    "organization": "Permanent Court of Arbitration",
+    "profile_url": "https://at.linkedin.com/in/levent-herberstein-61230555",
+    "why": "Leads the Vienna office, the PCA team closest to your home Slovakia",
+    "source_url": "https://pca-cpa.org/en/about/staff"
+   }
+  ],
   "source": "Permanent Court of Arbitration employment page (pca-cpa.org)"
  },
  {
